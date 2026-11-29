@@ -22884,5 +22884,159 @@
     "type": "new",
     "at": "2026-11-28T15:54:34+08:00",
     "fields": {}
+  },
+  {
+    "item_id": "b04ece6be86558d4",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "544e1814152d10e1",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9d4053baca04c2a9",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "38d27cfacacb2d25",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "054ce699fb6266c1",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cd4e3f9b5e190a5e",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "88e44670e0659322",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "88abd1646594cfc8",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "02e448a39be91a42",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5b99a4852dcb6177",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a09c1c72c7442ae7",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5c90647a98a831db",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c21d899fd2815d76",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e6ee6655666f4604",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "708022b83c81df31",
+    "type": "updated",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-25",
+        "after": "2026-11-28"
+      },
+      "summary": {
+        "before": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。",
+        "after": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": null,
+        "after": "1"
+      },
+      "published_doi": {
+        "before": null,
+        "after": ""
+      }
+    }
+  },
+  {
+    "item_id": "e83ae299c2bf10ba",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "32c003bc6629eba0",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f1fd2b1fd24c070d",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9cbbc636971c2a11",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "25e9526f164efc4c",
+    "type": "updated",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-25",
+        "after": "2026-11-26"
+      }
+    }
+  },
+  {
+    "item_id": "140411aabe7505f0",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3a933dca1a169de2",
+    "type": "new",
+    "at": "2026-11-29T15:33:37+08:00",
+    "fields": {}
   }
 ]

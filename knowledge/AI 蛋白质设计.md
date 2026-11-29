@@ -8,15 +8,17 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 135 条
+## 相关情报 / 137 条
 
+- [[c21d899fd2815d76|DASTevolve: Evolving executable protein-design programs with large language models]] · 2026-11-28 · preprint
+- [[708022b83c81df31|Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders]] · 2026-11-28 · preprint
+- [[e6ee6655666f4604|Deep generative protein design needs a lab partner.]] · 2026-11-27 · journal
 - [[e4e7a0c3a55bf692|Modeling Protein Evolution with Generative Models: From Extant Sequence Data to Evolutionary Dynamics.]] · 2026-11-26 · journal
 - [[89a64426e3466e92|From molecular dynamics to generative design: Engineering enzymes for predictive, programmable, and sustainable biocatalysis.]] · 2026-11-26 · journal
 - [[3bd19da57b57791b|Corrigendum to "Controlling cell architecture with protein design" [Curr Opin Cell Biol, 96 (2025): 102569].]] · 2026-11-26 · journal
 - [[0855c723dbbe0824|EvoSeq: A Eukaryotic Sequence-Function Profiling Platform for AI-Guided Engineering of Genome-Editing Enzymes.]] · 2026-11-26 · journal
 - [[de9799cde28b1c12|Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG.]] · 2026-11-25 · journal
 - [[70e1b3d74b1279f5|D-Allulose Biomanufacturing: Enzyme Engineering, Whole-Cell Biocatalysis and Process Intensification.]] · 2026-11-25 · journal
-- [[708022b83c81df31|Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders]] · 2026-11-25 · preprint
 - [[37c8825f0ba4e1b5|Spatial Metabolic Engineering of Microbial Cell Factories: Compartmentalization Strategies and Design Principles for Enhanced Bioproduction.]] · 2026-11-25 · journal
 - [[2cddbb7d1baf58c0|Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST.]] · 2026-11-25 · journal
 - [[8fb5bf4af3e6cb0d|Selective suppression and biasing of chemokine receptors CCR9 and ACKR4 through targeting CCL25 with de novo miniproteins.]] · 2026-11-24 · journal
