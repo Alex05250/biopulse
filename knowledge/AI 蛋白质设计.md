@@ -8,11 +8,13 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 137 条
+## 相关情报 / 141 条
 
 - [[c21d899fd2815d76|DASTevolve: Evolving executable protein-design programs with large language models]] · 2026-11-28 · preprint
 - [[708022b83c81df31|Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders]] · 2026-11-28 · preprint
+- [[540e58b5cb406eee|Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine.]] · 2026-11-28 · journal
 - [[e6ee6655666f4604|Deep generative protein design needs a lab partner.]] · 2026-11-27 · journal
+- [[404b2913181748b3|Generating proteins with computationally predicted functions and multiple states via multimodal diffusion.]] · 2026-11-27 · journal
 - [[e4e7a0c3a55bf692|Modeling Protein Evolution with Generative Models: From Extant Sequence Data to Evolutionary Dynamics.]] · 2026-11-26 · journal
 - [[89a64426e3466e92|From molecular dynamics to generative design: Engineering enzymes for predictive, programmable, and sustainable biocatalysis.]] · 2026-11-26 · journal
 - [[3bd19da57b57791b|Corrigendum to "Controlling cell architecture with protein design" [Curr Opin Cell Biol, 96 (2025): 102569].]] · 2026-11-26 · journal
@@ -32,7 +34,9 @@ Protein design · 技术
 - [[349dc653d29b759f|Zero-shot de novo design of a metalloenzyme.]] · 2026-11-19 · journal
 - [[2e1495fd368b8c20|AlphaInterp: Revealing how AlphaFold 3 processes structure, confidence, and evolutionary information.]] · 2026-11-19 · journal
 - [[1cab1a168aa18e08|Analysis of Protein Kinase Interactions in Leishmania mexicana Using CRISPR-Cas9 and Two-Component miniTurbo Proximity Labelling.]] · 2026-11-19 · journal
+- [[deccf6bd59d5da29|Structural placement outpaces catalytic-state prediction in AlphaFold3 models of CRISPR-Cas13a]] · 2026-11-18 · journal
 - [[cb4d73f6b2a64a97|Enzymatic strategies for PET valorization: Advances in discovery, engineering, and cyanobacterial chassis development.]] · 2026-11-18 · journal
+- [[c1d08f3c3c5c3e61|Structural placement outpaces catalytic-state prediction in AlphaFold3 models of CRISPR-Cas13a.]] · 2026-11-18 · journal
 - [[8cd26f52bdf9dbed|Sidetrak: a de novo-designed miniprotein targets the kinesin-1 coiled-coil stalk to inhibit MAP7 binding and disrupt mitochondrial transport]] · 2026-11-18 · preprint
 - [[7883cd5b341135e2|A Novel Nitric Oxide-Dependent "Molecular Switch" Mediates LTP in the Octopus vulgaris Brain through Persistent Activation of Nitric Oxide Synthase.]] · 2026-11-18 · journal
 - [[2a2d52247f567901|Massively parallel quantification and prediction of monomeric protein yield in Escherichia coli]] · 2026-11-18 · preprint
