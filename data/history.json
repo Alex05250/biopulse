@@ -23201,5 +23201,1213 @@
     "type": "new",
     "at": "2026-11-30T16:30:58+08:00",
     "fields": {}
+  },
+  {
+    "item_id": "5defde291b692f9e",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3e9814ee9cf2bc4d",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3a8729102cdba9c0",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bcbbb0efd47d1833",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "25b79acf8728be8c",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "45114c39af9f75f5",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8719621b4294532a",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2dcac7f428b4eef3",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f4b94ed190471a58",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b52c36508b8bfafb",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "de36aaf9704fcb50",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1e53bfc7e7a10712",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cc20af295eeb89d7",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "2f861a09fa4f2cd1",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1b9a9e548bb19bb0",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "551aab920c620824",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c50db6df39c36a1f",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4342ce969501f363",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "23c4caff905738fc",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "82e277f98add5f8c",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5d93d6716ef3e327",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c3f64d622d382bf3",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "00af74ca2217aeb9",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3834a1645b88d5a8",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b20c446f5a3af3b0",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "830609dbd96d658f",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5299f371a53aea41",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b37cf8f1e9f2ad3b",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6016a534abf6e303",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-15",
+        "after": "2026-11-25"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 4。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "3",
+        "after": "4"
+      }
+    }
+  },
+  {
+    "item_id": "9abb5edc1aa90bed",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2f6bbc3411e5fe65",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-19",
+        "after": "2026-11-26"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 4。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "3",
+        "after": "4"
+      }
+    }
+  },
+  {
+    "item_id": "16992bcad9426dc8",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-19",
+        "after": "2026-11-26"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "2",
+        "after": "3"
+      }
+    }
+  },
+  {
+    "item_id": "615c4b4181a9a29c",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8c96f4cf5d6b5855",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "136eeef8887f10a7",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "33db7f1fb3a6dccd",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d0f7583585cc9751",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5fc89ddf699e0bab",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7a7261cb3e333fac",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e177a306a253620c",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-09",
+        "after": "2026-11-26"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "2",
+        "after": "3"
+      }
+    }
+  },
+  {
+    "item_id": "b26d2cfa084bbc92",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "dc1ee1318f4f70aa",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8e3f7c8e8b9c46fb",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e7a402fbcf05d164",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6eaed54e24c54abd",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9edd249e48c99a84",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2ec963cd1540d24d",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-20",
+        "after": "2026-11-26"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "b39358b5c2246b3b",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "456e55b956c8dab3",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "af36d57d1d0217ab",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d8df0d84bc99c54f",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5495d0918d6974c2",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e6432bab12507305",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cd065679136de73d",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "16717424f563b17e",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d543df893e8c38b8",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a5db2798d0df45a4",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-24",
+        "after": "2026-11-27"
+      },
+      "summary": {
+        "before": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": null,
+        "after": "1"
+      },
+      "published_doi": {
+        "before": null,
+        "after": ""
+      }
+    }
+  },
+  {
+    "item_id": "4b083cac3eadc4ff",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d31a4adf0e96cbe4",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f5111d7460c45c29",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7c98d7e88ecaf26c",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "85243ab7a2634a43",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1d8ff7015d12dcf3",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cbea163f7fd4009b",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8025670b8424f19e",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b36fe629193a08e7",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8536bd3d37cfb1a1",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e26d43a0ccc93776",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e4972c2a322e8dde",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e94eb5d92b514345",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4ec0c3a3a9129af9",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bb3cee9e13f30882",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "00e4ca1b5200bc54",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0cc6bdbe8a8b2521",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d350b83a8345739b",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4007f1a1f0d7178b",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "800a91d6ee588086",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "517f08ec94956aa3",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4bdc0cc8b5a18f3d",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6c2a4019585bd422",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "84df81d69dbd0d4d",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e35862ff85788c67",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "eace13f29a2b290b",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c70df9c7a65bd57e",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d0755172ea71ef2c",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0d55d556889289cc",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bf9e990ac6bbd9cf",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9dd426ca2e19ce5a",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c6ee83657775d5d1",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-27",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "21d50b5158ac31f9",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-26",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "7b40fadbd032609e",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "587e1b1421e557ae",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "11ce3e959abdab06",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ad8c9c250897097d",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d83a76b2ed584f49",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-03",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "246bf742dcd7c2b6",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ddb4e0c6c53c5a3a",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-28",
+        "after": "2026-12-01"
+      },
+      "summary": {
+        "before": "登记更新 · UNC Lineberger Comprehensive Cancer Center · EARLY_PHASE1 · SUSPENDED。登记状态不代表疗效已证实；是否有结果请查原始登记。",
+        "after": "登记更新 · UNC Lineberger Comprehensive Cancer Center · EARLY_PHASE1 · RECRUITING。登记状态不代表疗效已证实；是否有结果请查原始登记。"
+      },
+      "status": {
+        "before": "SUSPENDED",
+        "after": "RECRUITING"
+      }
+    }
+  },
+  {
+    "item_id": "cecbb5f1365fb685",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6a1dc5c2a3825eeb",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-03",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "90ae0708baaf0e6f",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-02",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "2899f6a69b1e4f77",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-09",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "e046a1956ab6607d",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-06",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "24cf5fb44b8a7a4e",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "792002e7280756ac",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "849261af73a472db",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4de165252f0077ca",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-24",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "8709baf92b55a968",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "717e7e384f4c5a76",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-24",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "d73306e977b750ac",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-24",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "8922ae07cadf7144",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-24",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "bcc99e261a146a70",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5a5dd55fee82793f",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-23",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "e219bb86ab914278",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-27",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "a67f1fa644f94694",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c7fcaf1831450278",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-26",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "9805e85cacdb4b17",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-20",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "24dcdb0db87d8bbe",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-13",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "a977c013260f8332",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b4ef8ac98bea9e63",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-24",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "45ab19136a9f8f9a",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-24",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "bbe8534886b824e6",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-23",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "24c81a50687a33b0",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-15",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "6a6a79fd5ffdd8e9",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b3fd6d9cecbb0cd0",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-20",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "3b6176825b83b73c",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3b38d4fceaff9871",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-19",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "0f17111856081720",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-24",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "d808704c9bbce06a",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-12",
+        "after": "2026-11-30"
+      },
+      "summary": {
+        "before": "登记更新 · University Hospital Tuebingen · PHASE1, PHASE2 · NOT_YET_RECRUITING。登记状态不代表疗效已证实；是否有结果请查原始登记。",
+        "after": "登记更新 · University Hospital Tuebingen · PHASE1, PHASE2 · RECRUITING。登记状态不代表疗效已证实；是否有结果请查原始登记。"
+      },
+      "status": {
+        "before": "NOT_YET_RECRUITING",
+        "after": "RECRUITING"
+      }
+    }
+  },
+  {
+    "item_id": "460362aa706322c3",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-10",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "141b18a2eb87c62c",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-23",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "24a829313709d4b6",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6c1a549c432cb419",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a9c63c6db1d620b6",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2be7bb7e2f248bc6",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e2ae19eef772d990",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "864c27542c3c56e0",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "33c17e30efa5cedf",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b3dee4685907efe6",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ebc85e4436381845",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "31dc41da8583c6ee",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5e4d249bf8f0cdd0",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1e18973afa72ce6c",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ccd391e6acc4744a",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "96b1fa03c6f47555",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-21",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "b3d8f16b5c402cd0",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1e998e9c82492a35",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0c85d777e647a5a3",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-27",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "4fd7adca655be897",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "63051a89526a10db",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c30602589597bdc4",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-25",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "fe0b552771bb6447",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b100716391dfb700",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "36cd956906c11a02",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-25",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "a2e73ab164c7ee5e",
+    "type": "new",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7d58596e7712b22a",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-05",
+        "after": "2026-11-30"
+      }
+    }
+  },
+  {
+    "item_id": "05f0292abf1777a0",
+    "type": "updated",
+    "at": "2026-12-02T00:10:54+08:00",
+    "fields": {
+      "status": {
+        "before": "LISTED",
+        "after": "NO_LONGER_LISTED"
+      }
+    }
   }
 ]

@@ -6,10 +6,14 @@ ADCs & multispecifics · 技术
 
 ## 提及关联（不是因果）
 
-[[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[Neuralink]] [[监管与政策]] [[岗位与技能]]
+[[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[GLP-1]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[Neuralink]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 36 条
+## 相关情报 / 39 条
 
+- [[a9c63c6db1d620b6|Drug-Antidote Strategy Could Expand Antibiotic Discovery by Making Toxic Drugs Safer]] · 2026-12-01 · news
+- [[e2ae19eef772d990|Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art]] · 2026-11-30 · news
+- [[9805e85cacdb4b17|Bispecific Antibody-Based Holding/Bridging Therapy Before CAR-T in Aggressive B-Cell Lymphomas]] · 2026-11-30 · trial
+- [[24a829313709d4b6|Universal STAR-T Cell Injection in Autoimmune Kidney Diseases]] · 2026-11-30 · trial
 - [[f5be3f2b0e9a311a|Testing the Anti-cancer Drug, Glofitamab, in Patients With Mantle Cell Lymphoma (A Type of Blood Cancer) Whose Disease Returned After CAR-T Cell Therapy]] · 2026-11-23 · trial
 - [[78b81c1ac262ee61|STAT+: New biotech aims to develop next generation CAR-T for multiple myeloma]] · 2026-11-23 · news
 - [[cc1c3dcab12a8a15|AKT as a central node integrating multidrug resistance mechanisms in ovarian Cancer.]] · 2026-11-20 · journal
@@ -44,5 +48,4 @@ ADCs & multispecifics · 技术
 - [[5a844036c6925928|Preclinical modeling of trastuzumab deruxtecan in a mouse model of brain metastatic triple-negative breast cancer identifies two contributors to efficacy.]] · 2026-10-24 · journal
 - [[3f44362b7e134290|A Sensitive BLE-Enabled Wearable fNIRS Biosensor for Real-Time Monitoring and Mapping of Task-Evoked Oxygen Influxes During On-Screen Cognitive Tasks.]] · 2026-10-21 · journal
 - [[a5222ec9eb70cdf6|Scientist II, Functional Bioassays & High Throughput Screening]] · 2026-10-20 · job
-- [[9805e85cacdb4b17|Bispecific Antibody-Based Holding/Bridging Therapy Before CAR-T in Aggressive B-Cell Lymphomas]] · 2026-10-20 · trial
 - [[3b4804670112a898|Single-arm Study of IgPro20 in Adults With Secondary Immune Deficiencies Due to Hematologic Malignancies Treated With B-cell Targeting Chimeric Antigen Receptor T-cell and T-cell Redirecting Therapies]] · 2026-10-14 · trial

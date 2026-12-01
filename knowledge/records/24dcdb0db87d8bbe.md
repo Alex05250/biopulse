@@ -1,6 +1,6 @@
 # A Phase 1 Study of UB-VV500 With Rapamycin in Relapsed/Refractory Multiple Myeloma
 
-- 原站日期：2026-11-13（registry_updated）
+- 原站日期：2026-11-30（registry_updated）
 - 类型：trial
 - 首次收录：2026-11-14T21:53:05+08:00
 - 来源：[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT07735546)

@@ -8,8 +8,10 @@ Neuralink · 公司与实验室
 
 [[脑机接口]] [[ADC 与多抗]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 88 条
+## 相关情报 / 89 条
 
+- [[a2e73ab164c7ee5e|Head of Manufacturing]] · 2026-11-30 · job
+- [[7d58596e7712b22a|Software Engineer Intern, Implant]] · 2026-11-30 · job
 - [[37f23650d0dde107|Machine Learning Engineer Intern]] · 2026-11-25 · job
 - [[e7bfc10074d44592|Precise Robotically IMplanted Brain-Computer InterfacE]] · 2026-11-24 · trial
 - [[bd8934cdd34a7fe9|Manufacturing Technician, Surgery Consumables]] · 2026-11-24 · job
@@ -70,7 +72,6 @@ Neuralink · 公司与实验室
 - [[838180ce6330d419|Firmware Engineer, Robotics and Surgery Engineering]] · 2026-11-05 · job
 - [[8281452b6be7076f|Mechanical Engineer, Robotics (CONVOY)]] · 2026-11-05 · job
 - [[7ed25110c53a541a|Mechanical Engineering Intern, Brain Interfaces]] · 2026-11-05 · job
-- [[7d58596e7712b22a|Software Engineer Intern, Implant]] · 2026-11-05 · job
 - [[7ba6460161c004ee|Dimensional Quality Engineer, Metrology]] · 2026-11-05 · job
 - [[7932789cb023335b|Software Engineer Intern, BCI Applications]] · 2026-11-05 · job
 - [[6d892e5ed9d5a447|Manufacturing Material Coordinator]] · 2026-11-05 · job

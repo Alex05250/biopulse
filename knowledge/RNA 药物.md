@@ -8,14 +8,17 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 131 条
+## 相关情报 / 134 条
 
+- [[b3dee4685907efe6|STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs]] · 2026-11-30 · news
 - [[aee15ec5ec66d041|Molecular mechanisms of non‑coding RNAs in atherosclerosis and prospects for therapeutic applications (Review).]] · 2026-11-27 · journal
 - [[576861d9d5f2fa80|Engineered extracellular vesicles (EVs) as carriers for CRISPR/Cas9 therapeutics: recent advances in cargo loading and targeted delivery.]] · 2026-11-26 · journal
 - [[0855c723dbbe0824|EvoSeq: A Eukaryotic Sequence-Function Profiling Platform for AI-Guided Engineering of Genome-Editing Enzymes.]] · 2026-11-26 · journal
 - [[ee38a3b4a4ef9c3a|DNA methylation-dependent CDX1 enrichment at PVT1 exon 9 associated promoter drives overexpression of PVT1 exon 9 in aggressive prostate cancer.]] · 2026-11-25 · journal
 - [[ed648fede1a59ec2|Programmable nanomedicine for precision metabolic reprogramming: Integrating multi-omics, artificial intelligence, and RNA therapeutics in diabetes.]] · 2026-11-25 · journal
+- [[82e277f98add5f8c|Functional cooperation, adaptation and synchronization of subcellular processes in cellular neighborhoods as inferred from spatial transcriptomics]] · 2026-11-25 · preprint
 - [[5993c3646a248c99|Genetically encoded RNA strand exchange circuits for programmable protein expression and information processing in cells]] · 2026-11-25 · preprint
+- [[00af74ca2217aeb9|mRNAspect: Real-Time Quality Control of Therapeutic mRNA with N1-Methylpseudouridine Bias Correction Using Nanopore Direct RNA Sequencing]] · 2026-11-25 · preprint
 - [[df25e59e976017f5|Continuous-flow synthesis and functionalization of gold nanoparticles for diagnostics and therapy]] · 2026-11-24 · preprint
 - [[b657e9531db17e32|Poxvirus Machinery Mapped with Electron Microscopy Shows “Paired Engines”]] · 2026-11-24 · news
 - [[af986f436b3f4e77|Circular RNAs in Cancer Treatment Resistance: Evidence-Stratified Mechanisms, Candidate Biomarkers, and Resistance-Reversal Strategies.]] · 2026-11-24 · journal
