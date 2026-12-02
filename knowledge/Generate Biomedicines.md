@@ -6,16 +6,17 @@ Generate Biomedicines · 公司与实验室
 
 ## 提及关联（不是因果）
 
-[[基因编辑]] [[AI 蛋白质设计]] [[合成生物学]] [[RNA 药物]] [[ADC 与多抗]] [[监管与政策]] [[岗位与技能]]
+[[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[合成生物学]] [[RNA 药物]] [[ADC 与多抗]] [[体内 CAR-T]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 30 条
+## 相关情报 / 31 条
 
+- [[a8a391fe6c90860e|Member of Technical Staff, Biology]] · 2026-12-02 · job
+- [[449ef51decc77294|Associate Director, Clinical Data Management]] · 2026-12-01 · job
 - [[28aaf93cd2e9db5a|Careers@GenerateBiomedicines]] · 2026-11-20 · job
 - [[8f4d2dcc405a9a18|London Calling: Flagship Expands in U.K. to Build AI-Native Platform Companies]] · 2026-11-19 · news
 - [[269fcd2116f22b24|Principal Software Engineer, Applied AI]] · 2026-11-19 · job
 - [[ef03730f8626857f|Senior Manager, Clinical Trial Liaison]] · 2026-11-16 · job
 - [[c6ed4845626d90f3|Scientist I, Synthetic Biology]] · 2026-11-16 · job
-- [[449ef51decc77294|Associate Director, Clinical Data Management]] · 2026-11-13 · job
 - [[1d01498e1e8da97c|Associate Director, Biotherapeutic Production and Characterization]] · 2026-11-12 · job
 - [[247c016d9d219bf9|Senior Scientist I, Molecular Virology]] · 2026-11-10 · job
 - [[01a97690bf66d83b|Director, Clinical Scientist (Respiratory)]] · 2026-11-09 · job

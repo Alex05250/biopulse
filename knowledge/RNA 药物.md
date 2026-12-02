@@ -8,11 +8,21 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 134 条
+## 相关情报 / 145 条
 
+- [[a1ab93126ae983ec|Integration and Automation Key for Personalized Med Makers]] · 2026-12-03 · news
+- [[4b7aeb22be6789e2|Reduced Axonal Translation May Reveal Ways to Counter Aging Effects in Mice]] · 2026-12-02 · news
+- [[ed2c19c728695e31|Non-coding RNAs in cardiac development: Molecular mechanisms and signalling pathway interactions.]] · 2026-12-01 · journal
+- [[a0895b33f44abc22|Amphiregulin knockdown restricts melanoma progression: implications for apoptotic and inflammatory regulation.]] · 2026-12-01 · journal
+- [[2f698796289f04a0|Targeting CLK1 by CRISPR tools and pharmacological inhibition modulates the innate immune response and dengue virus replication.]] · 2026-12-01 · journal
+- [[12be76f502d1ba04|Rapid and Ultrasensitive CRISPR-SERS Biosensing of Circulating Tumor Cell mRNAs for Molecular Metastatic Risk Assessment.]] · 2026-12-01 · journal
 - [[b3dee4685907efe6|STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs]] · 2026-11-30 · news
+- [[6f2b2635c22ee695|From vaccines to new modalities: The expanding clinical landscape of mRNA therapeutics.]] · 2026-11-30 · journal
+- [[f63cce48d581ca93|Modeling and Therapeutic Strategies for USH2A : Lessons for Large-Gene Retinopathies.]] · 2026-11-29 · journal
+- [[0a977ffd57aecd60|Memory genes respond strongly to genetic perturbations and have CpG-depleted promoters]] · 2026-11-29 · preprint
 - [[aee15ec5ec66d041|Molecular mechanisms of non‑coding RNAs in atherosclerosis and prospects for therapeutic applications (Review).]] · 2026-11-27 · journal
 - [[576861d9d5f2fa80|Engineered extracellular vesicles (EVs) as carriers for CRISPR/Cas9 therapeutics: recent advances in cargo loading and targeted delivery.]] · 2026-11-26 · journal
+- [[557b3ef871b1054f|Discovery and functional characterization of novel non-coding variants in a case of late-onset familial cerebral cavernous malformation.]] · 2026-11-26 · journal
 - [[0855c723dbbe0824|EvoSeq: A Eukaryotic Sequence-Function Profiling Platform for AI-Guided Engineering of Genome-Editing Enzymes.]] · 2026-11-26 · journal
 - [[ee38a3b4a4ef9c3a|DNA methylation-dependent CDX1 enrichment at PVT1 exon 9 associated promoter drives overexpression of PVT1 exon 9 in aggressive prostate cancer.]] · 2026-11-25 · journal
 - [[ed648fede1a59ec2|Programmable nanomedicine for precision metabolic reprogramming: Integrating multi-omics, artificial intelligence, and RNA therapeutics in diabetes.]] · 2026-11-25 · journal
@@ -97,6 +107,7 @@ RNA therapeutics · 技术
 - [[58f9ad4313d95118|RNA-Adjusted TUFM Protein State Captures Mitochondrial Proteome Organization in Lung Adenocarcinoma.]] · 2026-11-01 · journal
 - [[56cdf6601382c2f3|Revealing HOXC6 Overexpression and Its Downstream Targets in Small Cell Lung Cancer Through Single-Cell Sequencing-Based Virtual Knockout and CRISPR-Cas9 Analysis.]] · 2026-11-01 · journal
 - [[4ad732be2e4f1970|The small protein PhrS-P, encoded by the dual-function small RNA PhrS, augments fitness of Pseudomonas aeruginosa in the presence of aminoglycosides.]] · 2026-11-01 · journal
+- [[41caf4a5a36abece|Csy4-dependent mRNA processing to produce gRNAs expressed from Pol II-recruiting promoters for inducible and tissue-specific gene modulation.]] · 2026-11-01 · journal
 - [[3d78c7ad1226b528|SecAntiGami: A Secondary-Antibody-Inspired RNA Origami for Qualitative Aptamer Validation.]] · 2026-11-01 · journal
 - [[3a7fdb4b55ccfcfd|Tumor-Specific Gene Editing Enhances Cancer Immunogenicity through Succinate Metabolism-Mediated MHC-I Reprogramming.]] · 2026-11-01 · journal
 - [[38c127d68da4bbd6|Therapy-Persistent Leukemia Is Selectively Vulnerable to SLC23A1 Restoration via Targeting KHSRP.]] · 2026-11-01 · journal

@@ -1,6 +1,6 @@
 # Microbial biosynthesis of vanillin: From substrate utilization to metabolic engineering optimization.
 
-- 原站日期：2026-11-25（published）
+- 原站日期：2026-11-26（published）
 - 类型：journal
 - 首次收录：2026-11-27T16:41:08+08:00
 - 来源：[PubMed · 合成生物学](https://doi.org/10.1016/j.biotechadv.2026.109118)

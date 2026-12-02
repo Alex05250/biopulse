@@ -8,13 +8,21 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 145 条
+## 相关情报 / 158 条
 
+- [[92078bc53a66b1fa|Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions.]] · 2026-12-01 · journal
+- [[4460c3d81a13a89c|Immunogenicity-aware profiling and redesign of de novo protein binders]] · 2026-12-01 · preprint
+- [[2ee59d39e1c249d0|Cerebra: A computationally efficient framework for accurate protein structure prediction.]] · 2026-12-01 · journal
+- [[d158ef85f9246c90|Programmable control of BMP signaling with de novo receptor-specific modules]] · 2026-11-30 · preprint
+- [[a13788c1b36e10fa|PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.]] · 2026-11-30 · journal
+- [[241a110d5fb8b492|AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding.]] · 2026-11-30 · journal
+- [[1eeb64ccdc3b0ded|Rapid Validation of AI-designed Drugs via 384-channel Parallel Kinetic Analysis in an Autonomous Laboratory]] · 2026-11-29 · preprint
 - [[c21d899fd2815d76|DASTevolve: Evolving executable protein-design programs with large language models]] · 2026-11-28 · preprint
 - [[708022b83c81df31|Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders]] · 2026-11-28 · preprint
 - [[540e58b5cb406eee|Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine.]] · 2026-11-28 · journal
 - [[e94eb5d92b514345|Automated benchmarking with structured variant effect data]] · 2026-11-27 · preprint
 - [[e6ee6655666f4604|Deep generative protein design needs a lab partner.]] · 2026-11-27 · journal
+- [[c09b62499a211542|ProFORGE: a composable sequence structure dynamics workflow validated by mechanoprotein design]] · 2026-11-27 · preprint
 - [[bb3cee9e13f30882|Adaptive Representations for Real-World Enzyme Optimization]] · 2026-11-27 · preprint
 - [[6c2a4019585bd422|Confident but misplaced: a model-free ruler for post-translational modification placement by AI structure predictors]] · 2026-11-27 · preprint
 - [[404b2913181748b3|Generating proteins with computationally predicted functions and multiple states via multimodal diffusion.]] · 2026-11-27 · journal
@@ -25,7 +33,9 @@ Protein design · 技术
 - [[3bd19da57b57791b|Corrigendum to "Controlling cell architecture with protein design" [Curr Opin Cell Biol, 96 (2025): 102569].]] · 2026-11-26 · journal
 - [[0855c723dbbe0824|EvoSeq: A Eukaryotic Sequence-Function Profiling Platform for AI-Guided Engineering of Genome-Editing Enzymes.]] · 2026-11-26 · journal
 - [[de9799cde28b1c12|Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG.]] · 2026-11-25 · journal
+- [[dad1fb0a2562e442|Human De Novo Microproteins are Intrinsically Disordered and Contain Short Linear Motifs]] · 2026-11-25 · preprint
 - [[70e1b3d74b1279f5|D-Allulose Biomanufacturing: Enzyme Engineering, Whole-Cell Biocatalysis and Process Intensification.]] · 2026-11-25 · journal
+- [[494e4f1698e05276|Engineered TasR genome editors enhance target-motif-independent editing in plants]] · 2026-11-25 · preprint
 - [[37c8825f0ba4e1b5|Spatial Metabolic Engineering of Microbial Cell Factories: Compartmentalization Strategies and Design Principles for Enhanced Bioproduction.]] · 2026-11-25 · journal
 - [[2cddbb7d1baf58c0|Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST.]] · 2026-11-25 · journal
 - [[8fb5bf4af3e6cb0d|Selective suppression and biasing of chemokine receptors CCR9 and ACKR4 through targeting CCL25 with de novo miniproteins.]] · 2026-11-24 · journal
@@ -77,6 +87,7 @@ Protein design · 技术
 - [[34d210ce12780cac|Decoupling cellular complexity: Comparative mass transport analysis of wild-type and mutant PhoE in nanoreactors.]] · 2026-11-10 · journal
 - [[247c016d9d219bf9|Senior Scientist I, Molecular Virology]] · 2026-11-10 · job
 - [[0aa9eff544d185e0|Joint protein-DNA language modeling enables prediction and engineering of DNA recognition specificity]] · 2026-11-10 · preprint
+- [[f0eaa86cfcb51f5f|Molecular engineering of zinc finger nucleases significantly enhances genome-editing efficiency in cells.]] · 2026-11-09 · journal
 - [[da545e1a254146e8|AI-driven strategies for Cas12 protein design and genome editing optimization.]] · 2026-11-09 · journal
 - [[860f112ab7b0deea|Generative design of de novo AAV vectors with unique serological profiles]] · 2026-11-09 · preprint
 - [[31814f5f965b031d|How AlphaFold 3 helps with multiscale drug discovery]] · 2026-11-09 · preprint
@@ -90,7 +101,9 @@ Protein design · 技术
 - [[5e11d4eccbfd9c9e|Protein nanocages: Programmable biomaterial platforms for therapeutics, bioimaging, and diagnostics.]] · 2026-11-04 · journal
 - [[8d2ced57b00ac24e|Decoding the landscape in biomanufacturing of xylose: metabolic bottlenecks and computation-assisted strategies.]] · 2026-11-03 · journal
 - [[294563f3e071cd1b|Senior Scientist I, Biotherapeutic Production Technologies]] · 2026-11-03 · job
+- [[e4816363c1ccc60d|Resource competition controls the length-dependence of synaptic protein synthesis]] · 2026-11-02 · preprint
 - [[fab32abe968d106b|Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets.]] · 2026-11-01 · journal
+- [[d250b89b4abb3f5d|D-Flow: Multimodal Flow Matching for D-Peptide Design.]] · 2026-11-01 · journal
 - [[cc1e58a4ee808e08|Global analysis of thermal and chemical denaturation using CheMelt: Thermodynamic dissection of highly thermostable de novo designed proteins.]] · 2026-11-01 · journal
 - [[b95c67b986633d0b|Yeast Metabolic Engineering for Carotenoid Biosynthesis: Hosts, Pathways, Strategies, and Perspectives.]] · 2026-11-01 · journal
 - [[969bb16034c8e5a5|Redesigning photoprotection: nature-inspired and synthetic biology strategies to enhance crop productivity.]] · 2026-11-01 · journal

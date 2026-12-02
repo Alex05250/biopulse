@@ -8,9 +8,16 @@ Neuralink · 公司与实验室
 
 [[脑机接口]] [[ADC 与多抗]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 89 条
+## 相关情报 / 92 条
 
-- [[a2e73ab164c7ee5e|Head of Manufacturing]] · 2026-11-30 · job
+- [[eb849a3372cc5bbc|Facilities Mechanical Specialist]] · 2026-12-02 · job
+- [[e2f8e7861b6803f3|Study Director]] · 2026-12-02 · job
+- [[b82fed6d5743a8b9|Facilities Technician]] · 2026-12-02 · job
+- [[aa3311e9bf50c9cf|Manufacturing Technician]] · 2026-12-02 · job
+- [[3838cee76e8213e2|Facilities Maintenance Specialist]] · 2026-12-02 · job
+- [[aea132dec336f224|Microfabrication Technician]] · 2026-12-01 · job
+- [[a2e73ab164c7ee5e|Head of Manufacturing]] · 2026-12-01 · job
+- [[43fafbbb7e83644b|Technical Project Lead, Silicon Engineering]] · 2026-12-01 · job
 - [[7d58596e7712b22a|Software Engineer Intern, Implant]] · 2026-11-30 · job
 - [[37f23650d0dde107|Machine Learning Engineer Intern]] · 2026-11-25 · job
 - [[e7bfc10074d44592|Precise Robotically IMplanted Brain-Computer InterfacE]] · 2026-11-24 · trial
@@ -19,7 +26,6 @@ Neuralink · 公司与实验室
 - [[666f5641cf9b25b3|Recruiting Coordinator (Part-Time)]] · 2026-11-23 · job
 - [[6a5ba7cd1d2305ad|Facilities Technician]] · 2026-11-22 · job
 - [[50dcc46a48f25c79|Environmental Health and Safety Specialist]] · 2026-11-21 · job
-- [[e2f8e7861b6803f3|Study Director]] · 2026-11-20 · job
 - [[902057c97d31f974|Associate General Counsel, Product]] · 2026-11-20 · job
 - [[ca00ef3a2c18ce79|MRI Technologist]] · 2026-11-19 · job
 - [[7b0e54ccefca80b8|Process Engineer]] · 2026-11-19 · job
@@ -27,7 +33,6 @@ Neuralink · 公司与实验室
 - [[150d8df9e32334e2|Equipment Engineer]] · 2026-11-18 · job
 - [[c4e022e066d76178|Software Engineer, Implant]] · 2026-11-17 · job
 - [[bf8fdceedfa52842|Optical Engineer]] · 2026-11-17 · job
-- [[aea132dec336f224|Microfabrication Technician]] · 2026-11-17 · job
 - [[68993d996f962ab0|Physical Design and Verification Engineer]] · 2026-11-17 · job
 - [[59b35d33fc54a53c|Neuroengineer, Next Gen]] · 2026-11-17 · job
 - [[2f3f2151f30cd520|Microfabrication Engineer (R&D)]] · 2026-11-17 · job
@@ -48,7 +53,6 @@ Neuralink · 公司与实验室
 - [[ee4e6f6e15264550|Electrical Engineer Intern, Robotics and Surgery Engineering]] · 2026-11-05 · job
 - [[ecddcc6f080d5bab|Embedded Software Engineer, Implant Embedded Systems]] · 2026-11-05 · job
 - [[ebb8561e42a5cf17|Mechanical Engineer, Surgery & Robotics]] · 2026-11-05 · job
-- [[eb849a3372cc5bbc|Facilities Mechanical Specialist]] · 2026-11-05 · job
 - [[ea5762764abfcef7|Histopathology Intern]] · 2026-11-05 · job
 - [[e577c8c3d9f13684|Project Manager, Construction Management]] · 2026-11-05 · job
 - [[df08fc920e7c1b54|Veterinary Technician]] · 2026-11-05 · job
@@ -61,7 +65,6 @@ Neuralink · 公司与实验室
 - [[b4007e9cc86089a4|Regulatory Engineer]] · 2026-11-05 · job
 - [[b3702bcb7b90c309|Software Engineer, Hippocampus]] · 2026-11-05 · job
 - [[aad89f1f11bd28e3|Veterinary Pathologist]] · 2026-11-05 · job
-- [[aa3311e9bf50c9cf|Manufacturing Technician]] · 2026-11-05 · job
 - [[a241a0bdf8920c51|Electrical Engineer Intern, Implant Embedded Systems]] · 2026-11-05 · job
 - [[90a41d8fdbf960bf|Software Engineer, BCI Applications]] · 2026-11-05 · job
 - [[8e55f7a526e23ebe|Prototyping Lab Engineer & Manager]] · 2026-11-05 · job

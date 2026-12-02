@@ -8,8 +8,9 @@ ADCs & multispecifics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[GLP-1]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[Neuralink]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 39 条
+## 相关情报 / 40 条
 
+- [[1cfa47b59af441a1|Lilly, Biolojic Design Launch Up-to-$1B+ Multi-Specific Antibody Collaboration]] · 2026-12-02 · news
 - [[a9c63c6db1d620b6|Drug-Antidote Strategy Could Expand Antibiotic Discovery by Making Toxic Drugs Safer]] · 2026-12-01 · news
 - [[e2ae19eef772d990|Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art]] · 2026-11-30 · news
 - [[9805e85cacdb4b17|Bispecific Antibody-Based Holding/Bridging Therapy Before CAR-T in Aggressive B-Cell Lymphomas]] · 2026-11-30 · trial
