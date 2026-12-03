@@ -2104,6 +2104,35 @@
     "updated_at": "2026-12-03T05:38:52+08:00"
   },
   {
+    "id": "087beee2d647b2b0",
+    "title": "利好来了！万亿级大市场！四部门重要部署→",
+    "url": "https://jxt.hubei.gov.cn/bmdt/rdjj/202612/t20261202_6139263.shtml",
+    "date": "2026-12-02",
+    "date_basis": "page_published",
+    "category": "industry",
+    "kind": "news",
+    "source": "湖北省经济和信息化厅 · 公开转载资讯",
+    "source_id": "hubei-jxt-public-news",
+    "source_refs": [
+      "hubei-jxt-public-news"
+    ],
+    "topics": [
+      "regulation",
+      "synbio"
+    ],
+    "summary": "省经信厅转载央视财经关于生物制造产业发展“十五五”规划的报道，介绍技术创新、生产升级、AI融合和产业布局等方向。本条是已读转载新闻，四部门文件原文及附件尚未核验。",
+    "market": "CN",
+    "publication_source": "央视财经",
+    "provenance": "government_republication",
+    "is_verified": true,
+    "verified_at": "2026-12-02",
+    "verified_url": "https://jxt.hubei.gov.cn/bmdt/rdjj/202612/t20261202_6139263.shtml",
+    "verification_scope": "12月2日通过浏览器读取公开新闻正文、来源和页面发布时间；12月3日整理入库。未把政府网站转载当作政策原件，未以搜索摘要补写成文日、生效日或可申请补贴。",
+    "first_seen": "2026-12-03T13:09:30+08:00",
+    "last_seen": "2026-12-02",
+    "updated_at": "2026-12-03T13:09:30+08:00"
+  },
+  {
     "id": "ff5b5a0e56f9c3d8",
     "title": "Silencing of the inhA gene via CRISPR interference modulates the THP-1 macrophage response to Mycobacterium smegmatis.",
     "url": "https://doi.org/10.1016/j.meegid.2026.106072",

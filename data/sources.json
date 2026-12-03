@@ -759,5 +759,14 @@
     "adapter": null,
     "url": "https://jy.hrbmu.edu.cn/detail/job?id=3289674",
     "note": "已读高校就业网公开完整JD；不是雇主官网确认的实时空缺。原文K/月保留，不推定币种、税口径、薪酬构成或发薪月数；不发布招聘联系方式。"
+  },
+  {
+    "id": "hubei-jxt-public-news",
+    "name": "湖北省经济和信息化厅 · 公开转载资讯",
+    "category": "industry",
+    "mode": "review",
+    "adapter": null,
+    "url": "https://jxt.hubei.gov.cn/bmdt/rdjj/202612/t20261202_6139263.shtml",
+    "note": "2026-12-02实际读取1篇署名央视财经的转载报道；2026-12-03整理入库。政府站点承载新闻不等于已核验政策原文，非全站自动采集。"
   }
 ]

@@ -390,5 +390,16 @@
       "sampled": true,
       "note": "本次逐篇原文核验1项，非全站自动采集；具体范围见记录。"
     }
+  },
+  {
+    "source_id": "hubei-jxt-public-news",
+    "state": "reviewed",
+    "checked_at": "2026-12-02",
+    "count": 1,
+    "error": "",
+    "coverage": {
+      "sampled": true,
+      "note": "实际阅读日期12月2日，12月3日整理；仅1篇转载新闻，非政策原件或全站自动采集。"
+    }
   }
 ]

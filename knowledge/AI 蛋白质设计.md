@@ -11,7 +11,7 @@ Protein design · 技术
 ## 相关情报 / 158 条
 
 - [[92078bc53a66b1fa|Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions.]] · 2026-12-01 · journal
-- [[4460c3d81a13a89c|Immunogenicity-aware profiling and redesign of de novo protein binders]] · 2026-12-01 · preprint
+- [[4460c3d81a13a89c|从“能结合”走向免疫风险评估：AI蛋白设计多一道门槛]] · 2026-12-01 · preprint
 - [[2ee59d39e1c249d0|Cerebra: A computationally efficient framework for accurate protein structure prediction.]] · 2026-12-01 · journal
 - [[d158ef85f9246c90|Programmable control of BMP signaling with de novo receptor-specific modules]] · 2026-11-30 · preprint
 - [[a13788c1b36e10fa|PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.]] · 2026-11-30 · journal

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:38:52+08:00",
+  "generated_at": "2026-12-03T13:09:30+08:00",
   "semantics": "mention-only; not causal, partnership or maturity evidence",
   "nodes": [
     {
@@ -85,7 +85,7 @@
         "生物制造"
       ],
       "note": "从实验室产率追到中试、规模化成本和供需，不把产能规划等同于实际产量。",
-      "count": 443
+      "count": 444
     },
     {
       "id": "delivery",
@@ -228,7 +228,7 @@
         "审评"
       ],
       "note": "区分征求意见稿、正式文件与实施日期；指导原则发布不意味着任何具体产品已获批。",
-      "count": 575
+      "count": 576
     },
     {
       "id": "career",
@@ -667,6 +667,16 @@
     {
       "source": "cgt",
       "target": "0b129739a637d90f",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "regulation",
+      "target": "087beee2d647b2b0",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "087beee2d647b2b0",
       "relation": "mentioned_in"
     },
     {
