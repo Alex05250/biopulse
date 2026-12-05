@@ -8,8 +8,10 @@ ADCs & multispecifics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[GLP-1]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[Neuralink]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 42 条
+## 相关情报 / 44 条
 
+- [[825a8eca8ccd6a56|Fragmentation of a bispecific antibody: mechanistic investigation and mitigation strategies for industrial formulation development.]] · 2026-12-04 · journal
+- [[2b77a5b9fb62b637|Bispecific Antibody-Based Holding/Bridging Therapy Before CAR-T in Indolent B-Cell Lymphomas]] · 2026-12-04 · trial
 - [[9b6668a2b81d5f06|Targeting MCAM and Exploiting NBS1 Loss for Effective ADC Therapy in Melanoma.]] · 2026-12-03 · journal
 - [[3b4804670112a898|Single-arm Study of IgPro20 in Adults With Secondary Immune Deficiencies Due to Hematologic Malignancies Treated With B-cell Targeting Chimeric Antigen Receptor T-cell and T-cell Redirecting Therapies]] · 2026-12-03 · trial
 - [[1cfa47b59af441a1|Lilly, Biolojic Design Launch Up-to-$1B+ Multi-Specific Antibody Collaboration]] · 2026-12-02 · news

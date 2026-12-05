@@ -8,13 +8,15 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 153 条
+## 相关情报 / 157 条
 
 - [[a1ab93126ae983ec|Integration and Automation Key for Personalized Med Makers]] · 2026-12-03 · news
 - [[5fbae4f539dc0993|Cardiac ischaemia/reperfusion injury is regulated by MItRF via PCBP2-mediated alternative splicing of THAP3.]] · 2026-12-03 · journal
 - [[ed7fbb576dfe6f5c|Gene-targeted therapies for severe hypertriglyceridemia: from RNA silencing to genome editing.]] · 2026-12-02 · journal
 - [[4b7aeb22be6789e2|Reduced Axonal Translation May Reveal Ways to Counter Aging Effects in Mice]] · 2026-12-02 · news
+- [[4b147b5bba5c8953|Condensate dynamics drive adaptive METTL3 inhibitor resistance.]] · 2026-12-02 · journal
 - [[2fe5ef14f3a066fb|Nano-enabled RNA and gene therapeutics for genetic and rare diseases: a data-driven landscape analysis.]] · 2026-12-02 · journal
+- [[ee8927986d3d1091|Abstract Supplement: Basic Science and Pathogenesis.]] · 2026-12-01 · journal
 - [[ed2c19c728695e31|Non-coding RNAs in cardiac development: Molecular mechanisms and signalling pathway interactions.]] · 2026-12-01 · journal
 - [[daa32a719ab209dc|GD3 synthase induced under serum starvation protects against cell death in human osteosarcoma cells.]] · 2026-12-01 · journal
 - [[a0895b33f44abc22|Amphiregulin knockdown restricts melanoma progression: implications for apoptotic and inflammatory regulation.]] · 2026-12-01 · journal
@@ -22,6 +24,8 @@ RNA therapeutics · 技术
 - [[2f698796289f04a0|Targeting CLK1 by CRISPR tools and pharmacological inhibition modulates the innate immune response and dengue virus replication.]] · 2026-12-01 · journal
 - [[12be76f502d1ba04|Rapid and Ultrasensitive CRISPR-SERS Biosensing of Circulating Tumor Cell mRNAs for Molecular Metastatic Risk Assessment.]] · 2026-12-01 · journal
 - [[b3dee4685907efe6|STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs]] · 2026-11-30 · news
+- [[aec33d40d038aadb|Multi-Omics Cancer Detection and Classification using Machine Learning]] · 2026-11-30 · preprint
+- [[9d0339b93444b93b|Large-scale, mechanistic insight into missplicing, intra-gene epistasis and its relevance to human cancer]] · 2026-11-30 · preprint
 - [[6f2b2635c22ee695|From vaccines to new modalities: The expanding clinical landscape of mRNA therapeutics.]] · 2026-11-30 · journal
 - [[f63cce48d581ca93|Modeling and Therapeutic Strategies for USH2A : Lessons for Large-Gene Retinopathies.]] · 2026-11-29 · journal
 - [[0a977ffd57aecd60|Memory genes respond strongly to genetic perturbations and have CpG-depleted promoters]] · 2026-11-29 · preprint

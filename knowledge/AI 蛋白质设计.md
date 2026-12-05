@@ -8,20 +8,29 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 170 条
+## 相关情报 / 178 条
 
+- [[de9799cde28b1c12|Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG.]] · 2026-12-04 · journal
+- [[4c1e84bafce76b66|RATAN-PBind: Retrieval-Augmented, Target-Aware Nomination of de novo protein binders within a characterized applicability domain.]] · 2026-12-03 · journal
+- [[31209c231e3d5dcf|HER2-Targeted Radiopharmaceutical Development by De Novo Protein Design.]] · 2026-12-03 · journal
+- [[28e455bb2239f902|StructGRPO: Structure-Feedback Reinforcement Learning for Fixed-Backbone Protein Sequence Design.]] · 2026-12-03 · journal
 - [[e9156a1a148429a5|High-throughput antibody screening with high-quality factor nanophotonics and bioprinting.]] · 2026-12-02 · journal
 - [[e8245c6b4f9b9b3f|uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries.]] · 2026-12-02 · journal
 - [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-02 · preprint
 - [[d4355bb3ce07e464|Topological characterization of combinatorial fitness landscapes using merge trees]] · 2026-12-02 · preprint
 - [[4343feb8b976afe9|Computer-Aided Engineering of the Interaction of a Thermostable Cohesin-Dockerin Pair on the Bacterial Cell Surface]] · 2026-12-02 · preprint
+- [[31dff6a111c4ac90|A general framework for modelling realistic protein evolution in time.]] · 2026-12-02 · journal
+- [[ee8927986d3d1091|Abstract Supplement: Basic Science and Pathogenesis.]] · 2026-12-01 · journal
 - [[92078bc53a66b1fa|Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions.]] · 2026-12-01 · journal
+- [[8c6cd43897d2bfab|NLA proteins: master regulators that integrate nutrient homeostasis, stress adaptation, and plant development.]] · 2026-12-01 · journal
 - [[4460c3d81a13a89c|从“能结合”走向免疫风险评估：AI蛋白设计多一道门槛]] · 2026-12-01 · preprint
 - [[335bf11bf997bb7c|Accelerating open-source biomolecular models with Claude]] · 2026-12-01 · preprint
 - [[2ee59d39e1c249d0|Cerebra: A computationally efficient framework for accurate protein structure prediction.]] · 2026-12-01 · journal
 - [[d158ef85f9246c90|Programmable control of BMP signaling with de novo receptor-specific modules]] · 2026-11-30 · preprint
+- [[ad8045825d1f824a|Alpha-Mod: Structure Prediction of Chemically Modified Peptides Using Machine Learning Force Fields]] · 2026-11-30 · preprint
 - [[a13788c1b36e10fa|PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.]] · 2026-11-30 · journal
 - [[241a110d5fb8b492|AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding.]] · 2026-11-30 · journal
+- [[2fe0d76eb68800ad|GNMCADS: Sampling For Conformation Diversity With Gaussian Network Model Guided Condition Annealed Diffusion Sampler]] · 2026-11-29 · preprint
 - [[1eeb64ccdc3b0ded|Rapid Validation of AI-designed Drugs via 384-channel Parallel Kinetic Analysis in an Autonomous Laboratory]] · 2026-11-29 · preprint
 - [[dafdc12f9b35bc25|Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?]] · 2026-11-28 · preprint
 - [[c21d899fd2815d76|DASTevolve: Evolving executable protein-design programs with large language models]] · 2026-11-28 · preprint
@@ -42,7 +51,6 @@ Protein design · 技术
 - [[89a64426e3466e92|From molecular dynamics to generative design: Engineering enzymes for predictive, programmable, and sustainable biocatalysis.]] · 2026-11-26 · journal
 - [[3bd19da57b57791b|Corrigendum to "Controlling cell architecture with protein design" [Curr Opin Cell Biol, 96 (2025): 102569].]] · 2026-11-26 · journal
 - [[0855c723dbbe0824|EvoSeq: A Eukaryotic Sequence-Function Profiling Platform for AI-Guided Engineering of Genome-Editing Enzymes.]] · 2026-11-26 · journal
-- [[de9799cde28b1c12|Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG.]] · 2026-11-25 · journal
 - [[dad1fb0a2562e442|Human De Novo Microproteins are Intrinsically Disordered and Contain Short Linear Motifs]] · 2026-11-25 · preprint
 - [[70e1b3d74b1279f5|D-Allulose Biomanufacturing: Enzyme Engineering, Whole-Cell Biocatalysis and Process Intensification.]] · 2026-11-25 · journal
 - [[494e4f1698e05276|Engineered TasR genome editors enhance target-motif-independent editing in plants]] · 2026-11-25 · preprint

@@ -8,8 +8,9 @@ Generate Biomedicines · 公司与实验室
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[合成生物学]] [[RNA 药物]] [[ADC 与多抗]] [[体内 CAR-T]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 31 条
+## 相关情报 / 32 条
 
+- [[8f180b8504cd4a04|Laboratory IT System Engineer– Sr. Engineer I]] · 2026-12-04 · job
 - [[a8a391fe6c90860e|Member of Technical Staff, Biology]] · 2026-12-02 · job
 - [[449ef51decc77294|Associate Director, Clinical Data Management]] · 2026-12-01 · job
 - [[28aaf93cd2e9db5a|Careers@GenerateBiomedicines]] · 2026-11-20 · job
