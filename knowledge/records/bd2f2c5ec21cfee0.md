@@ -1,4 +1,4 @@
-# Bioelectromagnetic and Neuromodulation-Based Strategies Targeting the Glioblastoma-Neural Interface: Mechanistic Insights and Emerging Implications for Neuro-Oncology.
+# Bioelectromagnetic and neuromodulation-based strategies targeting the glioblastoma-neural interface: Mechanistic insights and emerging implications for neuro-oncology.
 
 - 原站日期：2026-12-03（published）
 - 类型：journal

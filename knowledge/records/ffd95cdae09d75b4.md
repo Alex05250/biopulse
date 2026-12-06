@@ -1,6 +1,6 @@
 # Loss-of-function variants in CFAP57, SEPTIN4, SPEM2, and CFAP46 cause asthenoteratozoospermia.
 
-- 原站日期：2026-10-21（published）
+- 原站日期：2026-12-01（published）
 - 类型：journal
 - 首次收录：2026-11-15T13:26:01+08:00
 - 来源：[PubMed · 基因编辑](https://doi.org/10.1093/humrep/deag154)

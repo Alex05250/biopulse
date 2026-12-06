@@ -1,6 +1,6 @@
 # Gene-targeted therapies for severe hypertriglyceridemia: from RNA silencing to genome editing.
 
-- 原站日期：2026-12-02（published）
+- 原站日期：2026-12-04（published）
 - 类型：journal
 - 首次收录：2026-12-04T09:08:25+08:00
 - 来源：[PubMed · 基因编辑](https://doi.org/10.1080/14712598.2026.2773831)
