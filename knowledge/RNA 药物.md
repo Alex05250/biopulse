@@ -8,8 +8,11 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 164 条
+## 相关情报 / 167 条
 
+- [[a2efdf5d521ca40f|Emerging RNA therapeutics in pancreatic cancer: from mechanistic insights to clinical applications.]] · 2026-12-05 · journal
+- [[6ba33e3683483cfa|Catalogue kinetics: RNA turnover, evidence technologies and the moving reference annotation behind RNA biotechnology.]] · 2026-12-05 · journal
+- [[29685ccd65ec2c04|BmDLAT regulates body size and cocoon traits through dosage-dependent modulation of pyruvate dehydrogenase complex activity in the silkworm.]] · 2026-12-05 · journal
 - [[ed7fbb576dfe6f5c|Gene-targeted therapies for severe hypertriglyceridemia: from RNA silencing to genome editing.]] · 2026-12-04 · journal
 - [[b6fe6c01dd6f741d|Repressor element-1 silencing transcription factor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma.]] · 2026-12-04 · preprint
 - [[9c91b21c47dad17e|Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome.]] · 2026-12-04 · journal
