@@ -8,8 +8,10 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 182 条
+## 相关情报 / 186 条
 
+- [[68df78d195c229b1|Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity]] · 2026-12-08 · news
+- [[86bb0fc52aeb9cb8|Powering next-generation synthetic biology by de novo protein design.]] · 2026-12-06 · journal
 - [[de9799cde28b1c12|Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG.]] · 2026-12-04 · journal
 - [[4c1e84bafce76b66|RATAN-PBind: Retrieval-Augmented, Target-Aware Nomination of de novo protein binders within a characterized applicability domain.]] · 2026-12-03 · journal
 - [[31209c231e3d5dcf|HER2-Targeted Radiopharmaceutical Development by De Novo Protein Design.]] · 2026-12-03 · journal
@@ -24,6 +26,8 @@ Protein design · 技术
 - [[ee8927986d3d1091|Abstract Supplement: Basic Science and Pathogenesis.]] · 2026-12-01 · journal
 - [[92078bc53a66b1fa|Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions.]] · 2026-12-01 · journal
 - [[8c6cd43897d2bfab|NLA proteins: master regulators that integrate nutrient homeostasis, stress adaptation, and plant development.]] · 2026-12-01 · journal
+- [[77fbb5f72e686921|NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties]] · 2026-12-01 · preprint
+- [[4c7d3956322c9b8e|Module-guided Method for Ranking of Candidate Pathway Genes in Mycobacterium tuberculosis]] · 2026-12-01 · preprint
 - [[4460c3d81a13a89c|从“能结合”走向免疫风险评估：AI蛋白设计多一道门槛]] · 2026-12-01 · preprint
 - [[335bf11bf997bb7c|Accelerating open-source biomolecular models with Claude]] · 2026-12-01 · preprint
 - [[2ee59d39e1c249d0|Cerebra: A computationally efficient framework for accurate protein structure prediction.]] · 2026-12-01 · journal

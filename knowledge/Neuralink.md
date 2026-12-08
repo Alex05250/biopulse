@@ -10,6 +10,7 @@ Neuralink · 公司与实验室
 
 ## 相关情报 / 93 条
 
+- [[006a412f7debc501|Facilities Technician]] · 2026-12-07 · job
 - [[fe2a6946658e18be|Quality Engineer, Software Design Controls]] · 2026-12-04 · job
 - [[f75363ce902eadea|Robotics Engineer]] · 2026-12-04 · job
 - [[ecddcc6f080d5bab|Embedded Software Engineer, Implant Embedded Systems]] · 2026-12-04 · job
@@ -58,7 +59,6 @@ Neuralink · 公司与实验室
 - [[a241a0bdf8920c51|Electrical Engineer Intern, Implant Embedded Systems]] · 2026-12-03 · job
 - [[7b0e54ccefca80b8|Process Engineer]] · 2026-12-03 · job
 - [[666f5641cf9b25b3|Recruiting Coordinator (Part-Time)]] · 2026-12-03 · job
-- [[006a412f7debc501|HVAC Technician, Facilities]] · 2026-12-03 · job
 - [[eb849a3372cc5bbc|Facilities Mechanical Specialist]] · 2026-12-02 · job
 - [[b82fed6d5743a8b9|Facilities Technician]] · 2026-12-02 · job
 - [[aa3311e9bf50c9cf|Manufacturing Technician]] · 2026-12-02 · job

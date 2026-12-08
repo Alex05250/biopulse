@@ -8,8 +8,9 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 167 条
+## 相关情报 / 168 条
 
+- [[2fe922c387aea0c4|StockWatch: After Strong Phase III Results, Analysts Predict Billions in Sales for Argenx’s Empasiprubart]] · 2026-12-08 · news
 - [[a2efdf5d521ca40f|Emerging RNA therapeutics in pancreatic cancer: from mechanistic insights to clinical applications.]] · 2026-12-05 · journal
 - [[6ba33e3683483cfa|Catalogue kinetics: RNA turnover, evidence technologies and the moving reference annotation behind RNA biotechnology.]] · 2026-12-05 · journal
 - [[29685ccd65ec2c04|BmDLAT regulates body size and cocoon traits through dosage-dependent modulation of pyruvate dehydrogenase complex activity in the silkworm.]] · 2026-12-05 · journal

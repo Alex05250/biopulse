@@ -8,8 +8,10 @@ Generate Biomedicines · 公司与实验室
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[合成生物学]] [[RNA 药物]] [[ADC 与多抗]] [[体内 CAR-T]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 32 条
+## 相关情报 / 33 条
 
+- [[92597811c2b2e985|Associate Director, Program Management Late Stage Development]] · 2026-12-07 · job
+- [[68d3b11c79eb85ec|Director, Clinical Procurement]] · 2026-12-07 · job
 - [[8f180b8504cd4a04|Laboratory IT System Engineer– Sr. Engineer I]] · 2026-12-04 · job
 - [[a8a391fe6c90860e|Member of Technical Staff, Biology]] · 2026-12-02 · job
 - [[449ef51decc77294|Associate Director, Clinical Data Management]] · 2026-12-01 · job
@@ -30,7 +32,6 @@ Generate Biomedicines · 公司与实验室
 - [[799434930c95b57f|Senior Clinical Trial Manager]] · 2026-10-29 · job
 - [[79285961bf946c17|Principal Scientist, Target Binding]] · 2026-10-29 · job
 - [[74580e8158a2de37|Senior Manager, Vendor Management]] · 2026-10-29 · job
-- [[68d3b11c79eb85ec|Director, Clinical Procurement]] · 2026-10-28 · job
 - [[25cba8b15076cdfb|Senior Director, Clinical Operations Business & Excellence]] · 2026-10-28 · job
 - [[22adc3f299a8da11|Senior Scientist I, Computational Protein Design]] · 2026-10-21 · job
 - [[2285f93dc979ed65|Scientist I, Computational Protein Design]] · 2026-10-21 · job
