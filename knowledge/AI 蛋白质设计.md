@@ -8,17 +8,25 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 186 条
+## 相关情报 / 193 条
 
+- [[3fbde54e564bae26|Efficient search brings accessible protein design to the laptop]] · 2026-12-09 · preprint
+- [[e124b6b50b23388f|Designing de-novo proteins with low host-cell toxicity through protein language model screening]] · 2026-12-08 · preprint
+- [[7413ea80b2a09cae|AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies]] · 2026-12-08 · preprint
 - [[68df78d195c229b1|Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity]] · 2026-12-08 · news
 - [[86bb0fc52aeb9cb8|Powering next-generation synthetic biology by de novo protein design.]] · 2026-12-06 · journal
 - [[de9799cde28b1c12|Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG.]] · 2026-12-04 · journal
+- [[e11a03000cbc8f83|Structure-guided sampling with AlphaConformers for multiple protein conformation prediction]] · 2026-12-03 · preprint
+- [[db4eb756cbf556fa|Sequence-clustered active learning acceleratesAlphaFold-based mapping of peptide-bindingepitopes]] · 2026-12-03 · preprint
+- [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-03 · preprint
+- [[b7d4c5479e2291a4|Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions]] · 2026-12-03 · preprint
+- [[91c7fcd8180ece47|FlyPredictome: A structural atlas of predicted protein-protein interactions in Drosophila]] · 2026-12-03 · preprint
 - [[4c1e84bafce76b66|RATAN-PBind: Retrieval-Augmented, Target-Aware Nomination of de novo protein binders within a characterized applicability domain.]] · 2026-12-03 · journal
 - [[31209c231e3d5dcf|HER2-Targeted Radiopharmaceutical Development by De Novo Protein Design.]] · 2026-12-03 · journal
 - [[28e455bb2239f902|StructGRPO: Structure-Feedback Reinforcement Learning for Fixed-Backbone Protein Sequence Design.]] · 2026-12-03 · journal
+- [[01e97265798a5dd9|Distinct geometries, comparable interfaces: binding modes and thermodynamic implications in conventional and single domain antibodies]] · 2026-12-03 · preprint
 - [[e9156a1a148429a5|High-throughput antibody screening with high-quality factor nanophotonics and bioprinting.]] · 2026-12-02 · journal
 - [[e8245c6b4f9b9b3f|uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries.]] · 2026-12-02 · journal
-- [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-02 · preprint
 - [[d4355bb3ce07e464|Topological characterization of combinatorial fitness landscapes using merge trees]] · 2026-12-02 · preprint
 - [[4343feb8b976afe9|Computer-Aided Engineering of the Interaction of a Thermostable Cohesin-Dockerin Pair on the Bacterial Cell Surface]] · 2026-12-02 · preprint
 - [[31dff6a111c4ac90|A general framework for modelling realistic protein evolution in time.]] · 2026-12-02 · journal
@@ -65,7 +73,6 @@ Protein design · 技术
 - [[2cddbb7d1baf58c0|Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST.]] · 2026-11-25 · journal
 - [[8fb5bf4af3e6cb0d|Selective suppression and biasing of chemokine receptors CCR9 and ACKR4 through targeting CCL25 with de novo miniproteins.]] · 2026-11-24 · journal
 - [[ea0b59f63b780faf|Artificial intelligence-guided open-source CRISPR tools for designer crops.]] · 2026-11-23 · journal
-- [[91c7fcd8180ece47|FlyPredictome: A structural atlas of predicted protein-protein interactions in Drosophila]] · 2026-11-23 · preprint
 - [[315ddf949f2521f8|Concurrent neuronal activity gates persistent dendritic spine shrinkage during mGluR-induced long-term depression]] · 2026-11-23 · preprint
 - [[0f1ce92dec34a011|Predicted templates improve the prediction of antibody-antigen structures by AlphaFold 3 and Boltz-2]] · 2026-11-23 · preprint
 - [[d25b7ab4280cbd5a|A structural grammar of truncation across the human homodimer landscape]] · 2026-11-22 · preprint

@@ -10,6 +10,7 @@ Neuralink · 公司与实验室
 
 ## 相关情报 / 93 条
 
+- [[b3702bcb7b90c309|Software Engineer, Hippocampus]] · 2026-12-08 · job
 - [[006a412f7debc501|Facilities Technician]] · 2026-12-07 · job
 - [[fe2a6946658e18be|Quality Engineer, Software Design Controls]] · 2026-12-04 · job
 - [[f75363ce902eadea|Robotics Engineer]] · 2026-12-04 · job
@@ -82,7 +83,6 @@ Neuralink · 公司与实验室
 - [[ea5762764abfcef7|Histopathology Intern]] · 2026-11-05 · job
 - [[c324c026c731fe52|Electrical Engineer, Compute Architecture]] · 2026-11-05 · job
 - [[b9cd4c1205ec0949|Software Engineer, Robot Manufacturing]] · 2026-11-05 · job
-- [[b3702bcb7b90c309|Software Engineer, Hippocampus]] · 2026-11-05 · job
 - [[8e55f7a526e23ebe|Prototyping Lab Engineer & Manager]] · 2026-11-05 · job
 - [[8ad53ae8f9c632d7|Analog and Mixed-Signal IC Design Engineer Intern]] · 2026-11-05 · job
 - [[8955cdc5deeb013a|Contracts Manager]] · 2026-11-05 · job
