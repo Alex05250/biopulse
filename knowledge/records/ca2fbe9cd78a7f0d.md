@@ -1,6 +1,6 @@
 # A Study of SGT-003 Gene Therapy in Duchenne Muscular Dystrophy (INSPIRE DUCHENNE)
 
-- 原站日期：2026-11-25（registry_updated）
+- 原站日期：2026-12-10（registry_updated）
 - 类型：trial
 - 首次收录：2026-11-26T16:26:33+08:00
 - 来源：[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06138639)

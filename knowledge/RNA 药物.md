@@ -8,8 +8,12 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 168 条
+## 相关情报 / 174 条
 
+- [[ea1523baa0ecb6f2|Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses]] · 2026-12-10 · news
+- [[6fd27cdc22df1d59|Exosome-Based Therapy Pioneer Quests for High Quality]] · 2026-12-10 · news
+- [[d7a138b729ec40d4|Designed Binders for Therapeutic Modulation of Tau]] · 2026-12-09 · preprint
+- [[3db1f0c0d177a63c|SpeciefAI: Multispecies mRNA-Level Antibody Framework Generation Using Transformers.]] · 2026-12-09 · journal
 - [[2fe922c387aea0c4|StockWatch: After Strong Phase III Results, Analysts Predict Billions in Sales for Argenx’s Empasiprubart]] · 2026-12-08 · news
 - [[a2efdf5d521ca40f|Emerging RNA therapeutics in pancreatic cancer: from mechanistic insights to clinical applications.]] · 2026-12-05 · journal
 - [[6ba33e3683483cfa|Catalogue kinetics: RNA turnover, evidence technologies and the moving reference annotation behind RNA biotechnology.]] · 2026-12-05 · journal
@@ -18,6 +22,7 @@ RNA therapeutics · 技术
 - [[b6fe6c01dd6f741d|Repressor element-1 silencing transcription factor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma.]] · 2026-12-04 · preprint
 - [[9c91b21c47dad17e|Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome.]] · 2026-12-04 · journal
 - [[68b0035d0576750d|N6-methyladenosine RNA modification in neurodegenerative diseases: From molecular mechanisms to therapeutic opportunities.]] · 2026-12-04 · journal
+- [[0610ca52298c5abe|Post-transcriptional buffering in human skeletal muscle]] · 2026-12-04 · preprint
 - [[a1ab93126ae983ec|Integration and Automation Key for Personalized Med Makers]] · 2026-12-03 · news
 - [[5fbae4f539dc0993|Cardiac ischaemia/reperfusion injury is regulated by MItRF via PCBP2-mediated alternative splicing of THAP3.]] · 2026-12-03 · journal
 - [[4b7aeb22be6789e2|Reduced Axonal Translation May Reveal Ways to Counter Aging Effects in Mice]] · 2026-12-02 · news
@@ -41,6 +46,7 @@ RNA therapeutics · 技术
 - [[f63cce48d581ca93|Modeling and Therapeutic Strategies for USH2A : Lessons for Large-Gene Retinopathies.]] · 2026-11-29 · journal
 - [[0a977ffd57aecd60|Memory genes respond strongly to genetic perturbations and have CpG-depleted promoters]] · 2026-11-29 · preprint
 - [[fba6cb9633ad6014|Simultaneous Optimization of Codon Adaptation and Thermodynamic Stability in mRNA Therapeutics via Deep Reinforcement Learning]] · 2026-11-28 · preprint
+- [[89ab71a601ef33db|Structural plasticity and chemical modulation of the human de novo protein NCYM regulate its interaction with glycogen synthase kinase-3 beta.]] · 2026-11-28 · journal
 - [[3828f0c1f084dc0e|Computational and structure-based analysis of the conserved 5'-3' exoribonuclease (XRN) family in plant species suggests seven potentially functional amino acid motifs within the N-terminal catalytic core]] · 2026-11-28 · preprint
 - [[aee15ec5ec66d041|Molecular mechanisms of non‑coding RNAs in atherosclerosis and prospects for therapeutic applications (Review).]] · 2026-11-27 · journal
 - [[576861d9d5f2fa80|Engineered extracellular vesicles (EVs) as carriers for CRISPR/Cas9 therapeutics: recent advances in cargo loading and targeted delivery.]] · 2026-11-26 · journal

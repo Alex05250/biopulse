@@ -32241,5 +32241,1225 @@
         "after": "LISTED"
       }
     }
+  },
+  {
+    "item_id": "a65333ea1c427562",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "57a26ba4961c31c6",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "919f673315a9bff2",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e3a097936602f519",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "816a70f19ab9cc1a",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "29ce2869afc07f89",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "590cbd642da29467",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "dd6cbf62970f6a82",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f9561ad096ec509c",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "39036f8413a2a152",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bbf5a3b13781273a",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8ae545be1620beae",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "eb6a089a15c7025c",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "aad653670edcd150",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d8c3bc3f676a8840",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e28393b14ad69fed",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4ab4b4e0d050bc8c",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b674a7dd7243d525",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4dd90c2d2ac44e08",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d7a138b729ec40d4",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c0e8fc12a3a7f22f",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "43deddef78888952",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "fcb310d64e29c989",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3db1f0c0d177a63c",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "580acadefba1ac71",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7413ea80b2a09cae",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-08",
+        "after": "2026-12-09"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv synthetic biology，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "1ae38da5f7f0b19b",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "96e1fa26e69fab44",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "747268f84313fe5b",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "title": {
+        "before": "De novo design of RNA and nucleoprotein complexes",
+        "after": "De novo design of RNA and nucleoprotein complexes."
+      },
+      "summary": {
+        "before": "期刊题录 · 文章类型与证据请查看原文。",
+        "after": "题录索引 · Nature methods。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      }
+    }
+  },
+  {
+    "item_id": "929a155bf65c4831",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "db0d27db9396c652",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-03",
+        "after": "2026-12-07"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 4。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "3",
+        "after": "4"
+      }
+    }
+  },
+  {
+    "item_id": "335bf11bf997bb7c",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "89ab71a601ef33db",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "302157083113aecf",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0da812d6c2b02629",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8824e470f20ac90c",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9cbbc636971c2a11",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-27",
+        "after": "2026-12-09"
+      }
+    }
+  },
+  {
+    "item_id": "a6fab8980182cb49",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "70a2f82e8874d51e",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e64f5e65dff0a774",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "751fdb5de2714931",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7cbb5105c2e375fc",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "15327b9ecc7fa5ea",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "fd0e11f240900769",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a114932b75f9fbf1",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-03",
+        "after": "2026-12-04"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 4。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "3",
+        "after": "4"
+      }
+    }
+  },
+  {
+    "item_id": "14385136c9d5d162",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d9a0e9e0bc00f920",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d518d28066217442",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "eaab2bf19be3ca56",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7cd7a1590281cf5c",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0610ca52298c5abe",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cbbfe7fb90c9b79d",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "041b111c78a65850",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "fddee330bb709c94",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-01",
+        "after": "2026-12-04"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "6c2a4019585bd422",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-27",
+        "after": "2026-12-07"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "3"
+      }
+    }
+  },
+  {
+    "item_id": "88b3edd3ffcb5a64",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ac0bdbe9e4d0ae7d",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "82676deee342d357",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "89ad21684e2a4c00",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6eaed54e24c54abd",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-26",
+        "after": "2026-12-04"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "0ef23482d734d33f",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d95ac1b553d19415",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6f7d87b0e41555ba",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e6bd53f696f01b09",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e128960b2ea77bd2",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "da55c0e87fb6d998",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7151375563189231",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d99171c41b3c049c",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "22ba6b48c151da2d",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4ecd992eb2e9c002",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "981073d5a8f708f3",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5a652d069a5cb3d6",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3c1bed971f5c794a",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "de981333b73a6b73",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a86283aa94737f88",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6d34d6afabfbf57d",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a5f9d55a3630e18c",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "797b7a58db3ceb41",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2a5e13f0d772baf0",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "98483d8e01e793e8",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2f6bbc3411e5fe65",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-04",
+        "after": "2026-12-06"
+      },
+      "summary": {
+        "before": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 5。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": null,
+        "after": "5"
+      },
+      "published_doi": {
+        "before": null,
+        "after": ""
+      }
+    }
+  },
+  {
+    "item_id": "6694108e7abd0a97",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "title": {
+        "before": "Trajectory fit alone does not identify causal edges: a white-box masked ODE benchmark for trans-omics digital twins of drug action mechanisms",
+        "after": "Beyond trajectory fit: auditing structure and intervention responses in white-box trans-omics ODE models"
+      },
+      "date": {
+        "before": "2026-11-20",
+        "after": "2026-12-06"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "2",
+        "after": "3"
+      }
+    }
+  },
+  {
+    "item_id": "ae2c9c11b5b016be",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "dc8c7ba215ef6278",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d5b32c721612228b",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-02",
+        "after": "2026-12-06"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "93b97d7d80e7acfa",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8b8ba1046c5c7840",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1df0e53abb6bf9b8",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-01",
+        "after": "2026-12-06"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "2",
+        "after": "3"
+      }
+    }
+  },
+  {
+    "item_id": "a40c6f1b4b4f6d90",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-01",
+        "after": "2026-12-07"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "c6ee83657775d5d1",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-08",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "65c2a906d5c6f863",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ca2fbe9cd78a7f0d",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-25",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "5e6123eaabb1e73b",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-20",
+        "after": "2026-12-10"
+      },
+      "summary": {
+        "before": "登记更新 · CRISPR Therapeutics AG · PHASE1, PHASE2 · RECRUITING。登记状态不代表疗效已证实；是否有结果请查原始登记。",
+        "after": "登记更新 · CRISPR Therapeutics AG · PHASE1 · RECRUITING。登记状态不代表疗效已证实；是否有结果请查原始登记。"
+      },
+      "phase": {
+        "before": "PHASE1, PHASE2",
+        "after": "PHASE1"
+      }
+    }
+  },
+  {
+    "item_id": "0ed9ba723202efe6",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "05dadb94fb36a891",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "50cd75650427cda4",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-12",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "5e2b0f17b769479c",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-12",
+        "after": "2026-12-10"
+      },
+      "summary": {
+        "before": "登记更新 · AstraZeneca · PHASE1, PHASE2 · NOT_YET_RECRUITING。登记状态不代表疗效已证实；是否有结果请查原始登记。",
+        "after": "登记更新 · AstraZeneca · PHASE1, PHASE2 · RECRUITING。登记状态不代表疗效已证实；是否有结果请查原始登记。"
+      },
+      "status": {
+        "before": "NOT_YET_RECRUITING",
+        "after": "RECRUITING"
+      }
+    }
+  },
+  {
+    "item_id": "5a5dd55fee82793f",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-03",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "0f17111856081720",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-07",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "2a88b8d076d8baed",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "fafe9695411f86b1",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ff51d1600fe0051d",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-07",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "56e61c58836e45c0",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-16",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "e046a1956ab6607d",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-30",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "e011eaa88c5f5cb2",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2b01161534b60908",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3e8c2ee5f12117f6",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-03",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "d93982a8c7bf4334",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-08",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "9a839b1d30b11013",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-24",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "3e3128711d7ddecd",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3ae997295caf36e8",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-14",
+        "after": "2026-12-10"
+      },
+      "summary": {
+        "before": "登记更新 · Bristol-Myers Squibb · PHASE1 · NOT_YET_RECRUITING。登记状态不代表疗效已证实；是否有结果请查原始登记。",
+        "after": "登记更新 · Bristol-Myers Squibb · PHASE1 · RECRUITING。登记状态不代表疗效已证实；是否有结果请查原始登记。"
+      },
+      "status": {
+        "before": "NOT_YET_RECRUITING",
+        "after": "RECRUITING"
+      }
+    }
+  },
+  {
+    "item_id": "141b18a2eb87c62c",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-07",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "d73306e977b750ac",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-07",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "f34cde42ba71dbdc",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "276071e8b9a2a40e",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-12",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "cb61f842772f537c",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "78ffbd0e083ca9c0",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bd061a8800633bee",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "72962e138f6889fb",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-20",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "dac9f1eab39f4df8",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "262fd237813fd087",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f6f06be310d567ae",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a3029b80aa0781bb",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d510a30b3ea09366",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-22",
+        "after": "2026-12-09"
+      },
+      "summary": {
+        "before": "登记更新 · CRISPR Therapeutics · PHASE1, PHASE2 · NOT_YET_RECRUITING。登记状态不代表疗效已证实；是否有结果请查原始登记。",
+        "after": "登记更新 · CRISPR Therapeutics · PHASE1 · RECRUITING。登记状态不代表疗效已证实；是否有结果请查原始登记。"
+      },
+      "phase": {
+        "before": "PHASE1, PHASE2",
+        "after": "PHASE1"
+      },
+      "status": {
+        "before": "NOT_YET_RECRUITING",
+        "after": "RECRUITING"
+      }
+    }
+  },
+  {
+    "item_id": "b368f609e7c752c1",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-09",
+        "after": "2026-12-09"
+      }
+    }
+  },
+  {
+    "item_id": "8e4b71c383807c8c",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "13f8270f7b1c5297",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-23",
+        "after": "2026-12-09"
+      }
+    }
+  },
+  {
+    "item_id": "732702c93da6ad2c",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f378160954e47184",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "13403f779b5635ea",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ea1523baa0ecb6f2",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b28436ecc8ed00c8",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f0539e2dab3c0d16",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0a01d4fc23216870",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6fd27cdc22df1d59",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1b80507ceb69b952",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "73d26a551920a1da",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "caca57c2c6117015",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "50732a3c381556d7",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "03e83d2c24951547",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a0f21237cdf3625f",
+    "type": "new",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "44f7063b02866fe7",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-04",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "0c85d777e647a5a3",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-08",
+        "after": "2026-12-09"
+      }
+    }
+  },
+  {
+    "item_id": "aea132dec336f224",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-01",
+        "after": "2026-12-09"
+      }
+    }
+  },
+  {
+    "item_id": "68d3b11c79eb85ec",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "status": {
+        "before": "LISTED",
+        "after": "NO_LONGER_LISTED"
+      }
+    }
+  },
+  {
+    "item_id": "701d7d9971759690",
+    "type": "updated",
+    "at": "2026-12-10T22:32:06+08:00",
+    "fields": {
+      "status": {
+        "before": "LISTED",
+        "after": "NO_LONGER_LISTED"
+      }
+    }
   }
 ]

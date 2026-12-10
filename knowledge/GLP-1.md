@@ -8,8 +8,9 @@ GLP-1 · 靶点与管线
 
 [[基因编辑]] [[合成生物学]] [[ADC 与多抗]] [[监管与政策]]
 
-## 相关情报 / 9 条
+## 相关情报 / 10 条
 
+- [[13403f779b5635ea|Ion Cloud Nanostructures Give Neurons a Boost, Support Functional Recovery in Mice with Spinal Cord Injury]] · 2026-12-10 · news
 - [[1cfa47b59af441a1|Lilly, Biolojic Design Launch Up-to-$1B+ Multi-Specific Antibody Collaboration]] · 2026-12-02 · news
 - [[e2ae19eef772d990|Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art]] · 2026-11-30 · news
 - [[f563fa3f881773c0|Escherichia coli Nissle 1917 as a Programmable Bridge Chassis for Biomanufacturing and Host-Responsive Living Systems.]] · 2026-11-15 · journal

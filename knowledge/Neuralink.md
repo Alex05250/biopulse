@@ -10,6 +10,7 @@ Neuralink · 公司与实验室
 
 ## 相关情报 / 93 条
 
+- [[aea132dec336f224|Microfabrication Technician]] · 2026-12-09 · job
 - [[b3702bcb7b90c309|Software Engineer, Hippocampus]] · 2026-12-08 · job
 - [[006a412f7debc501|Facilities Technician]] · 2026-12-07 · job
 - [[fe2a6946658e18be|Quality Engineer, Software Design Controls]] · 2026-12-04 · job
@@ -64,7 +65,6 @@ Neuralink · 公司与实验室
 - [[b82fed6d5743a8b9|Facilities Technician]] · 2026-12-02 · job
 - [[aa3311e9bf50c9cf|Manufacturing Technician]] · 2026-12-02 · job
 - [[3838cee76e8213e2|Facilities Maintenance Specialist]] · 2026-12-02 · job
-- [[aea132dec336f224|Microfabrication Technician]] · 2026-12-01 · job
 - [[a2e73ab164c7ee5e|Head of Manufacturing]] · 2026-12-01 · job
 - [[43fafbbb7e83644b|Technical Project Lead, Silicon Engineering]] · 2026-12-01 · job
 - [[7d58596e7712b22a|Software Engineer Intern, Implant]] · 2026-11-30 · job
