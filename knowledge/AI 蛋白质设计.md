@@ -8,8 +8,11 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 205 条
+## 相关情报 / 211 条
 
+- [[2c351e10a839e3c5|AI Drug Discovery Faces Its Reality Check]] · 2026-12-11 · news
+- [[cae92beba4e87748|Rapid sequence-based screening of structure-disrupting protein mutations.]] · 2026-12-10 · journal
+- [[85f128322ed2b27c|HvWRKY33 Negatively Regulates Salt Tolerance in Barley by Modulating the Expressions of HvFAR5 and HvAATP1.]] · 2026-12-10 · journal
 - [[fcb310d64e29c989|Bindability of intrinsically disordered regions probed by de novo binder design]] · 2026-12-09 · preprint
 - [[d7a138b729ec40d4|Designed Binders for Therapeutic Modulation of Tau]] · 2026-12-09 · preprint
 - [[c0e8fc12a3a7f22f|Partial and modular design of protein binders with PartialCraft]] · 2026-12-09 · preprint
@@ -20,6 +23,7 @@ Protein design · 技术
 - [[e124b6b50b23388f|Designing de-novo proteins with low host-cell toxicity through protein language model screening]] · 2026-12-08 · preprint
 - [[96e1fa26e69fab44|Zero-shot de novo design of covalent protein binders]] · 2026-12-08 · preprint
 - [[68df78d195c229b1|Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity]] · 2026-12-08 · news
+- [[5dc5338b2c3b3558|The BORCopathies are distinguished by early-onset neurodegeneration, cerebral hypomyelination, and pontine hypoplasia]] · 2026-12-08 · preprint
 - [[580acadefba1ac71|Autonomous de novo protein binder design with Claude]] · 2026-12-08 · preprint
 - [[57a26ba4961c31c6|Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing.]] · 2026-12-08 · journal
 - [[1ae38da5f7f0b19b|From Genome Mining to Generative Design in Reverse Vaccinology.]] · 2026-12-08 · journal
@@ -27,6 +31,8 @@ Protein design · 技术
 - [[929a155bf65c4831|Computational biology for plant immunity: from structure prediction and protein-protein interactions to bioengineered disease resistance.]] · 2026-12-07 · journal
 - [[747268f84313fe5b|De novo design of RNA and nucleoprotein complexes.]] · 2026-12-07 · journal
 - [[6c2a4019585bd422|Confident but misplaced: a model-free ruler for post-translational modification placement by AI structure predictors]] · 2026-12-07 · preprint
+- [[50ecd6ffa52feb67|Epistatic rescue does not generalise between regions of the same protein, and standard cross-validation hides it]] · 2026-12-07 · preprint
+- [[398c14467718d064|Accelerating training and inference across AlphaFold3-style models via kernel and pipeline optimization]] · 2026-12-07 · preprint
 - [[86bb0fc52aeb9cb8|Powering next-generation synthetic biology by de novo protein design.]] · 2026-12-06 · journal
 - [[de9799cde28b1c12|Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG.]] · 2026-12-04 · journal
 - [[e11a03000cbc8f83|Structure-guided sampling with AlphaConformers for multiple protein conformation prediction]] · 2026-12-03 · preprint

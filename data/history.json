@@ -33461,5 +33461,2114 @@
         "after": "NO_LONGER_LISTED"
       }
     }
+  },
+  {
+    "item_id": "2c21da260ba5f739",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-13",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "59a2ddc75a609c23",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-12",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "bcb87c4a769318b3",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-03",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "b1909713f2d8a209",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-26",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "46212a99fc0ae150",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-19",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "68d5728139a095ad",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "76eb5ed77a3507c9",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4ba32e6df274cf06",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "743bf390ded7ccac",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e627b1836450f3b1",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c82229ea04514386",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "db078fbc06a15d49",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "95318ebf961aac4a",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0408d94441e6a4a6",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b95722c91ba86af8",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "title": {
+        "before": "In Vivo CRISPR Base Editing of ANGPTL3 for Durable Lipid Lowering.",
+        "after": "In vivo CRISPR base editing of ANGPTL3 for durable lipid lowering."
+      }
+    }
+  },
+  {
+    "item_id": "05b1968ced9f767f",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ca33a27246597fb4",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a756be83289a0422",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "233965f2fd0e1fd2",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b3261d5d27638b34",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c0c315a5acc01719",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "eeafceaca88a8e9e",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "da210fc2a7ec832a",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "11c1f3cb9655c792",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6220df914ff48a68",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "85f128322ed2b27c",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "25fa13b4c77c5ec9",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c493a33be4488bea",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a25d8a191bc5d8f2",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "053d59eede3eeb48",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "477f3800c97f070c",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f514f64322249d53",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "268da9c4b4d15e59",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "182314518c170618",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3b83bbcf2f4e120a",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f0007dc95f9050ff",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bcafdfad30a276de",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a40094ac51cbd9c8",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e2a52983012efef3",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "91ff6331c82961c9",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-30",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "bc2fa0ef965eaa3a",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f60c26b02d31a0b9",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "629dbd92584c3d1a",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4e42372f22d1f156",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2e56ba462b369fd6",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "26cb9670ee577546",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "93477614eb2d1d1a",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "739e57790bf711c1",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9860f928a8dd7cd8",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3fb3eba6af871914",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "635ad2c3082b39de",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "de5701f9a21b5540",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bf2e614738b1229f",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "95f56da8a14161d2",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b32bffba59a25e51",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a8da5d07280592e6",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "70570b794c2b1f78",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9ce8e40792b94423",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "83d6d5f3b3650de1",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c098c8f50c2761b1",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "201c07f440fc8b33",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "264b08241a499e17",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c2cede56c0a58bb2",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "41b10b545fe8c949",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a60f85b4de3ccc97",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "09d8a49d7dd9c9dc",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d99dac34130ad6da",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b2b81b34b05edffa",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6440c572292a27d9",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8f8ce91996ef4425",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "066c0450da70732d",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "57c972f976696cf2",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d01f44ec26b4699d",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bbdad9bb7c716b74",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1c93f4a981375fd3",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "17a1a4d033f81de4",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bfab7bfa9314c6ac",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cf9adf54685c71dd",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1694ceb02038e5d0",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "82410ed2809611a1",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "062cd94b59f8e0e0",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5dc5338b2c3b3558",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "fd681f9ff8bc9919",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "36579dbcf3ba448e",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f6b60b0e09458a52",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "558b572cea0df74b",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "231825ff5c37f820",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0b990b70c87e2dbe",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "55af5808a511f00c",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "eadc1cca01ddbdcf",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6d60187e65dbbe5b",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "23ad9187b0cd4211",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3b6b28e3ccc1d861",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8d6aa386d99b8aa7",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "70b0a2887edc636d",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3a0b3b363cfc025e",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d96501bb5eedb22f",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "41bbcb2fa321f045",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3d8095b9f039776f",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "dd1496ddd62efb24",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c563e660e078e9f9",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2f709de9e6ec5d32",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7407ad1871ea9dd1",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3fa3a123f90c17f6",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "092d05ab683f20f0",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a1114677965d0fbc",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d7f8a9dfa1eb4a33",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a393ee19bbf46b05",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2eb30084e32e6c05",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bca84b1d4235b150",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "91740b78a28e54c2",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b64f0c0db455baae",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "06e7fe3eb1fe3803",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bbf8263c727e9939",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "026dd9a0b4579da8",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "28adf600dec6d9c5",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "eca630b39564f38d",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "08c6556b44eecb0d",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "449a5ef0b541c4e6",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "965fce95c317c7c1",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "137352f4c437dcee",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "766d8d223fcb8a92",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a2569191723685b8",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "73f92ca8d9de1028",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "268666860fa2d301",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1f93832cde9b4a49",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bcd2ab8c2ce49d73",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d13698864b650821",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d2dc11018468807e",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "title": {
+        "before": "Fumonisin B1 Triggers Porcine Pulmonary Edema via Programmed Necrosis Dependent on Mitochondrial Ca 2+ Overload.",
+        "after": "Fumonisin B1 triggers porcine pulmonary edema via programmed necrosis dependent on mitochondrial Ca 2+ overload."
+      }
+    }
+  },
+  {
+    "item_id": "c4a45d0685e9dd01",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8c8dfe1602eaa0ab",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "title": {
+        "before": "Independent ppGpp-null alleles and a series of RSH mutants generated by multiplex CRISPR in Arabidopsis.",
+        "after": "Independent ppGpp-null alleles and a series of RSH mutants generated by multiplex CRISPR in Arabidopsis"
+      }
+    }
+  },
+  {
+    "item_id": "d34398f53b2dc0c3",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "title": {
+        "before": "Development and Evaluation of a Live-Attenuated Salmonella Choleraesuis ΔssaP Vaccine Candidate.",
+        "after": "Development and evaluation of a live-attenuated Salmonella Choleraesuis ΔssaP vaccine candidate."
+      }
+    }
+  },
+  {
+    "item_id": "b6fe6c01dd6f741d",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "title": {
+        "before": "Repressor element-1 silencing transcription factor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma.",
+        "after": "Repressor element-1 silencing transcriptional repressor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma"
+      }
+    }
+  },
+  {
+    "item_id": "df0f0e8a4a886d89",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1407a889e4debf35",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5a6124f079b680a9",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "e6fdfc2f26ec3791",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "title": {
+        "before": "Nucleotide Arrangement Encodes Biophysical Signatures for CRISPR Cas Classification",
+        "after": "Nucleotide Arrangement Encodes Biophysical Signatures for CRISPR–Cas Classification"
+      }
+    }
+  },
+  {
+    "item_id": "64f0176a933d159c",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "title": {
+        "before": "Development of One-Pot and Two-Step RT-RAA-Cas13a CRISPR-Based Platforms for Rapid Detection of Bovine Rotavirus.",
+        "after": "Development of one-pot and two-step RT-RAA-Cas13a CRISPR-based platforms for rapid detection of bovine rotavirus."
+      }
+    }
+  },
+  {
+    "item_id": "4f0e9f4491c3466c",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "title": {
+        "before": "​Sequential assembly, hybridization, and product release in the archaeal RNA-guided​ ​DNA nuclease TasR",
+        "after": "Sequential assembly, hybridization, and product release in the archaeal RNA-guided DNA nuclease TasR"
+      }
+    }
+  },
+  {
+    "item_id": "65107885cb443eab",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "521b7f2e5cb80983",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6411125bda733c3e",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "09e161f77ddf40c1",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8b97b20f68e9a464",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "03d0b830e3509903",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "559220f408ce071d",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b066d9c6a3be3f33",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "22c1e1b0c771f25d",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9c2137fb09e0d080",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-22",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "44ecb8a612e6b5b8",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-23",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "fb52b2f516215ba9",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-19",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "97a39f75d8c39dee",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-25",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "feedf8de4279f2e7",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-25",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "9c18d32db1de1696",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "title": {
+        "before": "Inducible and Reversible Gene Silencing in Human Non-small Cell Lung Cancer Cells by CRISPR Interference.",
+        "after": "Inducible and reversible gene silencing in human non-small cell lung cancer cells by CRISPR interference."
+      },
+      "date": {
+        "before": "2026-12-02",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "6665d25a14b35a18",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "126f5a6aaac8a24a",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-25",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "47bee6730efdce39",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "title": {
+        "before": "Prime Time for Defense: Prime Editing Recreates and Stacks Disease-Resistance Alleles in Tomato.",
+        "after": "Prime time for defense: prime editing recreates and stacks disease-resistance alleles in tomato."
+      },
+      "date": {
+        "before": "2026-11-19",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "b008e43a8ae16b22",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-18",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "37cbc8ba90cb4a62",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "title": {
+        "before": "A KNOX-BELL-Lignin Module Regulates Leaf Rolling and Drought Tolerance in Rice.",
+        "after": "A KNOX-BELL-lignin module regulates leaf rolling and drought tolerance in rice."
+      },
+      "date": {
+        "before": "2026-11-18",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "315a461d0a6c059b",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-11",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "4be48f65fa3fde55",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-30",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "b50a0308f3109364",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0b2518303c42eca1",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "db5a96cc2d0e13e2",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0a97b4dec873d12f",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a22c11ad0d9aec23",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7b3873c2c5a86177",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "518cb20730557da6",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "18a3250e7c1c76d1",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "90cb0f68fd81d356",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ca716b67ade940d4",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "fafc5cddf5376b71",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c3f920a5d533fe35",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "718653afe17028f5",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3843738f199dd32b",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4d34e18440aa0d88",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "07153137febe449b",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6c3834dca99eb2e2",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "title": {
+        "before": "A Point-of-Care Integrated Detection System for Rapid Mycobacterium leprae Detection Using RPA/CRISPR-Cas12a and Lateral Flow Assay.",
+        "after": "A point-of-care integrated detection system for rapid Mycobacterium leprae detection using RPA/CRISPR-Cas12a and lateral flow assay."
+      },
+      "date": {
+        "before": "2026-11-18",
+        "after": "2026-11-19"
+      }
+    }
+  },
+  {
+    "item_id": "7db991bdf6f95fc6",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "751de0816cf29af9",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cae92beba4e87748",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "10c1d40ce1789246",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "68018b11d0731a70",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cd276ffc70fa12b8",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cc61ddb7aa42c277",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9daa4015b5ce420b",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b8a53ac55130f221",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0896f14f648d0436",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2ad3a340f50c30ab",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7369e902bf1acd79",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d3c86d6978d6cbfb",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d33bfabe12781d61",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "79052390d64fc8bf",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0329ef7a13319adc",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6d85fec475d53b06",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3d9ec5c776453c60",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a601ce66d0f94a50",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2bc518efe7c10839",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "17d08a7882fd65d3",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ba8b890bf1ae5371",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3fc524a5c59c6341",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "aa93ea9601e75c57",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "897af6f9faf4ae4a",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9eac36781b52f2bd",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-20",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "a3d437128c619234",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-17",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "f837a23b34880dd6",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "dd6c6e2e6f0fb4ed",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "01b9f6cf18d3afa5",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "69c0496ade4fbf23",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3b2cf00a7b5e4bca",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c9e9a9ec08b9bd60",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8b8ba1046c5c7840",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-06",
+        "after": "2026-12-07"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 4。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 5。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "4",
+        "after": "5"
+      }
+    }
+  },
+  {
+    "item_id": "49ee905f28f3dcb6",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "dbca4a24bc39f3d5",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d316832f12faaf78",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bb6a71f108ccff76",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "50ecd6ffa52feb67",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e08eb92a8104dc97",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7228a4f1fa14fb92",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c7d526389a57e8f0",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0dabd4210b4f2f6a",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4734b88b2ca30d15",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d530864664e800eb",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "756a276690734a22",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0c90aafbbfb226cb",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "52653b5e3f2df362",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2ac0939acf76d45c",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "fc4f98144cb2543a",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e4aca7485ab68609",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "78ad3349d4654d8d",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c14dfab39ed20cb5",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4ccefd9298926283",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "51f2e40fd6725fbd",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "de5611af5dfb94c9",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "944d3fc38404ea8a",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "582e47d45c0822e5",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7a31e6ea20a3465e",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "46aa24c67a2f50fd",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "272cf5f097884888",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "85bcfc5afa09a0c9",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "816a6189db258704",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0b5eb8ce8a247012",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4746f472b0e09f81",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "35e098454ad21519",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ec93efa9678c87bb",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-03",
+        "after": "2026-12-08"
+      },
+      "summary": {
+        "before": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": null,
+        "after": "2"
+      },
+      "published_doi": {
+        "before": null,
+        "after": ""
+      }
+    }
+  },
+  {
+    "item_id": "c1d99223c1e7ceef",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "eea45049b3a6b989",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "99833e933382b903",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a429ebf0cf5a3836",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "398c14467718d064",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b9464f919c96bf75",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c8b52231e706cefd",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d370b3c1aeb8bba3",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0ce9d6f95ff193c8",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8922ae07cadf7144",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-07",
+        "after": "2026-12-11"
+      }
+    }
+  },
+  {
+    "item_id": "0594d78a9a1e1d4a",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1732af0899be54e9",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a9338a4bd8732f64",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-07",
+        "after": "2026-12-11"
+      }
+    }
+  },
+  {
+    "item_id": "f7033974073ef126",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6e38933c0b9ab00d",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c450932ed23f6590",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8fa55d770751a601",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-19",
+        "after": "2026-12-11"
+      }
+    }
+  },
+  {
+    "item_id": "f9d17fef3284ce88",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9c444b3a3ecf712c",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6b9a40806265ac04",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-04",
+        "after": "2026-12-11"
+      }
+    }
+  },
+  {
+    "item_id": "6cb80a291c06ac9e",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d28364583c5009d4",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-30",
+        "after": "2026-12-11"
+      }
+    }
+  },
+  {
+    "item_id": "c6ee83657775d5d1",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-10",
+        "after": "2026-12-11"
+      }
+    }
+  },
+  {
+    "item_id": "081d504d4e9abc4e",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "395a51217bfbd9cf",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-10-15",
+        "after": "2026-12-11"
+      },
+      "summary": {
+        "before": "登记更新 · Memorial Sloan Kettering Cancer Center · PHASE1 · RECRUITING。登记状态不代表疗效已证实；是否有结果请查原始登记。",
+        "after": "登记更新 · Memorial Sloan Kettering Cancer Center · PHASE1 · COMPLETED。登记状态不代表疗效已证实；是否有结果请查原始登记。"
+      },
+      "status": {
+        "before": "RECRUITING",
+        "after": "COMPLETED"
+      },
+      "enrollment": {
+        "before": {
+          "count": 32,
+          "type": "ESTIMATED"
+        },
+        "after": {
+          "count": 11,
+          "type": "ACTUAL"
+        }
+      }
+    }
+  },
+  {
+    "item_id": "ab367b3de0f15284",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f797a928905d8d97",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "85c543a854c4779f",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-24",
+        "after": "2026-12-11"
+      }
+    }
+  },
+  {
+    "item_id": "31e1523dccf295ea",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7705fd2c6f235b6f",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5572addf0c62063f",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4dd4c3151930c614",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "52d5c88562f339a6",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "40de914301eb62ee",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "13461c1006757d12",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bb1845af87d94efb",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "408f32eb7142df06",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2c351e10a839e3c5",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f4fd226227ac6299",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "22272a41ce9d72c7",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b7f9021bd6dfda71",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3479952dc674b366",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e07246616b5bde72",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6bf66c78810de3ac",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "02f8fea7c72ef332",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-08",
+        "after": "2026-12-11"
+      }
+    }
+  },
+  {
+    "item_id": "96b1fa03c6f47555",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-08",
+        "after": "2026-12-11"
+      }
+    }
+  },
+  {
+    "item_id": "e9e714b9ba0e86ca",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a59ab223594ad3f8",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "902057c97d31f974",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-04",
+        "after": "2026-12-10"
+      },
+      "summary": {
+        "before": "Neuralink · Austin, Texas, United States; South San Francisco, California, United States。技能关键词：clinical / regulatory。公开报价 $225,600 — $338,400，周期请看原文。",
+        "after": "Neuralink · Austin, Texas, United States。技能关键词：clinical / regulatory。公开报价 $225,600 — $338,400，周期请看原文。"
+      },
+      "location": {
+        "before": "Austin, Texas, United States; South San Francisco, California, United States",
+        "after": "Austin, Texas, United States"
+      }
+    }
+  },
+  {
+    "item_id": "50dcc46a48f25c79",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-04",
+        "after": "2026-12-10"
+      }
+    }
+  },
+  {
+    "item_id": "697ddacb8da4f4eb",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-04",
+        "after": "2026-12-10"
+      },
+      "summary": {
+        "before": "Neuralink · Austin, Texas, United States; South San Francisco, California, United States。技能关键词：Python。公开报价 $93,600 — $140,400，周期请看原文。",
+        "after": "Neuralink · South San Francisco, California, United States。技能关键词：Python。公开报价 $93,600 — $140,400，周期请看原文。"
+      },
+      "location": {
+        "before": "Austin, Texas, United States; South San Francisco, California, United States",
+        "after": "South San Francisco, California, United States"
+      }
+    }
+  },
+  {
+    "item_id": "b36cf08022187b6b",
+    "type": "new",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d9e06f164ec36818",
+    "type": "updated",
+    "at": "2026-12-11T23:13:37+08:00",
+    "fields": {
+      "status": {
+        "before": "LISTED",
+        "after": "NO_LONGER_LISTED"
+      }
+    }
   }
 ]

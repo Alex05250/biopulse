@@ -8,8 +8,12 @@ Neuralink · 公司与实验室
 
 [[脑机接口]] [[ADC 与多抗]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 93 条
+## 相关情报 / 94 条
 
+- [[b36cf08022187b6b|Participant Recruitment Specialist]] · 2026-12-10 · job
+- [[902057c97d31f974|Associate General Counsel, Product]] · 2026-12-10 · job
+- [[697ddacb8da4f4eb|IT Systems Administrator]] · 2026-12-10 · job
+- [[50dcc46a48f25c79|Environmental Health and Safety Specialist]] · 2026-12-10 · job
 - [[aea132dec336f224|Microfabrication Technician]] · 2026-12-09 · job
 - [[b3702bcb7b90c309|Software Engineer, Hippocampus]] · 2026-12-08 · job
 - [[006a412f7debc501|Facilities Technician]] · 2026-12-07 · job
@@ -32,7 +36,6 @@ Neuralink · 公司与实验室
 - [[aad89f1f11bd28e3|Veterinary Pathologist]] · 2026-12-04 · job
 - [[a1dabac00b71f5fd|Infrastructure Engineer, Mechanical Tooling]] · 2026-12-04 · job
 - [[90a41d8fdbf960bf|Software Engineer, BCI Applications]] · 2026-12-04 · job
-- [[902057c97d31f974|Associate General Counsel, Product]] · 2026-12-04 · job
 - [[8baad08b6805e63d|Systems Engineer - Compute]] · 2026-12-04 · job
 - [[878c9268c76a8338|Technical Recruiter]] · 2026-12-04 · job
 - [[838180ce6330d419|Firmware Engineer, Robotics and Surgery Engineering]] · 2026-12-04 · job
@@ -40,10 +43,8 @@ Neuralink · 公司与实验室
 - [[7ba6460161c004ee|Dimensional Quality Engineer, Metrology]] · 2026-12-04 · job
 - [[6d892e5ed9d5a447|Manufacturing Material Coordinator]] · 2026-12-04 · job
 - [[6a5ba7cd1d2305ad|Facilities Technician]] · 2026-12-04 · job
-- [[697ddacb8da4f4eb|IT Systems Administrator]] · 2026-12-04 · job
 - [[68993d996f962ab0|Physical Design and Verification Engineer]] · 2026-12-04 · job
 - [[59b35d33fc54a53c|Neuroengineer, Next Gen]] · 2026-12-04 · job
-- [[50dcc46a48f25c79|Environmental Health and Safety Specialist]] · 2026-12-04 · job
 - [[50cf0eef0bad4837|Software Engineer, Medical Imaging]] · 2026-12-04 · job
 - [[47c48dfa57eeaaf0|Electrical Engineer, Robotics]] · 2026-12-04 · job
 - [[383551c234ca73b5|Mechanical Engineer, Implant]] · 2026-12-04 · job

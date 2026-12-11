@@ -8,8 +8,9 @@ Generate Biomedicines · 公司与实验室
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[合成生物学]] [[RNA 药物]] [[ADC 与多抗]] [[体内 CAR-T]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 33 条
+## 相关情报 / 34 条
 
+- [[2c351e10a839e3c5|AI Drug Discovery Faces Its Reality Check]] · 2026-12-11 · news
 - [[92597811c2b2e985|Associate Director, Program Management Late Stage Development]] · 2026-12-07 · job
 - [[68d3b11c79eb85ec|Director, Clinical Procurement]] · 2026-12-07 · job
 - [[8f180b8504cd4a04|Laboratory IT System Engineer– Sr. Engineer I]] · 2026-12-04 · job

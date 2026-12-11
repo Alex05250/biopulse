@@ -8,8 +8,9 @@ ADCs & multispecifics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[GLP-1]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[Neuralink]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 47 条
+## 相关情报 / 48 条
 
+- [[2c351e10a839e3c5|AI Drug Discovery Faces Its Reality Check]] · 2026-12-11 · news
 - [[1b80507ceb69b952|Function-First Cytotoxicity Screening Cuts Antibody ID Time]] · 2026-12-10 · news
 - [[fb292797506a44c4|Delivering Wet-Lab Data to Validate AI-Designed Antibodies at Scale with RushDATA]] · 2026-12-09 · news
 - [[8e4b71c383807c8c|Study Investigating the Safety of CD19 CAR-T Cells in Relapsed/Refractory AML Expressing CD19]] · 2026-12-09 · trial

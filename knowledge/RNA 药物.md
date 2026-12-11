@@ -8,18 +8,27 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 174 条
+## 相关情报 / 184 条
 
+- [[40de914301eb62ee|Epigenomics Hits the Mark]] · 2026-12-11 · news
+- [[f4fd226227ac6299|Tunable RNA Boosts Gene Function in Haploinsufficiencies]] · 2026-12-10 · news
 - [[ea1523baa0ecb6f2|Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses]] · 2026-12-10 · news
 - [[6fd27cdc22df1d59|Exosome-Based Therapy Pioneer Quests for High Quality]] · 2026-12-10 · news
+- [[3b2cf00a7b5e4bca|Synthetic 3' Untranslated Regions Derived from Endogenous Motifs Enhance Protein Expression in Mammalian Cells]] · 2026-12-10 · preprint
+- [[053d59eede3eeb48|CRISPR Screen Identifies TOP3B as a Key Regulator in RNA Splicing]] · 2026-12-10 · preprint
 - [[d7a138b729ec40d4|Designed Binders for Therapeutic Modulation of Tau]] · 2026-12-09 · preprint
+- [[6d85fec475d53b06|Boosting plastid transgene expression with a rare self-cleaving ribozyme as an RNA-stabilizing element.]] · 2026-12-09 · journal
 - [[3db1f0c0d177a63c|SpeciefAI: Multispecies mRNA-Level Antibody Framework Generation Using Transformers.]] · 2026-12-09 · journal
+- [[201c07f440fc8b33|Polymer-Lipid Hybrid Nanoparticles Improve Transgene Insertion in the Lungs.]] · 2026-12-09 · journal
+- [[fd681f9ff8bc9919|A genome-scale siRNA perturbation atlas mapped by HiMAP-seq]] · 2026-12-08 · preprint
+- [[eadc1cca01ddbdcf|Prime editing of the FTO promoter remodels m 6 A-associated transcript stability and enhances adipogenic programming in cattle.]] · 2026-12-08 · journal
 - [[2fe922c387aea0c4|StockWatch: After Strong Phase III Results, Analysts Predict Billions in Sales for Argenx’s Empasiprubart]] · 2026-12-08 · news
+- [[52653b5e3f2df362|IsoTumorEx: A Pan-Cancer Framework to characterize Isoform-level reprogramming and biomarker signatures]] · 2026-12-07 · preprint
 - [[a2efdf5d521ca40f|Emerging RNA therapeutics in pancreatic cancer: from mechanistic insights to clinical applications.]] · 2026-12-05 · journal
 - [[6ba33e3683483cfa|Catalogue kinetics: RNA turnover, evidence technologies and the moving reference annotation behind RNA biotechnology.]] · 2026-12-05 · journal
 - [[29685ccd65ec2c04|BmDLAT regulates body size and cocoon traits through dosage-dependent modulation of pyruvate dehydrogenase complex activity in the silkworm.]] · 2026-12-05 · journal
 - [[ed7fbb576dfe6f5c|Gene-targeted therapies for severe hypertriglyceridemia: from RNA silencing to genome editing.]] · 2026-12-04 · journal
-- [[b6fe6c01dd6f741d|Repressor element-1 silencing transcription factor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma.]] · 2026-12-04 · preprint
+- [[b6fe6c01dd6f741d|Repressor element-1 silencing transcriptional repressor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma]] · 2026-12-04 · preprint
 - [[9c91b21c47dad17e|Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome.]] · 2026-12-04 · journal
 - [[68b0035d0576750d|N6-methyladenosine RNA modification in neurodegenerative diseases: From molecular mechanisms to therapeutic opportunities.]] · 2026-12-04 · journal
 - [[0610ca52298c5abe|Post-transcriptional buffering in human skeletal muscle]] · 2026-12-04 · preprint
@@ -39,6 +48,7 @@ RNA therapeutics · 技术
 - [[2f698796289f04a0|Targeting CLK1 by CRISPR tools and pharmacological inhibition modulates the innate immune response and dengue virus replication.]] · 2026-12-01 · journal
 - [[1fffd57c26be8f5a|HybriTE: Unifying RNA Secondary Structure and Biochemical Priors for Translation Efficiency Prediction via Graph Neural Networks]] · 2026-12-01 · preprint
 - [[12be76f502d1ba04|Rapid and Ultrasensitive CRISPR-SERS Biosensing of Circulating Tumor Cell mRNAs for Molecular Metastatic Risk Assessment.]] · 2026-12-01 · journal
+- [[db5a96cc2d0e13e2|Heat shock protein 70 knockdown suppresses bovine viral diarrhea virus replication in bovine turbinate cells.]] · 2026-11-30 · journal
 - [[b3dee4685907efe6|STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs]] · 2026-11-30 · news
 - [[aec33d40d038aadb|Multi-Omics Cancer Detection and Classification using Machine Learning]] · 2026-11-30 · preprint
 - [[9d0339b93444b93b|Large-scale, mechanistic insight into missplicing, intra-gene epistasis and its relevance to human cancer]] · 2026-11-30 · preprint
@@ -109,7 +119,7 @@ RNA therapeutics · 技术
 - [[4fe454917271573d|Accelerating discovery and integration from RNA to Protein with R2T2P]] · 2026-11-09 · preprint
 - [[66bff06a69a5b3b2|Analysis of the Use of shRNA in Atherosclerosis Therapy: Current Status.]] · 2026-11-07 · journal
 - [[de101281d3c53b1f|PRKN-independent mitophagy regulators in dopaminergic neurons identified by genome-wide CRISPR screening.]] · 2026-11-06 · journal
-- [[b95722c91ba86af8|In Vivo CRISPR Base Editing of ANGPTL3 for Durable Lipid Lowering.]] · 2026-11-06 · journal
+- [[b95722c91ba86af8|In vivo CRISPR base editing of ANGPTL3 for durable lipid lowering.]] · 2026-11-06 · journal
 - [[766a2f201bffa29d|RIG-I is essential for radiation-induced IFN-β production and PD-L1/PD-L2 upregulation in HPV-negative head and neck squamous cell carcinoma cells.]] · 2026-11-06 · journal
 - [[1e4a4997cd0b7620|Gene therapy for epilepsy: From SCN1A to broadened therapeutic horizons (Review).]] · 2026-11-06 · journal
 - [[e68d28a4a10f6e82|An educational activity tailored for undergraduate students on AI-driven nanobody design for targeted antiviral therapeutics.]] · 2026-11-05 · journal
