@@ -8,7 +8,7 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 211 条
+## 相关情报 / 214 条
 
 - [[2c351e10a839e3c5|AI Drug Discovery Faces Its Reality Check]] · 2026-12-11 · news
 - [[cae92beba4e87748|Rapid sequence-based screening of structure-disrupting protein mutations.]] · 2026-12-10 · journal
@@ -26,7 +26,10 @@ Protein design · 技术
 - [[5dc5338b2c3b3558|The BORCopathies are distinguished by early-onset neurodegeneration, cerebral hypomyelination, and pontine hypoplasia]] · 2026-12-08 · preprint
 - [[580acadefba1ac71|Autonomous de novo protein binder design with Claude]] · 2026-12-08 · preprint
 - [[57a26ba4961c31c6|Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing.]] · 2026-12-08 · journal
+- [[3bae8c04d55776b5|Improved global accuracy in RNA structure prediction with Nucleo]] · 2026-12-08 · preprint
 - [[1ae38da5f7f0b19b|From Genome Mining to Generative Design in Reverse Vaccinology.]] · 2026-12-08 · journal
+- [[03dafd1bfc1fc21b|De novo design of protein binders against scorpion toxins with Claude]] · 2026-12-08 · preprint
+- [[014ef9e9f126c9cf|GenomeSafeBench: Membership-Inference Auditing of Synthetic Single-Cell Expression Data]] · 2026-12-08 · preprint
 - [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-07 · preprint
 - [[929a155bf65c4831|Computational biology for plant immunity: from structure prediction and protein-protein interactions to bioengineered disease resistance.]] · 2026-12-07 · journal
 - [[747268f84313fe5b|De novo design of RNA and nucleoprotein complexes.]] · 2026-12-07 · journal

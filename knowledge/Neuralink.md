@@ -8,8 +8,12 @@ Neuralink · 公司与实验室
 
 [[脑机接口]] [[ADC 与多抗]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 94 条
+## 相关情报 / 97 条
 
+- [[8281452b6be7076f|Mechanical Engineer, Robotics (CONVOY)]] · 2026-12-11 · job
+- [[7670905e41a2bf87|Manufacturing Process Engineer]] · 2026-12-11 · job
+- [[5192a5691e4d9069|Software Engineer, Infrastructure]] · 2026-12-11 · job
+- [[4d83caf74edb9378|BCI Field Engineer]] · 2026-12-11 · job
 - [[b36cf08022187b6b|Participant Recruitment Specialist]] · 2026-12-10 · job
 - [[902057c97d31f974|Associate General Counsel, Product]] · 2026-12-10 · job
 - [[697ddacb8da4f4eb|IT Systems Administrator]] · 2026-12-10 · job
@@ -39,7 +43,6 @@ Neuralink · 公司与实验室
 - [[8baad08b6805e63d|Systems Engineer - Compute]] · 2026-12-04 · job
 - [[878c9268c76a8338|Technical Recruiter]] · 2026-12-04 · job
 - [[838180ce6330d419|Firmware Engineer, Robotics and Surgery Engineering]] · 2026-12-04 · job
-- [[8281452b6be7076f|Mechanical Engineer, Robotics (CONVOY)]] · 2026-12-04 · job
 - [[7ba6460161c004ee|Dimensional Quality Engineer, Metrology]] · 2026-12-04 · job
 - [[6d892e5ed9d5a447|Manufacturing Material Coordinator]] · 2026-12-04 · job
 - [[6a5ba7cd1d2305ad|Facilities Technician]] · 2026-12-04 · job

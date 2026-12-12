@@ -8,8 +8,10 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 184 条
+## 相关情报 / 187 条
 
+- [[d1dacc5e9fb70110|STAT+: BioNTech’s deal with founders’ new startup falls apart]] · 2026-12-11 · news
+- [[572e2327142ad94e|A prothrombotic acute-phase response to interleukin-6 in developing zebrafish.]] · 2026-12-11 · journal
 - [[40de914301eb62ee|Epigenomics Hits the Mark]] · 2026-12-11 · news
 - [[f4fd226227ac6299|Tunable RNA Boosts Gene Function in Haploinsufficiencies]] · 2026-12-10 · news
 - [[ea1523baa0ecb6f2|Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses]] · 2026-12-10 · news
@@ -30,6 +32,7 @@ RNA therapeutics · 技术
 - [[ed7fbb576dfe6f5c|Gene-targeted therapies for severe hypertriglyceridemia: from RNA silencing to genome editing.]] · 2026-12-04 · journal
 - [[b6fe6c01dd6f741d|Repressor element-1 silencing transcriptional repressor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma]] · 2026-12-04 · preprint
 - [[9c91b21c47dad17e|Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome.]] · 2026-12-04 · journal
+- [[9c224d16131ffed9|Structure-guided optimization of ionizable lipids for highly efficient liver- and spleen-biased mRNA delivery.]] · 2026-12-04 · journal
 - [[68b0035d0576750d|N6-methyladenosine RNA modification in neurodegenerative diseases: From molecular mechanisms to therapeutic opportunities.]] · 2026-12-04 · journal
 - [[0610ca52298c5abe|Post-transcriptional buffering in human skeletal muscle]] · 2026-12-04 · preprint
 - [[a1ab93126ae983ec|Integration and Automation Key for Personalized Med Makers]] · 2026-12-03 · news
