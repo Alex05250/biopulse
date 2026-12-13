@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:51:27+08:00",
+  "generated_at": "2026-12-13T21:31:08+08:00",
   "semantics": "mention-only; not causal, partnership or maturity evidence",
   "nodes": [
     {
@@ -16,7 +16,7 @@
         "先导编辑"
       ],
       "note": "关注编辑精度、递送方式、脱靶及长期随访。体外结果不能直接外推到临床。",
-      "count": 1847
+      "count": 1852
     },
     {
       "id": "protein",
@@ -33,7 +33,7 @@
         "蛋白质设计"
       ],
       "note": "区分计算预测、湿实验验证与实际药物开发，优先跟踪可重复的功能测定。",
-      "count": 214
+      "count": 217
     },
     {
       "id": "cgt",
@@ -52,7 +52,7 @@
         "CGT"
       ],
       "note": "同时追踪产品、适应症、临床分期、生产工艺和监管；试验登记不是获批。",
-      "count": 661
+      "count": 663
     },
     {
       "id": "bci",
@@ -68,7 +68,7 @@
         "脑机接口"
       ],
       "note": "区分侵入式与非侵入式，留意受试者数量、长期稳定性与真实功能终点。",
-      "count": 242
+      "count": 244
     },
     {
       "id": "synbio",
@@ -85,7 +85,7 @@
         "生物制造"
       ],
       "note": "从实验室产率追到中试、规模化成本和供需，不把产能规划等同于实际产量。",
-      "count": 556
+      "count": 569
     },
     {
       "id": "delivery",
@@ -101,7 +101,7 @@
         "脂质纳米"
       ],
       "note": "关注组织靶向、免疫原性、剂量与可制造性；递送成功并不等于临床获益。",
-      "count": 85
+      "count": 87
     },
     {
       "id": "rna",
@@ -117,7 +117,7 @@
         "小核酸"
       ],
       "note": "追踪序列设计、递送与安全性，并区分疫苗和治疗性应用。",
-      "count": 187
+      "count": 188
     },
     {
       "id": "adc",
@@ -228,7 +228,7 @@
         "审评"
       ],
       "note": "区分征求意见稿、正式文件与实施日期；指导原则发布不意味着任何具体产品已获批。",
-      "count": 716
+      "count": 720
     },
     {
       "id": "career",
@@ -250,13 +250,28 @@
   ],
   "edges": [
     {
+      "source": "cgt",
+      "target": "f96a1528e81cc9cf",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "editing",
       "target": "ef9654fa8a1d9975",
       "relation": "mentioned_in"
     },
     {
+      "source": "editing",
+      "target": "e5d424c4e833a1a3",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "glp1",
       "target": "cbf6b68cf5acfe84",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "c35b56c44a5596e0",
       "relation": "mentioned_in"
     },
     {
@@ -272,6 +287,21 @@
     {
       "source": "regulation",
       "target": "ada3ffef2da28fa0",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "aadc7365f9dba99f",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "cgt",
+      "target": "9c4ce3536980c3f8",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "editing",
+      "target": "9c4ce3536980c3f8",
       "relation": "mentioned_in"
     },
     {
@@ -302,6 +332,11 @@
     {
       "source": "cgt",
       "target": "f7033974073ef126",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "eb5efe0e329eb2b0",
       "relation": "mentioned_in"
     },
     {
@@ -430,6 +465,16 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "delivery",
+      "target": "55c167822ef337f2",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "55c167822ef337f2",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "synbio",
       "target": "5572addf0c62063f",
       "relation": "mentioned_in"
@@ -522,6 +567,16 @@
     {
       "source": "cgt",
       "target": "395a51217bfbd9cf",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "protein",
+      "target": "361a5e47ff5266f0",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "361a5e47ff5266f0",
       "relation": "mentioned_in"
     },
     {
@@ -957,11 +1012,6 @@
     {
       "source": "neuralink",
       "target": "697ddacb8da4f4eb",
-      "relation": "mentioned_in"
-    },
-    {
-      "source": "synbio",
-      "target": "68018b11d0731a70",
       "relation": "mentioned_in"
     },
     {
@@ -1600,6 +1650,11 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "protein",
+      "target": "39e55a6b0168a254",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "editing",
       "target": "2e56ba462b369fd6",
       "relation": "mentioned_in"
@@ -1742,6 +1797,11 @@
     {
       "source": "synbio",
       "target": "e124b6b50b23388f",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "protein",
+      "target": "db0d27db9396c652",
       "relation": "mentioned_in"
     },
     {
@@ -2055,6 +2115,11 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "regulation",
+      "target": "21342249427b62ca",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "editing",
       "target": "1eca3d9322aa69c5",
       "relation": "mentioned_in"
@@ -2100,6 +2165,11 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "editing",
+      "target": "05b380af51e2b547",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "protein",
       "target": "03dafd1bfc1fc21b",
       "relation": "mentioned_in"
@@ -2127,11 +2197,6 @@
     {
       "source": "editing",
       "target": "dd1496ddd62efb24",
-      "relation": "mentioned_in"
-    },
-    {
-      "source": "protein",
-      "target": "db0d27db9396c652",
       "relation": "mentioned_in"
     },
     {
@@ -2590,6 +2655,11 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "bci",
+      "target": "75e4b143c9c2577e",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "editing",
       "target": "73f92ca8d9de1028",
       "relation": "mentioned_in"
@@ -2762,6 +2832,21 @@
     {
       "source": "rna",
       "target": "29685ccd65ec2c04",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "editing",
+      "target": "2320df2ed68f8fb0",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "regulation",
+      "target": "2320df2ed68f8fb0",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "2320df2ed68f8fb0",
       "relation": "mentioned_in"
     },
     {
@@ -4190,6 +4275,11 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "synbio",
+      "target": "7bd8dff547114b76",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "cd19",
       "target": "7b70e93c2f1c5732",
       "relation": "mentioned_in"
@@ -5011,11 +5101,6 @@
     },
     {
       "source": "editing",
-      "target": "05b380af51e2b547",
-      "relation": "mentioned_in"
-    },
-    {
-      "source": "editing",
       "target": "00b3e86cd78a165a",
       "relation": "mentioned_in"
     },
@@ -5232,6 +5317,11 @@
     {
       "source": "editing",
       "target": "ca8fb9ab4f00b147",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "ca4f1b621dab6a76",
       "relation": "mentioned_in"
     },
     {
@@ -5652,6 +5742,11 @@
     {
       "source": "rna",
       "target": "68829d4e66a54ace",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "68018b11d0731a70",
       "relation": "mentioned_in"
     },
     {
@@ -6890,6 +6985,26 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "delivery",
+      "target": "fa6e966dc2f47425",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "editing",
+      "target": "fa6e966dc2f47425",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "regulation",
+      "target": "fa6e966dc2f47425",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "fa6e966dc2f47425",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "regulation",
       "target": "f57c2ca85a9aa6fd",
       "relation": "mentioned_in"
@@ -6987,6 +7102,31 @@
     {
       "source": "editing",
       "target": "cd4e3f9b5e190a5e",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "editing",
+      "target": "c7a0ed60a680fddb",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "protein",
+      "target": "c7a0ed60a680fddb",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "regulation",
+      "target": "c7a0ed60a680fddb",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "rna",
+      "target": "c7a0ed60a680fddb",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "c7a0ed60a680fddb",
       "relation": "mentioned_in"
     },
     {
@@ -7407,6 +7547,11 @@
     {
       "source": "editing",
       "target": "6460050f07e3a309",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "60d1c193b38e0af3",
       "relation": "mentioned_in"
     },
     {
@@ -8760,6 +8905,11 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "synbio",
+      "target": "8cf16f9c4f25f11d",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "editing",
       "target": "8056c4559580a086",
       "relation": "mentioned_in"
@@ -8767,6 +8917,11 @@
     {
       "source": "synbio",
       "target": "7dbce258b4f03a81",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "bci",
+      "target": "7be34574c50b3573",
       "relation": "mentioned_in"
     },
     {
@@ -11562,6 +11717,11 @@
     {
       "source": "regulation",
       "target": "271c1de55d428462",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "26c2a917f66be438",
       "relation": "mentioned_in"
     },
     {

@@ -8,8 +8,9 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 214 条
+## 相关情报 / 217 条
 
+- [[361a5e47ff5266f0|SMarT-CEEA: novel rational design strategy for enzymes applied to CALB engineering.]] · 2026-12-11 · journal
 - [[2c351e10a839e3c5|AI Drug Discovery Faces Its Reality Check]] · 2026-12-11 · news
 - [[cae92beba4e87748|Rapid sequence-based screening of structure-disrupting protein mutations.]] · 2026-12-10 · journal
 - [[85f128322ed2b27c|HvWRKY33 Negatively Regulates Salt Tolerance in Barley by Modulating the Expressions of HvFAR5 and HvAATP1.]] · 2026-12-10 · journal
@@ -20,17 +21,18 @@ Protein design · 技术
 - [[43deddef78888952|Coupled sidechain and backbone dynamics adjacent to active site tune substrate positioning in a de novo Kemp eliminase]] · 2026-12-09 · preprint
 - [[3fbde54e564bae26|Efficient search brings accessible protein design to the laptop]] · 2026-12-09 · preprint
 - [[3db1f0c0d177a63c|SpeciefAI: Multispecies mRNA-Level Antibody Framework Generation Using Transformers.]] · 2026-12-09 · journal
+- [[39e55a6b0168a254|LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes]] · 2026-12-09 · preprint
 - [[e124b6b50b23388f|Designing de-novo proteins with low host-cell toxicity through protein language model screening]] · 2026-12-08 · preprint
+- [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-08 · preprint
 - [[96e1fa26e69fab44|Zero-shot de novo design of covalent protein binders]] · 2026-12-08 · preprint
 - [[68df78d195c229b1|Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity]] · 2026-12-08 · news
 - [[5dc5338b2c3b3558|The BORCopathies are distinguished by early-onset neurodegeneration, cerebral hypomyelination, and pontine hypoplasia]] · 2026-12-08 · preprint
 - [[580acadefba1ac71|Autonomous de novo protein binder design with Claude]] · 2026-12-08 · preprint
 - [[57a26ba4961c31c6|Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing.]] · 2026-12-08 · journal
 - [[3bae8c04d55776b5|Improved global accuracy in RNA structure prediction with Nucleo]] · 2026-12-08 · preprint
-- [[1ae38da5f7f0b19b|From Genome Mining to Generative Design in Reverse Vaccinology.]] · 2026-12-08 · journal
+- [[1ae38da5f7f0b19b|From genome mining to generative design in reverse vaccinology.]] · 2026-12-08 · journal
 - [[03dafd1bfc1fc21b|De novo design of protein binders against scorpion toxins with Claude]] · 2026-12-08 · preprint
 - [[014ef9e9f126c9cf|GenomeSafeBench: Membership-Inference Auditing of Synthetic Single-Cell Expression Data]] · 2026-12-08 · preprint
-- [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-07 · preprint
 - [[929a155bf65c4831|Computational biology for plant immunity: from structure prediction and protein-protein interactions to bioengineered disease resistance.]] · 2026-12-07 · journal
 - [[747268f84313fe5b|De novo design of RNA and nucleoprotein complexes.]] · 2026-12-07 · journal
 - [[6c2a4019585bd422|Confident but misplaced: a model-free ruler for post-translational modification placement by AI structure predictors]] · 2026-12-07 · preprint
@@ -77,6 +79,7 @@ Protein design · 技术
 - [[03cfb86efd6d7b0f|Conditional Dirichlet Flow Matching for exploring the sequence space of protein families]] · 2026-11-28 · preprint
 - [[e94eb5d92b514345|Automated benchmarking with structured variant effect data]] · 2026-11-27 · preprint
 - [[e6ee6655666f4604|Deep generative protein design needs a lab partner.]] · 2026-11-27 · journal
+- [[c7a0ed60a680fddb|Synthetic biology-enabled plant molecular farming for vaccines and monoclonal antibodies.]] · 2026-11-27 · journal
 - [[c09b62499a211542|Residue-tracked design of mechanically resistant GB1 variants with ProFORGE]] · 2026-11-27 · preprint
 - [[bb3cee9e13f30882|Adaptive Representations for Real-World Enzyme Optimization]] · 2026-11-27 · preprint
 - [[404b2913181748b3|Generating proteins with computationally predicted functions and multiple states via multimodal diffusion.]] · 2026-11-27 · journal

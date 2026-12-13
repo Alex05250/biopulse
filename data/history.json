@@ -36098,5 +36098,324 @@
     "type": "new",
     "at": "2026-12-12T22:51:27+08:00",
     "fields": {}
+  },
+  {
+    "item_id": "1ae38da5f7f0b19b",
+    "type": "updated",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {
+      "title": {
+        "before": "From Genome Mining to Generative Design in Reverse Vaccinology.",
+        "after": "From genome mining to generative design in reverse vaccinology."
+      }
+    }
+  },
+  {
+    "item_id": "db0d27db9396c652",
+    "type": "updated",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-07",
+        "after": "2026-12-08"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 4。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 5。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "4",
+        "after": "5"
+      }
+    }
+  },
+  {
+    "item_id": "c7a0ed60a680fddb",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c35b56c44a5596e0",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "aadc7365f9dba99f",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "55c167822ef337f2",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "eb5efe0e329eb2b0",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "361a5e47ff5266f0",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2320df2ed68f8fb0",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7bd8dff547114b76",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ca4f1b621dab6a76",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "68018b11d0731a70",
+    "type": "updated",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-10",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "fa6e966dc2f47425",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "60d1c193b38e0af3",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8cf16f9c4f25f11d",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "26c2a917f66be438",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "75e4b143c9c2577e",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7be34574c50b3573",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4734b88b2ca30d15",
+    "type": "updated",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-07",
+        "after": "2026-12-08"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "44dabea8358e3b00",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6aa7f2f487ed8130",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6a9546c7d09f0aa8",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9da86853510f85cb",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "82410ed2809611a1",
+    "type": "updated",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {
+      "summary": {
+        "before": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": null,
+        "after": "1"
+      },
+      "published_doi": {
+        "before": null,
+        "after": ""
+      }
+    }
+  },
+  {
+    "item_id": "0de3b8c0ad352b0e",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "86f864f1706fdea0",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1d3e0132b675ad23",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "17d07cce2996af6a",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "51545fcd7c5756a4",
+    "type": "updated",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-22",
+        "after": "2026-12-08"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "2",
+        "after": "3"
+      }
+    }
+  },
+  {
+    "item_id": "c06289572130bae7",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "39e55a6b0168a254",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ead2ac8b61682904",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "21342249427b62ca",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "05b380af51e2b547",
+    "type": "updated",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {
+      "title": {
+        "before": "Imputing transcriptome-wide CRISPR perturbation responses from small gene panels",
+        "after": "Predicting transcriptome-wide responses to genetic and chemical perturbations from a small gene panel"
+      },
+      "date": {
+        "before": "2026-12-02",
+        "after": "2026-12-08"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "93c9bb3459f0a739",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "dfe7fd875e84815b",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9c4ce3536980c3f8",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7acbfaf6a87ae01c",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f96a1528e81cc9cf",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e5d424c4e833a1a3",
+    "type": "new",
+    "at": "2026-12-13T21:31:08+08:00",
+    "fields": {}
   }
 ]

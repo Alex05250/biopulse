@@ -8,7 +8,7 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 187 条
+## 相关情报 / 188 条
 
 - [[d1dacc5e9fb70110|STAT+: BioNTech’s deal with founders’ new startup falls apart]] · 2026-12-11 · news
 - [[572e2327142ad94e|A prothrombotic acute-phase response to interleukin-6 in developing zebrafish.]] · 2026-12-11 · journal
@@ -61,6 +61,7 @@ RNA therapeutics · 技术
 - [[fba6cb9633ad6014|Simultaneous Optimization of Codon Adaptation and Thermodynamic Stability in mRNA Therapeutics via Deep Reinforcement Learning]] · 2026-11-28 · preprint
 - [[89ab71a601ef33db|Structural plasticity and chemical modulation of the human de novo protein NCYM regulate its interaction with glycogen synthase kinase-3 beta.]] · 2026-11-28 · journal
 - [[3828f0c1f084dc0e|Computational and structure-based analysis of the conserved 5'-3' exoribonuclease (XRN) family in plant species suggests seven potentially functional amino acid motifs within the N-terminal catalytic core]] · 2026-11-28 · preprint
+- [[c7a0ed60a680fddb|Synthetic biology-enabled plant molecular farming for vaccines and monoclonal antibodies.]] · 2026-11-27 · journal
 - [[aee15ec5ec66d041|Molecular mechanisms of non‑coding RNAs in atherosclerosis and prospects for therapeutic applications (Review).]] · 2026-11-27 · journal
 - [[576861d9d5f2fa80|Engineered extracellular vesicles (EVs) as carriers for CRISPR/Cas9 therapeutics: recent advances in cargo loading and targeted delivery.]] · 2026-11-26 · journal
 - [[557b3ef871b1054f|Discovery and functional characterization of novel non-coding variants in a case of late-onset familial cerebral cavernous malformation.]] · 2026-11-26 · journal
