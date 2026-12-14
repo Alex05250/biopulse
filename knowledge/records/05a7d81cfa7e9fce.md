@@ -1,6 +1,6 @@
 # Study of LX2006 Gene Therapy in Friedreich Ataxia Cardiomyopathy
 
-- 原站日期：2026-11-17（registry_updated）
+- 原站日期：2026-12-14（registry_updated）
 - 类型：trial
 - 首次收录：2026-11-18T15:34:51+08:00
 - 来源：[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT07721025)

@@ -1,6 +1,6 @@
 # P-CD19CD20-ALLO1 Allogeneic CAR-T Cells in the Treatment of Subjects With B Cell Malignancies
 
-- 原站日期：2026-11-24（registry_updated）
+- 原站日期：2026-12-14（registry_updated）
 - 类型：trial
 - 首次收录：2026-11-25T16:40:55+08:00
 - 来源：[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06014762)

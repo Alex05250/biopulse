@@ -8,7 +8,7 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 217 条
+## 相关情报 / 218 条
 
 - [[361a5e47ff5266f0|SMarT-CEEA: novel rational design strategy for enzymes applied to CALB engineering.]] · 2026-12-11 · journal
 - [[2c351e10a839e3c5|AI Drug Discovery Faces Its Reality Check]] · 2026-12-11 · news
@@ -23,7 +23,6 @@ Protein design · 技术
 - [[3db1f0c0d177a63c|SpeciefAI: Multispecies mRNA-Level Antibody Framework Generation Using Transformers.]] · 2026-12-09 · journal
 - [[39e55a6b0168a254|LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes]] · 2026-12-09 · preprint
 - [[e124b6b50b23388f|Designing de-novo proteins with low host-cell toxicity through protein language model screening]] · 2026-12-08 · preprint
-- [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-08 · preprint
 - [[96e1fa26e69fab44|Zero-shot de novo design of covalent protein binders]] · 2026-12-08 · preprint
 - [[68df78d195c229b1|Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity]] · 2026-12-08 · news
 - [[5dc5338b2c3b3558|The BORCopathies are distinguished by early-onset neurodegeneration, cerebral hypomyelination, and pontine hypoplasia]] · 2026-12-08 · preprint
@@ -39,6 +38,7 @@ Protein design · 技术
 - [[50ecd6ffa52feb67|Epistatic rescue does not generalise between regions of the same protein, and standard cross-validation hides it]] · 2026-12-07 · preprint
 - [[398c14467718d064|Accelerating training and inference across AlphaFold3-style models via kernel and pipeline optimization]] · 2026-12-07 · preprint
 - [[86bb0fc52aeb9cb8|Powering next-generation synthetic biology by de novo protein design.]] · 2026-12-06 · journal
+- [[fb33273c3539afbf|PRIME: A modular plasmid-based platform for establishing orthogonal replicons across bacteria.]] · 2026-12-04 · journal
 - [[de9799cde28b1c12|Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG.]] · 2026-12-04 · journal
 - [[e11a03000cbc8f83|Structure-guided sampling with AlphaConformers for multiple protein conformation prediction]] · 2026-12-03 · preprint
 - [[db4eb756cbf556fa|Sequence-clustered active learning acceleratesAlphaFold-based mapping of peptide-bindingepitopes]] · 2026-12-03 · preprint
@@ -50,6 +50,7 @@ Protein design · 技术
 - [[01e97265798a5dd9|Distinct geometries, comparable interfaces: binding modes and thermodynamic implications in conventional and single domain antibodies]] · 2026-12-03 · preprint
 - [[e9156a1a148429a5|High-throughput antibody screening with high-quality factor nanophotonics and bioprinting.]] · 2026-12-02 · journal
 - [[e8245c6b4f9b9b3f|uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries.]] · 2026-12-02 · journal
+- [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-02 · preprint
 - [[d4355bb3ce07e464|Topological characterization of combinatorial fitness landscapes using merge trees]] · 2026-12-02 · preprint
 - [[4343feb8b976afe9|Computer-Aided Engineering of the Interaction of a Thermostable Cohesin-Dockerin Pair on the Bacterial Cell Surface]] · 2026-12-02 · preprint
 - [[31dff6a111c4ac90|A general framework for modelling realistic protein evolution in time.]] · 2026-12-02 · journal
