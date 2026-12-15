@@ -8,9 +8,11 @@ Neuralink · 公司与实验室
 
 [[脑机接口]] [[ADC 与多抗]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 98 条
+## 相关情报 / 100 条
 
-- [[54130b811c29c3a2|Safety and Effectiveness of the Neuralink N1 Brain-Computer Interface for Neural Control of External Devices]] · 2026-12-14 · trial
+- [[54130b811c29c3a2|Safety and Effectiveness of the Neuralink N1 Brain-Computer Interface for Neural Control of External Devices]] · 2026-12-15 · trial
+- [[107455a29581e750|Quality Assurance Specialist]] · 2026-12-15 · job
+- [[1d429e8b377ad44e|Quality Engineering Technician]] · 2026-12-14 · job
 - [[8281452b6be7076f|Mechanical Engineer, Robotics (CONVOY)]] · 2026-12-11 · job
 - [[7670905e41a2bf87|Manufacturing Process Engineer]] · 2026-12-11 · job
 - [[5192a5691e4d9069|Software Engineer, Infrastructure]] · 2026-12-11 · job

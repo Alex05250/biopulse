@@ -8,20 +8,24 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 218 条
+## 相关情报 / 221 条
 
 - [[361a5e47ff5266f0|SMarT-CEEA: novel rational design strategy for enzymes applied to CALB engineering.]] · 2026-12-11 · journal
 - [[2c351e10a839e3c5|AI Drug Discovery Faces Its Reality Check]] · 2026-12-11 · news
 - [[cae92beba4e87748|Rapid sequence-based screening of structure-disrupting protein mutations.]] · 2026-12-10 · journal
 - [[85f128322ed2b27c|HvWRKY33 Negatively Regulates Salt Tolerance in Barley by Modulating the Expressions of HvFAR5 and HvAATP1.]] · 2026-12-10 · journal
+- [[7c7254af74c92e2a|Borrowing Structure: Transplanting MSA-Encoded Structural Information in AlphaFold 3]] · 2026-12-10 · preprint
+- [[4dd5c7fed11e2739|AFilter: Improved Antibody Epitope Prediction by Machine Learning-Optimized Interface Energy Filtering of AlphaFold3-Predicted Complex]] · 2026-12-10 · preprint
 - [[fcb310d64e29c989|Bindability of intrinsically disordered regions probed by de novo binder design]] · 2026-12-09 · preprint
 - [[d7a138b729ec40d4|Designed Binders for Therapeutic Modulation of Tau]] · 2026-12-09 · preprint
 - [[c0e8fc12a3a7f22f|Partial and modular design of protein binders with PartialCraft]] · 2026-12-09 · preprint
+- [[a7288b02b74a901c|SEAMS: Compiling atomic interface chemistry for zero-shot biomolecular reasoning and agent workflows]] · 2026-12-09 · preprint
 - [[7413ea80b2a09cae|AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies]] · 2026-12-09 · preprint
 - [[43deddef78888952|Coupled sidechain and backbone dynamics adjacent to active site tune substrate positioning in a de novo Kemp eliminase]] · 2026-12-09 · preprint
 - [[3fbde54e564bae26|Efficient search brings accessible protein design to the laptop]] · 2026-12-09 · preprint
 - [[3db1f0c0d177a63c|SpeciefAI: Multispecies mRNA-Level Antibody Framework Generation Using Transformers.]] · 2026-12-09 · journal
 - [[39e55a6b0168a254|LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes]] · 2026-12-09 · preprint
+- [[398c14467718d064|Accelerating training and inference across AlphaFold3-style models via kernel and pipeline optimization]] · 2026-12-09 · preprint
 - [[e124b6b50b23388f|Designing de-novo proteins with low host-cell toxicity through protein language model screening]] · 2026-12-08 · preprint
 - [[96e1fa26e69fab44|Zero-shot de novo design of covalent protein binders]] · 2026-12-08 · preprint
 - [[68df78d195c229b1|Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity]] · 2026-12-08 · news
@@ -36,7 +40,6 @@ Protein design · 技术
 - [[747268f84313fe5b|De novo design of RNA and nucleoprotein complexes.]] · 2026-12-07 · journal
 - [[6c2a4019585bd422|Confident but misplaced: a model-free ruler for post-translational modification placement by AI structure predictors]] · 2026-12-07 · preprint
 - [[50ecd6ffa52feb67|Epistatic rescue does not generalise between regions of the same protein, and standard cross-validation hides it]] · 2026-12-07 · preprint
-- [[398c14467718d064|Accelerating training and inference across AlphaFold3-style models via kernel and pipeline optimization]] · 2026-12-07 · preprint
 - [[86bb0fc52aeb9cb8|Powering next-generation synthetic biology by de novo protein design.]] · 2026-12-06 · journal
 - [[fb33273c3539afbf|PRIME: A modular plasmid-based platform for establishing orthogonal replicons across bacteria.]] · 2026-12-04 · journal
 - [[de9799cde28b1c12|Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG.]] · 2026-12-04 · journal

@@ -8,7 +8,7 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 188 条
+## 相关情报 / 189 条
 
 - [[d1dacc5e9fb70110|STAT+: BioNTech’s deal with founders’ new startup falls apart]] · 2026-12-11 · news
 - [[572e2327142ad94e|A prothrombotic acute-phase response to interleukin-6 in developing zebrafish.]] · 2026-12-11 · journal
@@ -16,11 +16,14 @@ RNA therapeutics · 技术
 - [[f4fd226227ac6299|Tunable RNA Boosts Gene Function in Haploinsufficiencies]] · 2026-12-10 · news
 - [[ea1523baa0ecb6f2|Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses]] · 2026-12-10 · news
 - [[6fd27cdc22df1d59|Exosome-Based Therapy Pioneer Quests for High Quality]] · 2026-12-10 · news
+- [[47d915f1b572128b|Deep Connectivity of Unproductive Splicing Networks Shapes Gene Expression in Cancer]] · 2026-12-10 · preprint
 - [[3b2cf00a7b5e4bca|Synthetic 3' Untranslated Regions Derived from Endogenous Motifs Enhance Protein Expression in Mammalian Cells]] · 2026-12-10 · preprint
 - [[053d59eede3eeb48|CRISPR Screen Identifies TOP3B as a Key Regulator in RNA Splicing]] · 2026-12-10 · preprint
 - [[d7a138b729ec40d4|Designed Binders for Therapeutic Modulation of Tau]] · 2026-12-09 · preprint
+- [[82e277f98add5f8c|Functional cooperation, adaptation and synchronization of subcellular processes in cellular neighborhoods as inferred from spatial transcriptomics]] · 2026-12-09 · preprint
 - [[6d85fec475d53b06|Boosting plastid transgene expression with a rare self-cleaving ribozyme as an RNA-stabilizing element.]] · 2026-12-09 · journal
 - [[3db1f0c0d177a63c|SpeciefAI: Multispecies mRNA-Level Antibody Framework Generation Using Transformers.]] · 2026-12-09 · journal
+- [[3828f0c1f084dc0e|Computational and structure-based analysis of the conserved 5'-3' exoribonuclease (XRN) family in plant species suggests seven potentially functional amino acid motifs within the N-terminal catalytic core]] · 2026-12-09 · preprint
 - [[201c07f440fc8b33|Polymer-Lipid Hybrid Nanoparticles Improve Transgene Insertion in the Lungs.]] · 2026-12-09 · journal
 - [[fd681f9ff8bc9919|A genome-scale siRNA perturbation atlas mapped by HiMAP-seq]] · 2026-12-08 · preprint
 - [[eadc1cca01ddbdcf|Prime editing of the FTO promoter remodels m 6 A-associated transcript stability and enhances adipogenic programming in cattle.]] · 2026-12-08 · journal
@@ -60,7 +63,6 @@ RNA therapeutics · 技术
 - [[0a977ffd57aecd60|Memory genes respond strongly to genetic perturbations and have CpG-depleted promoters]] · 2026-11-29 · preprint
 - [[fba6cb9633ad6014|Simultaneous Optimization of Codon Adaptation and Thermodynamic Stability in mRNA Therapeutics via Deep Reinforcement Learning]] · 2026-11-28 · preprint
 - [[89ab71a601ef33db|Structural plasticity and chemical modulation of the human de novo protein NCYM regulate its interaction with glycogen synthase kinase-3 beta.]] · 2026-11-28 · journal
-- [[3828f0c1f084dc0e|Computational and structure-based analysis of the conserved 5'-3' exoribonuclease (XRN) family in plant species suggests seven potentially functional amino acid motifs within the N-terminal catalytic core]] · 2026-11-28 · preprint
 - [[c7a0ed60a680fddb|Synthetic biology-enabled plant molecular farming for vaccines and monoclonal antibodies.]] · 2026-11-27 · journal
 - [[aee15ec5ec66d041|Molecular mechanisms of non‑coding RNAs in atherosclerosis and prospects for therapeutic applications (Review).]] · 2026-11-27 · journal
 - [[576861d9d5f2fa80|Engineered extracellular vesicles (EVs) as carriers for CRISPR/Cas9 therapeutics: recent advances in cargo loading and targeted delivery.]] · 2026-11-26 · journal
@@ -69,7 +71,6 @@ RNA therapeutics · 技术
 - [[0855c723dbbe0824|EvoSeq: A Eukaryotic Sequence-Function Profiling Platform for AI-Guided Engineering of Genome-Editing Enzymes.]] · 2026-11-26 · journal
 - [[ee38a3b4a4ef9c3a|DNA methylation-dependent CDX1 enrichment at PVT1 exon 9 associated promoter drives overexpression of PVT1 exon 9 in aggressive prostate cancer.]] · 2026-11-25 · journal
 - [[ed648fede1a59ec2|Programmable nanomedicine for precision metabolic reprogramming: Integrating multi-omics, artificial intelligence, and RNA therapeutics in diabetes.]] · 2026-11-25 · journal
-- [[82e277f98add5f8c|Functional cooperation, adaptation and synchronization of subcellular processes in cellular neighborhoods as inferred from spatial transcriptomics]] · 2026-11-25 · preprint
 - [[5993c3646a248c99|Genetically encoded RNA strand exchange circuits for programmable protein expression and information processing in cells]] · 2026-11-25 · preprint
 - [[00af74ca2217aeb9|mRNAspect: Real-Time Quality Control of Therapeutic mRNA with N1-Methylpseudouridine Bias Correction Using Nanopore Direct RNA Sequencing]] · 2026-11-25 · preprint
 - [[df25e59e976017f5|Continuous-flow synthesis and functionalization of gold nanoparticles for diagnostics and therapy]] · 2026-11-24 · preprint
