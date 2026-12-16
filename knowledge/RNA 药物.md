@@ -8,9 +8,15 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 189 条
+## 相关情报 / 198 条
 
+- [[f09e335085aa1032|AGO2 and AGO3 restrain RNA-directed DNA methylation to enable transcriptional recovery from heat stress]] · 2026-12-15 · preprint
+- [[67c8675de40def7a|ANKRD17 mediates widespread nascent polypeptide–dependent mRNA decay (NPMD)]] · 2026-12-15 · preprint
+- [[4fee5d83949d76eb|Overcoming CRISPR Delivery Barriers in Lung Cancer: A Review]] · 2026-12-14 · preprint
+- [[dd41d970047d80b5|Current insights into lipid nanocarriers in the management of hematological cancers.]] · 2026-12-12 · journal
+- [[9fc9f8d5af4893c8|Hereditary Angioedema: Epidemiology, Risk Factors, Classification, Molecular Pathogenesis, Therapeutic Progress, and Future Perspective.]] · 2026-12-12 · journal
 - [[d1dacc5e9fb70110|STAT+: BioNTech’s deal with founders’ new startup falls apart]] · 2026-12-11 · news
+- [[89d4068aee4bce3c|A transcriptome-small RNA atlas reveals stage-specific regulation of miR394 by KN1 and ZmLAX2-BA1 underlying spatiotemporal initiation of ear meristem in maize.]] · 2026-12-11 · journal
 - [[572e2327142ad94e|A prothrombotic acute-phase response to interleukin-6 in developing zebrafish.]] · 2026-12-11 · journal
 - [[40de914301eb62ee|Epigenomics Hits the Mark]] · 2026-12-11 · news
 - [[f4fd226227ac6299|Tunable RNA Boosts Gene Function in Haploinsufficiencies]] · 2026-12-10 · news
@@ -29,6 +35,7 @@ RNA therapeutics · 技术
 - [[eadc1cca01ddbdcf|Prime editing of the FTO promoter remodels m 6 A-associated transcript stability and enhances adipogenic programming in cattle.]] · 2026-12-08 · journal
 - [[2fe922c387aea0c4|StockWatch: After Strong Phase III Results, Analysts Predict Billions in Sales for Argenx’s Empasiprubart]] · 2026-12-08 · news
 - [[52653b5e3f2df362|IsoTumorEx: A Pan-Cancer Framework to characterize Isoform-level reprogramming and biomarker signatures]] · 2026-12-07 · preprint
+- [[2b75aabefcefd795|Two Plant-Specific Splicing Factors, OsRS29 and OsRS33, Regulate Growth and Zinc Homeostasis in Rice.]] · 2026-12-07 · journal
 - [[a2efdf5d521ca40f|Emerging RNA therapeutics in pancreatic cancer: from mechanistic insights to clinical applications.]] · 2026-12-05 · journal
 - [[6ba33e3683483cfa|Catalogue kinetics: RNA turnover, evidence technologies and the moving reference annotation behind RNA biotechnology.]] · 2026-12-05 · journal
 - [[29685ccd65ec2c04|BmDLAT regulates body size and cocoon traits through dosage-dependent modulation of pyruvate dehydrogenase complex activity in the silkworm.]] · 2026-12-05 · journal
@@ -64,6 +71,7 @@ RNA therapeutics · 技术
 - [[fba6cb9633ad6014|Simultaneous Optimization of Codon Adaptation and Thermodynamic Stability in mRNA Therapeutics via Deep Reinforcement Learning]] · 2026-11-28 · preprint
 - [[89ab71a601ef33db|Structural plasticity and chemical modulation of the human de novo protein NCYM regulate its interaction with glycogen synthase kinase-3 beta.]] · 2026-11-28 · journal
 - [[c7a0ed60a680fddb|Synthetic biology-enabled plant molecular farming for vaccines and monoclonal antibodies.]] · 2026-11-27 · journal
+- [[b06d2df906e98b70|Generation of a CYP2C19 -mScarlet reporter hepatic organoid derived from human induced pluripotent stem cells for species-specific drug response and high-content screening.]] · 2026-11-27 · journal
 - [[aee15ec5ec66d041|Molecular mechanisms of non‑coding RNAs in atherosclerosis and prospects for therapeutic applications (Review).]] · 2026-11-27 · journal
 - [[576861d9d5f2fa80|Engineered extracellular vesicles (EVs) as carriers for CRISPR/Cas9 therapeutics: recent advances in cargo loading and targeted delivery.]] · 2026-11-26 · journal
 - [[557b3ef871b1054f|Discovery and functional characterization of novel non-coding variants in a case of late-onset familial cerebral cavernous malformation.]] · 2026-11-26 · journal
@@ -74,6 +82,7 @@ RNA therapeutics · 技术
 - [[5993c3646a248c99|Genetically encoded RNA strand exchange circuits for programmable protein expression and information processing in cells]] · 2026-11-25 · preprint
 - [[00af74ca2217aeb9|mRNAspect: Real-Time Quality Control of Therapeutic mRNA with N1-Methylpseudouridine Bias Correction Using Nanopore Direct RNA Sequencing]] · 2026-11-25 · preprint
 - [[df25e59e976017f5|Continuous-flow synthesis and functionalization of gold nanoparticles for diagnostics and therapy]] · 2026-11-24 · preprint
+- [[b70b90ecafbc13fa|CRISPR/Cas12a Editing of Coding and 5'-UTR Regions of FOXC1 Reveals Functional and Transcriptional Effects in Triple-Negative Breast Cancer.]] · 2026-11-24 · journal
 - [[b657e9531db17e32|Poxvirus Machinery Mapped with Electron Microscopy Shows “Paired Engines”]] · 2026-11-24 · news
 - [[af986f436b3f4e77|Circular RNAs in Cancer Treatment Resistance: Evidence-Stratified Mechanisms, Candidate Biomarkers, and Resistance-Reversal Strategies.]] · 2026-11-24 · journal
 - [[8cd1443eb66dc8c5|Modular mRNA-encoded helper proteins enhance DNA delivery.]] · 2026-11-24 · journal

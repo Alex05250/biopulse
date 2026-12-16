@@ -1,4 +1,4 @@
-# Epigenetic regulation of DOT1L methyltransferase activityremodels lipid metabolism to alleviate ferroptosis-induced liver injury.
+# Epigenetic regulation of DOT1L methyltransferase activity remodels lipid metabolism to alleviate ferroptosis-induced liver injury.
 
 - 原站日期：2026-11-12（published）
 - 类型：journal

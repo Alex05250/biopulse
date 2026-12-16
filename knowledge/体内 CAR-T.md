@@ -8,10 +8,11 @@ In vivo CAR-T · 靶点与管线
 
 [[基因编辑]] [[细胞与基因治疗]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 12 条
+## 相关情报 / 13 条
 
+- [[a8a391fe6c90860e|Member of Technical Staff, Biology]] · 2026-12-15 · job
+- [[27438c15efe4c981|Blockade of CD95/CD95L death signaling enhances CAR-T cell persistence and antitumor efficacy.]] · 2026-12-14 · journal
 - [[aa492cf8e0ed37e6|The CD19/CD20 Dual-Target in Vivo CAR-T Lentiviral Product in the Treatment of Relapsed/Refractory B-cell Malignancies]] · 2026-12-02 · trial
-- [[a8a391fe6c90860e|Member of Technical Staff, Biology]] · 2026-12-02 · job
 - [[7765fbf52b242329|CD19/CD20 Dual-Target in Vivo CAR-T Lentiviral Product in the Treatment of Relapsed/Refractory B-cell Malignancies]] · 2026-12-02 · trial
 - [[157207fec89ac227|CD19 Sequential CD22 In Vivo CAR-T Cell Immunotherapy for Relapsed/Refractory B-Cell Acute Lymphoblastic Leukemia]] · 2026-11-10 · trial
 - [[a63ef243d8fda41d|The synthetic biology frontier: engineered oncolytic viruses and viral vectors for next-generation cancer therapy and gene delivery.]] · 2026-11-09 · journal

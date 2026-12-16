@@ -11,6 +11,7 @@ ADCs & multispecifics · 技术
 ## 相关情报 / 50 条
 
 - [[9abaf5667527c9bb|Fully Human Bispecific Anti-CD20, Anti-CD19 CAR T Cells for Patients With Relapsed and/or Refractory B Cell Malignancies]] · 2026-12-15 · trial
+- [[79285961bf946c17|Principal Scientist, Target Binding]] · 2026-12-15 · job
 - [[2c351e10a839e3c5|AI Drug Discovery Faces Its Reality Check]] · 2026-12-11 · news
 - [[0dd2560b2b31558a|LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML]] · 2026-12-11 · preprint
 - [[1b80507ceb69b952|Function-First Cytotoxicity Screening Cuts Antibody ID Time]] · 2026-12-10 · news
@@ -52,7 +53,6 @@ ADCs & multispecifics · 技术
 - [[aa27a6c27ef8f9a4|Adeno-Associated Virus Gene Therapy for Recurrent and Drug-Resistant Ovarian Cancer: Capsid Engineering, Intraperitoneal Delivery, and Rational Combinations.]] · 2026-11-01 · journal
 - [[9d8ae0f7cb9db0a9|End-to-End Biomanufacturing of Extracellular Vesicles.]] · 2026-11-01 · journal
 - [[375ae8dbca115e3c|Bispecific Coiled-Coil Reporters Enable Rapid, Multiplexed Detection of Mycoplasma via Toehold Switch Sensors.]] · 2026-11-01 · journal
-- [[79285961bf946c17|Principal Scientist, Target Binding]] · 2026-10-29 · job
 - [[58f8b51797b46eb5|ASCT Combined With BCMA CAR-T and GPRC5D/CD3 BiTEs Maintenance for Transplant-Eligible Ultra-High-Risk Multiple Myeloma]] · 2026-10-27 · trial
 - [[4cf6035edf46a791|A Prospective Clinical Study of CD3-CD20 Bisspecific Antibody Based Therapy Combined With CD19-CAR T Cells in the Treatment of Relapsed Refractory B-cell Non-Hodgkin Lymphoma]] · 2026-10-27 · trial
 - [[1036f04dd7f61bd5|ASCT Combined With BCMA CAR-T and GPRC5D/CD3 BiTEs Maintenance for Transplant-Eligible Primary Plasma Cell Leukemia]] · 2026-10-27 · trial

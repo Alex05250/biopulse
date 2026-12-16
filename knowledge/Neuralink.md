@@ -10,6 +10,7 @@ Neuralink · 公司与实验室
 
 ## 相关情报 / 100 条
 
+- [[68993d996f962ab0|Physical Design and Verification Engineer]] · 2026-12-15 · job
 - [[54130b811c29c3a2|Safety and Effectiveness of the Neuralink N1 Brain-Computer Interface for Neural Control of External Devices]] · 2026-12-15 · trial
 - [[107455a29581e750|Quality Assurance Specialist]] · 2026-12-15 · job
 - [[1d429e8b377ad44e|Quality Engineering Technician]] · 2026-12-14 · job
@@ -49,7 +50,6 @@ Neuralink · 公司与实验室
 - [[7ba6460161c004ee|Dimensional Quality Engineer, Metrology]] · 2026-12-04 · job
 - [[6d892e5ed9d5a447|Manufacturing Material Coordinator]] · 2026-12-04 · job
 - [[6a5ba7cd1d2305ad|Facilities Technician]] · 2026-12-04 · job
-- [[68993d996f962ab0|Physical Design and Verification Engineer]] · 2026-12-04 · job
 - [[59b35d33fc54a53c|Neuroengineer, Next Gen]] · 2026-12-04 · job
 - [[50cf0eef0bad4837|Software Engineer, Medical Imaging]] · 2026-12-04 · job
 - [[47c48dfa57eeaaf0|Electrical Engineer, Robotics]] · 2026-12-04 · job

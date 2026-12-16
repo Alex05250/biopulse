@@ -8,8 +8,14 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 221 条
+## 相关情报 / 225 条
 
+- [[82e900146ce4080b|Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.]] · 2026-12-15 · journal
+- [[79285961bf946c17|Principal Scientist, Target Binding]] · 2026-12-15 · job
+- [[78e05871a7938690|From Novel Animal Models to Artificial Intelligence: Convergent Pathways Shaping Modern Immunology]] · 2026-12-15 · preprint
+- [[22adc3f299a8da11|Senior Scientist I, Computational Protein Design]] · 2026-12-15 · job
+- [[bd3c9cc79881fba3|Interpretable determinants of protein thermostability in protein design and foundation models]] · 2026-12-14 · preprint
+- [[5b96f8121bad673b|Zero-shot design of potent and selective MC4R agonists with biased signaling and in vivo activity]] · 2026-12-14 · preprint
 - [[361a5e47ff5266f0|SMarT-CEEA: novel rational design strategy for enzymes applied to CALB engineering.]] · 2026-12-11 · journal
 - [[2c351e10a839e3c5|AI Drug Discovery Faces Its Reality Check]] · 2026-12-11 · news
 - [[cae92beba4e87748|Rapid sequence-based screening of structure-disrupting protein mutations.]] · 2026-12-10 · journal
@@ -66,6 +72,7 @@ Protein design · 技术
 - [[4460c3d81a13a89c|从“能结合”走向免疫风险评估：AI蛋白设计多一道门槛]] · 2026-12-01 · preprint
 - [[335bf11bf997bb7c|Accelerating open-source biomolecular models with Claude]] · 2026-12-01 · preprint
 - [[2ee59d39e1c249d0|Cerebra: A computationally efficient framework for accurate protein structure prediction.]] · 2026-12-01 · journal
+- [[2c5343c072c26dd3|CROWN: Curated Repository of Well-Resolved Noncovalent Interactions.]] · 2026-12-01 · journal
 - [[d158ef85f9246c90|Programmable control of BMP signaling with de novo receptor-specific modules]] · 2026-11-30 · preprint
 - [[c5a2be73eb6c73b0|LLM-Guided Search for Interpretable Filter Rules over Protein Design Signals]] · 2026-11-30 · preprint
 - [[ad8045825d1f824a|Alpha-Mod: Structure Prediction of Chemically Modified Peptides Using Machine Learning Force Fields]] · 2026-11-30 · preprint
@@ -137,7 +144,6 @@ Protein design · 技术
 - [[e0e66a5870ccbf44|Photoswitchable optoGPCRs for reversible control of Gs signalling and arrestin recruitment]] · 2026-11-12 · preprint
 - [[867b6061c4521319|Pallatom2: Navigating the De Novo Protein Universe with Atom-to-Atom Modeling]] · 2026-11-12 · preprint
 - [[49c69647addb7905|DeePEn - A Depth sensitive benchmark for Protein Engineering]] · 2026-11-12 · preprint
-- [[2c5343c072c26dd3|CROWN: Curated Repository of Well-Resolved Noncovalent Interactions.]] · 2026-11-12 · journal
 - [[2707f1bcd5910e2b|Image-Conditioned Diffusion Preserves Latent PhysiologicalSignals and Enables Cross-Site Transfer of Synthetic MedicalImages]] · 2026-11-12 · preprint
 - [[1d01498e1e8da97c|Associate Director, Biotherapeutic Production and Characterization]] · 2026-11-12 · job
 - [[ef7fc19756b3bd03|Leveraging state-of-the-art AI structure predictors to generate atomic resolution ensembles of intrinsically disordered proteins]] · 2026-11-11 · preprint
@@ -178,7 +184,6 @@ Protein design · 技术
 - [[1d669dd14c2a63a5|MONDE·T: A database and interactive webserver for non-standard amino acids and peptide components in the PDB.]] · 2026-11-01 · journal
 - [[1602a0c596904ad9|Porphyrin-Driven Redox Tuning in Structurally Defined De Novo Heme Proteins.]] · 2026-11-01 · journal
 - [[f414604eac43e69d|LPT: Orchestrating bounded agentic loops for automated protein binder design]] · 2026-10-30 · preprint
-- [[79285961bf946c17|Principal Scientist, Target Binding]] · 2026-10-29 · job
 - [[b933804b58ca7110|Iterative Refinement for Structural Optimization of De Novo Protein Sequences]] · 2026-10-28 · preprint
 - [[a84816c72e5adb87|De novo Protein Generating Model via Structure-Aware Graph Neural Networks]] · 2026-10-28 · preprint
 - [[a08d1d55fa1284db|Structural mechanism of programmable gene integration by the R2 retrotransposon coupled with CRISPR-Cas9.]] · 2026-10-28 · journal
@@ -199,7 +204,6 @@ Protein design · 技术
 - [[a0e935942cccd791|Design of readers for pathological PTM proteoforms in Alzheimer’s disease]] · 2026-10-21 · preprint
 - [[684fafaf98e6bb58|Structure-Function Relationships of Cid1 Poly(U) Polymerase: Catalysis, Substrate Recognition, Engineering, and Applications.]] · 2026-10-21 · journal
 - [[5fd64e56dec2bb19|用自然语言描述功能，再设计蛋白质：Pinal 的实验检验]] · 2026-10-21 · journal
-- [[22adc3f299a8da11|Senior Scientist I, Computational Protein Design]] · 2026-10-21 · job
 - [[2285f93dc979ed65|Scientist I, Computational Protein Design]] · 2026-10-21 · job
 - [[02ed323bb30f2777|Structure of a sparsely populated chimeric intermediate that facilitates fold-switching of a metamorphic protein.]] · 2026-10-21 · journal
 - [[e429a230a0ddc24a|Engineering serum stable protein nanosheets with reduced macrophage uptake.]] · 2026-10-20 · journal

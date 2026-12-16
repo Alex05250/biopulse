@@ -1,6 +1,6 @@
 # Green solvent-mediated extraction of biomolecules: opportunities, advances, and future directions.
 
-- 原站日期：2026-11-24（published）
+- 原站日期：2026-12-14（published）
 - 类型：journal
 - 首次收录：2026-11-26T16:26:33+08:00
 - 来源：[PubMed · 合成生物学](https://doi.org/10.1039/d6cs01016d)
