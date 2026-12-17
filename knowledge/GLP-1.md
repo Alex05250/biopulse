@@ -8,8 +8,9 @@ GLP-1 · 靶点与管线
 
 [[基因编辑]] [[合成生物学]] [[ADC 与多抗]] [[监管与政策]]
 
-## 相关情报 / 14 条
+## 相关情报 / 15 条
 
+- [[70596eb135f5820d|STAT+: Medicare’s obesity drug pilot is taking off, but unequally]] · 2026-12-16 · news
 - [[a5a7cff25018fec3|STAT+: Lilly’s GLP-1 pill wins another FDA approval]] · 2026-12-15 · news
 - [[1e034ca70f63dcc7|Synthetic Cells as Platforms for Production of Bioactive GLP-1 Analogs With Functional Activity in Human Tissue Models.]] · 2026-12-15 · journal
 - [[cbf6b68cf5acfe84|STAT+: NIH to study Ozempic as long Covid treatment]] · 2026-12-12 · news

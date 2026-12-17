@@ -8,7 +8,7 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 225 条
+## 相关情报 / 228 条
 
 - [[82e900146ce4080b|Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.]] · 2026-12-15 · journal
 - [[79285961bf946c17|Principal Scientist, Target Binding]] · 2026-12-15 · job
@@ -16,6 +16,10 @@ Protein design · 技术
 - [[22adc3f299a8da11|Senior Scientist I, Computational Protein Design]] · 2026-12-15 · job
 - [[bd3c9cc79881fba3|Interpretable determinants of protein thermostability in protein design and foundation models]] · 2026-12-14 · preprint
 - [[5b96f8121bad673b|Zero-shot design of potent and selective MC4R agonists with biased signaling and in vivo activity]] · 2026-12-14 · preprint
+- [[378bdda93672f25e|Evidential Graph Neural Networks for Explainable and Uncertainty-Aware Thermostability Prediction]] · 2026-12-14 · preprint
+- [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-13 · preprint
+- [[cf9638c55232ae56|Steering protein language models at single-residue resolution accelerates low-N protein engineering]] · 2026-12-12 · preprint
+- [[b05721f62973a917|Structure-based prediction of kinase signalling across evolution]] · 2026-12-11 · preprint
 - [[361a5e47ff5266f0|SMarT-CEEA: novel rational design strategy for enzymes applied to CALB engineering.]] · 2026-12-11 · journal
 - [[2c351e10a839e3c5|AI Drug Discovery Faces Its Reality Check]] · 2026-12-11 · news
 - [[cae92beba4e87748|Rapid sequence-based screening of structure-disrupting protein mutations.]] · 2026-12-10 · journal
@@ -59,7 +63,6 @@ Protein design · 技术
 - [[01e97265798a5dd9|Distinct geometries, comparable interfaces: binding modes and thermodynamic implications in conventional and single domain antibodies]] · 2026-12-03 · preprint
 - [[e9156a1a148429a5|High-throughput antibody screening with high-quality factor nanophotonics and bioprinting.]] · 2026-12-02 · journal
 - [[e8245c6b4f9b9b3f|uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries.]] · 2026-12-02 · journal
-- [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-02 · preprint
 - [[d4355bb3ce07e464|Topological characterization of combinatorial fitness landscapes using merge trees]] · 2026-12-02 · preprint
 - [[4343feb8b976afe9|Computer-Aided Engineering of the Interaction of a Thermostable Cohesin-Dockerin Pair on the Bacterial Cell Surface]] · 2026-12-02 · preprint
 - [[31dff6a111c4ac90|A general framework for modelling realistic protein evolution in time.]] · 2026-12-02 · journal

@@ -10,6 +10,7 @@ Neuralink · 公司与实验室
 
 ## 相关情报 / 100 条
 
+- [[ecddcc6f080d5bab|Embedded Software Engineer, Implant Embedded Systems]] · 2026-12-16 · job
 - [[68993d996f962ab0|Physical Design and Verification Engineer]] · 2026-12-15 · job
 - [[54130b811c29c3a2|Safety and Effectiveness of the Neuralink N1 Brain-Computer Interface for Neural Control of External Devices]] · 2026-12-15 · trial
 - [[107455a29581e750|Quality Assurance Specialist]] · 2026-12-15 · job
@@ -27,7 +28,6 @@ Neuralink · 公司与实验室
 - [[006a412f7debc501|Facilities Technician]] · 2026-12-07 · job
 - [[fe2a6946658e18be|Quality Engineer, Software Design Controls]] · 2026-12-04 · job
 - [[f75363ce902eadea|Robotics Engineer]] · 2026-12-04 · job
-- [[ecddcc6f080d5bab|Embedded Software Engineer, Implant Embedded Systems]] · 2026-12-04 · job
 - [[ebb8561e42a5cf17|Mechanical Engineer, Surgery & Robotics]] · 2026-12-04 · job
 - [[e577c8c3d9f13684|Project Manager, Construction Management]] · 2026-12-04 · job
 - [[e2f8e7861b6803f3|Study Director]] · 2026-12-04 · job

@@ -8,11 +8,14 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 198 条
+## 相关情报 / 201 条
 
+- [[bfbaf5c6d057bcf6|Three Strategies That Improve Downstream Productivity]] · 2026-12-17 · news
 - [[f09e335085aa1032|AGO2 and AGO3 restrain RNA-directed DNA methylation to enable transcriptional recovery from heat stress]] · 2026-12-15 · preprint
 - [[67c8675de40def7a|ANKRD17 mediates widespread nascent polypeptide–dependent mRNA decay (NPMD)]] · 2026-12-15 · preprint
+- [[61f5cb51bfaf02d3|Distribution-Constrained Optimization for Reliable ML-Guided 5'UTR Sequence Design]] · 2026-12-14 · preprint
 - [[4fee5d83949d76eb|Overcoming CRISPR Delivery Barriers in Lung Cancer: A Review]] · 2026-12-14 · preprint
+- [[0c63d1142db5756a|Context-dependent correlation reversals in transcriptomic network inference across bulk and single-cell data]] · 2026-12-14 · preprint
 - [[dd41d970047d80b5|Current insights into lipid nanocarriers in the management of hematological cancers.]] · 2026-12-12 · journal
 - [[9fc9f8d5af4893c8|Hereditary Angioedema: Epidemiology, Risk Factors, Classification, Molecular Pathogenesis, Therapeutic Progress, and Future Perspective.]] · 2026-12-12 · journal
 - [[d1dacc5e9fb70110|STAT+: BioNTech’s deal with founders’ new startup falls apart]] · 2026-12-11 · news
