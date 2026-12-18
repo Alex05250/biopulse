@@ -8,16 +8,23 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 228 条
+## 相关情报 / 235 条
 
+- [[eb350dad88c44a17|The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.]] · 2026-12-17 · preprint
+- [[aa9442bcd0e529bb|Computational design of a zero-radius proximity labelling enzyme.]] · 2026-12-16 · journal
+- [[8d3ee9ffed086fd3|De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation]] · 2026-12-16 · preprint
+- [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-15 · preprint
 - [[82e900146ce4080b|Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.]] · 2026-12-15 · journal
 - [[79285961bf946c17|Principal Scientist, Target Binding]] · 2026-12-15 · job
 - [[78e05871a7938690|From Novel Animal Models to Artificial Intelligence: Convergent Pathways Shaping Modern Immunology]] · 2026-12-15 · preprint
+- [[27692a40da5997be|Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design.]] · 2026-12-15 · journal
 - [[22adc3f299a8da11|Senior Scientist I, Computational Protein Design]] · 2026-12-15 · job
+- [[0bc977d57f42c60e|Sub-Angstrom Global and Partial Cryo-EM Fitting and Proteome-Scale Search via FlashVESPER]] · 2026-12-15 · preprint
 - [[bd3c9cc79881fba3|Interpretable determinants of protein thermostability in protein design and foundation models]] · 2026-12-14 · preprint
 - [[5b96f8121bad673b|Zero-shot design of potent and selective MC4R agonists with biased signaling and in vivo activity]] · 2026-12-14 · preprint
 - [[378bdda93672f25e|Evidential Graph Neural Networks for Explainable and Uncertainty-Aware Thermostability Prediction]] · 2026-12-14 · preprint
-- [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-13 · preprint
+- [[058e8814e71f87f4|Reconciling AI and X-ray with FoldXPro, repair it first]] · 2026-12-14 · preprint
+- [[00cb6f8dba9544e3|Comparison of physics-based and machine-learned predictors for conformational biasing mutations in MAD2]] · 2026-12-14 · preprint
 - [[cf9638c55232ae56|Steering protein language models at single-residue resolution accelerates low-N protein engineering]] · 2026-12-12 · preprint
 - [[b05721f62973a917|Structure-based prediction of kinase signalling across evolution]] · 2026-12-11 · preprint
 - [[361a5e47ff5266f0|SMarT-CEEA: novel rational design strategy for enzymes applied to CALB engineering.]] · 2026-12-11 · journal
@@ -30,7 +37,6 @@ Protein design · 技术
 - [[d7a138b729ec40d4|Designed Binders for Therapeutic Modulation of Tau]] · 2026-12-09 · preprint
 - [[c0e8fc12a3a7f22f|Partial and modular design of protein binders with PartialCraft]] · 2026-12-09 · preprint
 - [[a7288b02b74a901c|SEAMS: Compiling atomic interface chemistry for zero-shot biomolecular reasoning and agent workflows]] · 2026-12-09 · preprint
-- [[7413ea80b2a09cae|AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies]] · 2026-12-09 · preprint
 - [[43deddef78888952|Coupled sidechain and backbone dynamics adjacent to active site tune substrate positioning in a de novo Kemp eliminase]] · 2026-12-09 · preprint
 - [[3fbde54e564bae26|Efficient search brings accessible protein design to the laptop]] · 2026-12-09 · preprint
 - [[3db1f0c0d177a63c|SpeciefAI: Multispecies mRNA-Level Antibody Framework Generation Using Transformers.]] · 2026-12-09 · journal
@@ -38,6 +44,7 @@ Protein design · 技术
 - [[398c14467718d064|Accelerating training and inference across AlphaFold3-style models via kernel and pipeline optimization]] · 2026-12-09 · preprint
 - [[e124b6b50b23388f|Designing de-novo proteins with low host-cell toxicity through protein language model screening]] · 2026-12-08 · preprint
 - [[96e1fa26e69fab44|Zero-shot de novo design of covalent protein binders]] · 2026-12-08 · preprint
+- [[7413ea80b2a09cae|AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies]] · 2026-12-08 · preprint
 - [[68df78d195c229b1|Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity]] · 2026-12-08 · news
 - [[5dc5338b2c3b3558|The BORCopathies are distinguished by early-onset neurodegeneration, cerebral hypomyelination, and pontine hypoplasia]] · 2026-12-08 · preprint
 - [[580acadefba1ac71|Autonomous de novo protein binder design with Claude]] · 2026-12-08 · preprint

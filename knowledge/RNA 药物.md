@@ -8,9 +8,15 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 201 条
+## 相关情报 / 208 条
 
+- [[fc2024e423268e51|STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer]] · 2026-12-17 · news
 - [[bfbaf5c6d057bcf6|Three Strategies That Improve Downstream Productivity]] · 2026-12-17 · news
+- [[a42e879470c7fb2e|STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules]] · 2026-12-17 · news
+- [[9a3f6cf55c73ad9b|REFLEX enables targeted mRNA capture with massively scaled profiling of cell states]] · 2026-12-17 · journal
+- [[a758da0708f71ae0|SIRT2 facilitates clear cell renal cell carcinoma progression through IRF1 stabilization and Galectin-9 transcriptional activation.]] · 2026-12-16 · journal
+- [[8c0406fb557a9b35|Regulatory T cell plasticity in multiple sclerosis: the emerging role of lncRNAs in FOXP3 control.]] · 2026-12-16 · journal
+- [[6b2d823dcca24d6d|Screening the human ubiquitin system identifies USP4 as a regulator of chromosome stability and cellular transformation in colonic epithelial cells.]] · 2026-12-16 · journal
 - [[f09e335085aa1032|AGO2 and AGO3 restrain RNA-directed DNA methylation to enable transcriptional recovery from heat stress]] · 2026-12-15 · preprint
 - [[67c8675de40def7a|ANKRD17 mediates widespread nascent polypeptide–dependent mRNA decay (NPMD)]] · 2026-12-15 · preprint
 - [[61f5cb51bfaf02d3|Distribution-Constrained Optimization for Reliable ML-Guided 5'UTR Sequence Design]] · 2026-12-14 · preprint
@@ -18,6 +24,7 @@ RNA therapeutics · 技术
 - [[0c63d1142db5756a|Context-dependent correlation reversals in transcriptomic network inference across bulk and single-cell data]] · 2026-12-14 · preprint
 - [[dd41d970047d80b5|Current insights into lipid nanocarriers in the management of hematological cancers.]] · 2026-12-12 · journal
 - [[9fc9f8d5af4893c8|Hereditary Angioedema: Epidemiology, Risk Factors, Classification, Molecular Pathogenesis, Therapeutic Progress, and Future Perspective.]] · 2026-12-12 · journal
+- [[32e2b520e8871d2e|Mitochondrial tryparedoxin peroxidase promotes stress adaptation and infectivity in Trypanosoma cruzi : Insights from CRISPR/Cas9 generated deficient lines]] · 2026-12-12 · preprint
 - [[d1dacc5e9fb70110|STAT+: BioNTech’s deal with founders’ new startup falls apart]] · 2026-12-11 · news
 - [[89d4068aee4bce3c|A transcriptome-small RNA atlas reveals stage-specific regulation of miR394 by KN1 and ZmLAX2-BA1 underlying spatiotemporal initiation of ear meristem in maize.]] · 2026-12-11 · journal
 - [[572e2327142ad94e|A prothrombotic acute-phase response to interleukin-6 in developing zebrafish.]] · 2026-12-11 · journal
