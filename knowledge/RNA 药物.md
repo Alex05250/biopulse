@@ -8,12 +8,15 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 208 条
+## 相关情报 / 211 条
 
+- [[de420fb776b4650e|Lipid nanoparticles-mediated gene delivery in preimplantation embryo and assisted reproduction.]] · 2026-12-18 · journal
 - [[fc2024e423268e51|STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer]] · 2026-12-17 · news
 - [[bfbaf5c6d057bcf6|Three Strategies That Improve Downstream Productivity]] · 2026-12-17 · news
 - [[a42e879470c7fb2e|STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules]] · 2026-12-17 · news
 - [[9a3f6cf55c73ad9b|REFLEX enables targeted mRNA capture with massively scaled profiling of cell states]] · 2026-12-17 · journal
+- [[7c15869035913349|Orthogonal Enzyme-Light Control of Synthetic Nucleic Acid Functions Enables Programmable OFF-ON-OFF Gene Silencing in Living Cells.]] · 2026-12-17 · journal
+- [[24a9659f99310333|PNLDC1 deadenylase affects translational rate and cell proliferation in mESCs.]] · 2026-12-17 · journal
 - [[a758da0708f71ae0|SIRT2 facilitates clear cell renal cell carcinoma progression through IRF1 stabilization and Galectin-9 transcriptional activation.]] · 2026-12-16 · journal
 - [[8c0406fb557a9b35|Regulatory T cell plasticity in multiple sclerosis: the emerging role of lncRNAs in FOXP3 control.]] · 2026-12-16 · journal
 - [[6b2d823dcca24d6d|Screening the human ubiquitin system identifies USP4 as a regulator of chromosome stability and cellular transformation in colonic epithelial cells.]] · 2026-12-16 · journal

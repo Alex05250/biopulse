@@ -1,6 +1,6 @@
 # Employing CRISPR/Cas12a and Modular Cloning (MoClo) for Standardized, Multiple Genomic Integrations in Corynebacterium glutamicum.
 
-- 原站日期：2026-11-28（published）
+- 原站日期：2026-12-01（published）
 - 类型：journal
 - 首次收录：2026-12-04T09:08:25+08:00
 - 来源：[PubMed · 基因编辑](https://doi.org/10.1021/acssynbio.6c00230)

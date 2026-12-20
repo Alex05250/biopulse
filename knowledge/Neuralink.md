@@ -10,6 +10,7 @@ Neuralink · 公司与实验室
 
 ## 相关情报 / 100 条
 
+- [[bd8934cdd34a7fe9|Manufacturing Technician, Surgery Consumables]] · 2026-12-19 · job
 - [[8281452b6be7076f|Mechanical Engineer, Robotics (ARA)]] · 2026-12-17 · job
 - [[697ddacb8da4f4eb|IT Systems Administrator]] · 2026-12-17 · job
 - [[ecddcc6f080d5bab|Embedded Software Engineer, Implant Embedded Systems]] · 2026-12-16 · job
@@ -77,7 +78,6 @@ Neuralink · 公司与实验室
 - [[7d58596e7712b22a|Software Engineer Intern, Implant]] · 2026-11-30 · job
 - [[37f23650d0dde107|Machine Learning Engineer Intern]] · 2026-11-25 · job
 - [[e7bfc10074d44592|Precise Robotically IMplanted Brain-Computer InterfacE]] · 2026-11-24 · trial
-- [[bd8934cdd34a7fe9|Manufacturing Technician, Surgery Consumables]] · 2026-11-24 · job
 - [[01a9b1a652ff20d9|Electrical Test Engineer Intern]] · 2026-11-24 · job
 - [[6b23438861ee0ca2|Rapid Prototyping Technician]] · 2026-11-18 · job
 - [[05f0292abf1777a0|Analog IC Design and Verification Engineer]] · 2026-11-17 · job

@@ -8,8 +8,9 @@ ADCs & multispecifics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[GLP-1]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[Neuralink]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 50 条
+## 相关情报 / 51 条
 
+- [[b13ca92f8b7dc239|Systematic dependency mapping identifies novel gene dependencies and clinically tractable targets in small cell lung cancer]] · 2026-12-18 · preprint
 - [[9abaf5667527c9bb|Fully Human Bispecific Anti-CD20, Anti-CD19 CAR T Cells for Patients With Relapsed and/or Refractory B Cell Malignancies]] · 2026-12-15 · trial
 - [[79285961bf946c17|Principal Scientist, Target Binding]] · 2026-12-15 · job
 - [[0dd2560b2b31558a|LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML]] · 2026-12-13 · preprint
@@ -23,6 +24,7 @@ ADCs & multispecifics · 技术
 - [[3b4804670112a898|Single-arm Study of IgPro20 in Adults With Secondary Immune Deficiencies Due to Hematologic Malignancies Treated With B-cell Targeting Chimeric Antigen Receptor T-cell and T-cell Redirecting Therapies]] · 2026-12-03 · trial
 - [[1cfa47b59af441a1|Lilly, Biolojic Design Launch Up-to-$1B+ Multi-Specific Antibody Collaboration]] · 2026-12-02 · news
 - [[a9c63c6db1d620b6|Drug-Antidote Strategy Could Expand Antibiotic Discovery by Making Toxic Drugs Safer]] · 2026-12-01 · news
+- [[7a7e413c5acbcd16|Dynamic Cell Factories for Feedback Regulated Expression of Therapeutic Proteins.]] · 2026-12-01 · journal
 - [[e2ae19eef772d990|Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art]] · 2026-11-30 · news
 - [[9805e85cacdb4b17|Bispecific Antibody-Based Holding/Bridging Therapy Before CAR-T in Aggressive B-Cell Lymphomas]] · 2026-11-30 · trial
 - [[24a829313709d4b6|Universal STAR-T Cell Injection in Autoimmune Kidney Diseases]] · 2026-11-30 · trial
@@ -39,7 +41,6 @@ ADCs & multispecifics · 技术
 - [[ce7577f8b5244193|ivonescimab美国申报收到CRL：PFS阳性不等于可获批]] · 2026-11-15 · official
 - [[0cb499d5d02a03d4|Advanced drug delivery strategies for overcoming tumor-mediated molecular hijacking: Emerging nanotherapeutics, advanced biotherapeutics, and artificial intelligence.]] · 2026-11-14 · journal
 - [[e7679f5c467b7863|Downstream Processing: Purifying Complex Antibody Therapeutics When Target Molecules Misbehave]] · 2026-11-13 · news
-- [[7a7e413c5acbcd16|Dynamic Cell Factories for Feedback Regulated Expression of Therapeutic Proteins.]] · 2026-11-13 · journal
 - [[7745a7d201384467|Neoadjuvant Intravesical Nadofaragene Firadenovec With Enfortumab Vedotin and Pembrolizumab for the Treatment of Muscle Invasive Bladder Cancer, TRIFECTA Trial]] · 2026-11-13 · trial
 - [[cc213a708c1d2872|Modern Strategies in Cancer Therapy: From Chemotherapy to Precision Oncology]] · 2026-11-12 · preprint
 - [[1d01498e1e8da97c|Associate Director, Biotherapeutic Production and Characterization]] · 2026-11-12 · job

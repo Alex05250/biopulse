@@ -10,10 +10,11 @@ Generate Biomedicines · 公司与实验室
 
 ## 相关情报 / 34 条
 
+- [[c6ed4845626d90f3|Scientist I, Synthetic Biology]] · 2026-12-18 · job
+- [[0ad061321d63837f|Scientist I, Synthetic Biology]] · 2026-12-18 · job
 - [[f410e75c4e30d4a7|Senior Patent Counsel]] · 2026-12-15 · job
 - [[ec76b329f3d1b8b0|Senior Automation Engineer (Sr. Engineer II)]] · 2026-12-15 · job
 - [[d007bec8792070df|Director/ Senior Director, Research Engineering]] · 2026-12-15 · job
-- [[c6ed4845626d90f3|Scientist I, Synthetic Biology]] · 2026-12-15 · job
 - [[af40409fd7c0d630|Vice President, Head of Immunology and Inflammation Development]] · 2026-12-15 · job
 - [[a8a391fe6c90860e|Member of Technical Staff, Biology]] · 2026-12-15 · job
 - [[92597811c2b2e985|Associate Director, Program Management Late Stage Development]] · 2026-12-15 · job
@@ -23,7 +24,6 @@ Generate Biomedicines · 公司与实验室
 - [[28aaf93cd2e9db5a|Careers@GenerateBiomedicines]] · 2026-12-15 · job
 - [[269fcd2116f22b24|Principal Software Engineer, Applied AI]] · 2026-12-15 · job
 - [[22adc3f299a8da11|Senior Scientist I, Computational Protein Design]] · 2026-12-15 · job
-- [[0ad061321d63837f|Scientist I, Synthetic Biology]] · 2026-12-15 · job
 - [[2c351e10a839e3c5|AI Drug Discovery Faces Its Reality Check]] · 2026-12-11 · news
 - [[68d3b11c79eb85ec|Director, Clinical Procurement]] · 2026-12-07 · job
 - [[449ef51decc77294|Associate Director, Clinical Data Management]] · 2026-12-01 · job
