@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:08:48+08:00",
+  "generated_at": "2026-12-21T13:45:55+08:00",
   "semantics": "mention-only; not causal, partnership or maturity evidence",
   "nodes": [
     {
@@ -85,7 +85,7 @@
         "生物制造"
       ],
       "note": "从实验室产率追到中试、规模化成本和供需，不把产能规划等同于实际产量。",
-      "count": 633
+      "count": 634
     },
     {
       "id": "delivery",
@@ -117,7 +117,7 @@
         "小核酸"
       ],
       "note": "追踪序列设计、递送与安全性，并区分疫苗和治疗性应用。",
-      "count": 211
+      "count": 212
     },
     {
       "id": "adc",
@@ -228,7 +228,7 @@
         "审评"
       ],
       "note": "区分征求意见稿、正式文件与实施日期；指导原则发布不意味着任何具体产品已获批。",
-      "count": 840
+      "count": 843
     },
     {
       "id": "career",
@@ -249,6 +249,11 @@
     }
   ],
   "edges": [
+    {
+      "source": "regulation",
+      "target": "19df04a77ff458da",
+      "relation": "mentioned_in"
+    },
     {
       "source": "regulation",
       "target": "e92b64fcf2e48af0",
@@ -290,6 +295,11 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "synbio",
+      "target": "79052390d64fc8bf",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "regulation",
       "target": "55711ad6b9d85803",
       "relation": "mentioned_in"
@@ -302,6 +312,16 @@
     {
       "source": "regulation",
       "target": "44f7063b02866fe7",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "regulation",
+      "target": "40b514c7bd443bdc",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "40b514c7bd443bdc",
       "relation": "mentioned_in"
     },
     {
@@ -1225,6 +1245,11 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "synbio",
+      "target": "ea3c539f8963aa33",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "cgt",
       "target": "e3b54dc45b552326",
       "relation": "mentioned_in"
@@ -1530,6 +1555,11 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "rna",
+      "target": "3b94e0a896e85704",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "editing",
       "target": "38f1561f3d1e7aca",
       "relation": "mentioned_in"
@@ -1685,13 +1715,13 @@
       "relation": "mentioned_in"
     },
     {
-      "source": "synbio",
-      "target": "ea3c539f8963aa33",
+      "source": "bci",
+      "target": "e86f2b3d76e698de",
       "relation": "mentioned_in"
     },
     {
-      "source": "bci",
-      "target": "e86f2b3d76e698de",
+      "source": "regulation",
+      "target": "e5371f7003224c88",
       "relation": "mentioned_in"
     },
     {
@@ -4387,11 +4417,6 @@
     {
       "source": "synbio",
       "target": "7cbb5105c2e375fc",
-      "relation": "mentioned_in"
-    },
-    {
-      "source": "synbio",
-      "target": "79052390d64fc8bf",
       "relation": "mentioned_in"
     },
     {

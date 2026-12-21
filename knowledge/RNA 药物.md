@@ -8,7 +8,7 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
 
-## 相关情报 / 211 条
+## 相关情报 / 212 条
 
 - [[de420fb776b4650e|Lipid nanoparticles-mediated gene delivery in preimplantation embryo and assisted reproduction.]] · 2026-12-18 · journal
 - [[fc2024e423268e51|STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer]] · 2026-12-17 · news
@@ -20,6 +20,7 @@ RNA therapeutics · 技术
 - [[a758da0708f71ae0|SIRT2 facilitates clear cell renal cell carcinoma progression through IRF1 stabilization and Galectin-9 transcriptional activation.]] · 2026-12-16 · journal
 - [[8c0406fb557a9b35|Regulatory T cell plasticity in multiple sclerosis: the emerging role of lncRNAs in FOXP3 control.]] · 2026-12-16 · journal
 - [[6b2d823dcca24d6d|Screening the human ubiquitin system identifies USP4 as a regulator of chromosome stability and cellular transformation in colonic epithelial cells.]] · 2026-12-16 · journal
+- [[3b94e0a896e85704|Machine Learning-Guided Screening and Molecular Modeling for the Identification of Potential PRMT5 Inhibitors in Cancer]] · 2026-12-16 · preprint
 - [[f09e335085aa1032|AGO2 and AGO3 restrain RNA-directed DNA methylation to enable transcriptional recovery from heat stress]] · 2026-12-15 · preprint
 - [[67c8675de40def7a|ANKRD17 mediates widespread nascent polypeptide–dependent mRNA decay (NPMD)]] · 2026-12-15 · preprint
 - [[61f5cb51bfaf02d3|Distribution-Constrained Optimization for Reliable ML-Guided 5'UTR Sequence Design]] · 2026-12-14 · preprint

@@ -42747,5 +42747,174 @@
         "after": "NO_LONGER_LISTED"
       }
     }
+  },
+  {
+    "item_id": "7f01abd85483f8ed",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "23c8c524cbb63030",
+    "type": "updated",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {
+      "title": {
+        "before": "A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays",
+        "after": "A Programmable Proof-of-Concept Workflow for On-Demand CRISPR–crRNA Sequence-to-Detection Assays"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "ea3c539f8963aa33",
+    "type": "updated",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-15",
+        "after": "2026-12-16"
+      }
+    }
+  },
+  {
+    "item_id": "79052390d64fc8bf",
+    "type": "updated",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {
+      "title": {
+        "before": "From Synergistic Mechanisms to Rational Design: Advancing Next-Generation Synthetic Microbial Communities for Pesticide Bioremediation.",
+        "after": "From synergistic mechanisms to rational design: Advancing next-generation synthetic microbial communities for pesticide bioremediation."
+      },
+      "date": {
+        "before": "2026-12-09",
+        "after": "2026-12-19"
+      }
+    }
+  },
+  {
+    "item_id": "40b514c7bd443bdc",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1273f854852fdf80",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d844132f88a663b3",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e5371f7003224c88",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "15271163646d6e26",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5932bbea933bd2fb",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1527349197d5fb84",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "94cd6082572ac453",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "aaa90979895f8c69",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "afcfc349f575186e",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d56a094937d54e7a",
+    "type": "updated",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-10",
+        "after": "2026-12-16"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "3d1e873dffea7d6c",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3b94e0a896e85704",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d4e9e97fdc7577a4",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "19df04a77ff458da",
+    "type": "new",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "92597811c2b2e985",
+    "type": "updated",
+    "at": "2026-12-21T13:45:55+08:00",
+    "fields": {
+      "status": {
+        "before": "LISTED",
+        "after": "NO_LONGER_LISTED"
+      }
+    }
   }
 ]
