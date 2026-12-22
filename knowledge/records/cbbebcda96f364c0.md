@@ -1,6 +1,6 @@
 # Cardiovascular Evaluation of Patients With High Cholesterol and Normal Volunteers
 
-- 原站日期：2026-12-15（registry_updated）
+- 原站日期：2026-12-21（registry_updated）
 - 类型：trial
 - 首次收录：2026-11-15T13:26:01+08:00
 - 来源：[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT00001204)

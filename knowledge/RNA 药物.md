@@ -6,10 +6,14 @@ RNA therapeutics · 技术
 
 ## 提及关联（不是因果）
 
-[[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[Generate Biomedicines]] [[监管与政策]]
+[[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 212 条
+## 相关情报 / 216 条
 
+- [[dabb850f2f9ff93a|A Study of STX-1150 in Participants With Elevated Low-Density Lipoprotein Cholesterol (LDL-C)]] · 2026-12-21 · trial
+- [[7fba64a0e7440585|Associate Director, Preclinical Lead Multiplexed In Vivo CAR-T]] · 2026-12-21 · job
+- [[efd822925293c3bd|CRISPR editing efficiency in RHO-associated retinitis pigmentosa depends on dual-AAV architecture and retinal degeneration]] · 2026-12-19 · preprint
+- [[edcd4b407c1b3cb5|Emerging molecular targets in neuropharmacology: From synaptic modulation to precision therapeutics.]] · 2026-12-19 · journal
 - [[de420fb776b4650e|Lipid nanoparticles-mediated gene delivery in preimplantation embryo and assisted reproduction.]] · 2026-12-18 · journal
 - [[fc2024e423268e51|STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer]] · 2026-12-17 · news
 - [[bfbaf5c6d057bcf6|Three Strategies That Improve Downstream Productivity]] · 2026-12-17 · news

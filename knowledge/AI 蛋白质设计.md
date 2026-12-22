@@ -8,16 +8,21 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 243 条
+## 相关情报 / 248 条
 
+- [[91f43079d740740d|Undergrad Researcher Engineers Proteins to Study Lung Carcinoma]] · 2026-12-22 · news
+- [[7766d97153684763|De novo designed protein binders for programmable control of biomolecular condensates]] · 2026-12-19 · preprint
 - [[a7bf48b7fab0e618|IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling]] · 2026-12-18 · preprint
 - [[867635219c7e616e|Partitioning of ATR activation platforms governs ATR inhibitor response]] · 2026-12-18 · preprint
 - [[eb350dad88c44a17|The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.]] · 2026-12-17 · preprint
 - [[c8a01c86676e1cae|Overcoming systematic data biases enables accurate prediction of enzyme k cat fold changes for computational protein design.]] · 2026-12-17 · journal
 - [[5b7766f629a42b0f|Structure-guided diffusion model for EEG-based visual cognition reconstruction.]] · 2026-12-17 · journal
 - [[1713fe87c5d094d0|Rapid-curing elastomeric adhesive protein hydrogel for mechanically recoverable wet tissue adhesion.]] · 2026-12-17 · journal
+- [[b4684cc2f62470ad|Interrogating contrastive learning embeddings for structure-based virtual screening: a case study on DrugCLIP]] · 2026-12-16 · preprint
+- [[ab940603f6e6cfcf|zsasa: a Zig-based engine for high-throughput solvent accessible surface area at proteome scale]] · 2026-12-16 · preprint
 - [[aa9442bcd0e529bb|Computational design of a zero-radius proximity labelling enzyme.]] · 2026-12-16 · journal
 - [[8d3ee9ffed086fd3|De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation]] · 2026-12-16 · preprint
+- [[373dc89733f85797|Haldane Lifeforms 2.0: An Integrated Offline Desktop Workstation for Reproducible Codon-Aware Phylogenetics, Molecular Construct Design, and Capillary Trace Verification]] · 2026-12-16 · preprint
 - [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-15 · preprint
 - [[a0be9169181b88e6|Structural Plausibility Without Binding Specificity: Limits of AI-Based Antibody-Antigen Structure Prediction Confidence Scores]] · 2026-12-15 · preprint
 - [[8fa9ea113388fe2e|Structural and compositional organization of the conserved tardigrade dark proteome]] · 2026-12-15 · preprint
@@ -53,6 +58,7 @@ Protein design · 技术
 - [[96e1fa26e69fab44|Zero-shot de novo design of covalent protein binders]] · 2026-12-08 · preprint
 - [[7413ea80b2a09cae|AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies]] · 2026-12-08 · preprint
 - [[68df78d195c229b1|Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity]] · 2026-12-08 · news
+- [[6674f74e9f8a0c58|Functional and structural characterization of a combination of pan-sarbecovirus antibodies with potent antiviral activity.]] · 2026-12-08 · journal
 - [[5dc5338b2c3b3558|The BORCopathies are distinguished by early-onset neurodegeneration, cerebral hypomyelination, and pontine hypoplasia]] · 2026-12-08 · preprint
 - [[580acadefba1ac71|Autonomous de novo protein binder design with Claude]] · 2026-12-08 · preprint
 - [[57a26ba4961c31c6|Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing.]] · 2026-12-08 · journal
@@ -165,7 +171,6 @@ Protein design · 技术
 - [[2707f1bcd5910e2b|Image-Conditioned Diffusion Preserves Latent PhysiologicalSignals and Enables Cross-Site Transfer of Synthetic MedicalImages]] · 2026-11-12 · preprint
 - [[1d01498e1e8da97c|Associate Director, Biotherapeutic Production and Characterization]] · 2026-11-12 · job
 - [[ef7fc19756b3bd03|Leveraging state-of-the-art AI structure predictors to generate atomic resolution ensembles of intrinsically disordered proteins]] · 2026-11-11 · preprint
-- [[ab940603f6e6cfcf|zsasa: a Zig-based engine for high-throughput solvent accessible surface area at proteome scale]] · 2026-11-11 · preprint
 - [[9ba1617ab7f4ece5|DiffTernary: a Diffusion Model for Molecular Glue Ternary Complex Docking]] · 2026-11-11 · preprint
 - [[21ddbcaf895ddfbb|Uncovering Features of ProteinMPNN with Sparse Autoencoders]] · 2026-11-11 · preprint
 - [[2058c3b132468fb0|Paired-unit activation steering for context-aware protein design]] · 2026-11-11 · preprint

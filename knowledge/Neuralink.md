@@ -8,8 +8,10 @@ Neuralink · 公司与实验室
 
 [[脑机接口]] [[ADC 与多抗]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 100 条
+## 相关情报 / 101 条
 
+- [[e2f8f92bf8fad513|Field Engineer]] · 2026-12-21 · job
+- [[b6832fab6881290f|Machine Learning Engineer]] · 2026-12-21 · job
 - [[bd8934cdd34a7fe9|Manufacturing Technician, Surgery Consumables]] · 2026-12-19 · job
 - [[8281452b6be7076f|Mechanical Engineer, Robotics (ARA)]] · 2026-12-17 · job
 - [[697ddacb8da4f4eb|IT Systems Administrator]] · 2026-12-17 · job
@@ -40,7 +42,6 @@ Neuralink · 公司与实验室
 - [[c4e022e066d76178|Software Engineer, Implant]] · 2026-12-04 · job
 - [[bf8fdceedfa52842|Optical Engineer]] · 2026-12-04 · job
 - [[bb29fd0ef5ae0887|Senior Accountant, Cost and Manufacturing Accounting]] · 2026-12-04 · job
-- [[b6832fab6881290f|Machine Learning Engineer]] · 2026-12-04 · job
 - [[b4007e9cc86089a4|Regulatory Engineer]] · 2026-12-04 · job
 - [[aad89f1f11bd28e3|Veterinary Pathologist]] · 2026-12-04 · job
 - [[a1dabac00b71f5fd|Infrastructure Engineer, Mechanical Tooling]] · 2026-12-04 · job

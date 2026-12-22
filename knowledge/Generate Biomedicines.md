@@ -6,10 +6,12 @@ Generate Biomedicines · 公司与实验室
 
 ## 提及关联（不是因果）
 
-[[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[合成生物学]] [[RNA 药物]] [[ADC 与多抗]] [[体内 CAR-T]] [[监管与政策]] [[岗位与技能]]
+[[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[体内 CAR-T]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 34 条
+## 相关情报 / 36 条
 
+- [[a887770595727988|Associate Director, Program Management Late Stage Development]] · 2026-12-21 · job
+- [[7fba64a0e7440585|Associate Director, Preclinical Lead Multiplexed In Vivo CAR-T]] · 2026-12-21 · job
 - [[c6ed4845626d90f3|Scientist I, Synthetic Biology]] · 2026-12-18 · job
 - [[0ad061321d63837f|Scientist I, Synthetic Biology]] · 2026-12-18 · job
 - [[f410e75c4e30d4a7|Senior Patent Counsel]] · 2026-12-15 · job
