@@ -8,14 +8,19 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 248 条
+## 相关情报 / 255 条
 
 - [[91f43079d740740d|Undergrad Researcher Engineers Proteins to Study Lung Carcinoma]] · 2026-12-22 · news
+- [[c95a11920b2fde09|Ligand-Mimetic De Novo Protein Binders Recapitulate Native Immune Receptor Recognition and Signaling.]] · 2026-12-21 · journal
+- [[a08f481e0825c835|Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA.]] · 2026-12-21 · journal
+- [[368d025240afcd6c|De novo designed protein induces p53-mediated anticancer activity]] · 2026-12-20 · preprint
 - [[7766d97153684763|De novo designed protein binders for programmable control of biomolecular condensates]] · 2026-12-19 · preprint
 - [[a7bf48b7fab0e618|IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling]] · 2026-12-18 · preprint
 - [[867635219c7e616e|Partitioning of ATR activation platforms governs ATR inhibitor response]] · 2026-12-18 · preprint
 - [[eb350dad88c44a17|The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.]] · 2026-12-17 · preprint
+- [[cf8cda25d47e7db5|EMAP-SSN: An Embedding- and Multiple-Alignment-Integrated Sequence Similarity Network Platform for Interactive Exploration of Protein Sequence Space]] · 2026-12-17 · preprint
 - [[c8a01c86676e1cae|Overcoming systematic data biases enables accurate prediction of enzyme k cat fold changes for computational protein design.]] · 2026-12-17 · journal
+- [[8277f94438681478|AlphaFit: Memory-efficient AlphaFold 3 for long proteins and complexes on small GPUs]] · 2026-12-17 · preprint
 - [[5b7766f629a42b0f|Structure-guided diffusion model for EEG-based visual cognition reconstruction.]] · 2026-12-17 · journal
 - [[1713fe87c5d094d0|Rapid-curing elastomeric adhesive protein hydrogel for mechanically recoverable wet tissue adhesion.]] · 2026-12-17 · journal
 - [[b4684cc2f62470ad|Interrogating contrastive learning embeddings for structure-based virtual screening: a case study on DrugCLIP]] · 2026-12-16 · preprint
@@ -23,7 +28,6 @@ Protein design · 技术
 - [[aa9442bcd0e529bb|Computational design of a zero-radius proximity labelling enzyme.]] · 2026-12-16 · journal
 - [[8d3ee9ffed086fd3|De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation]] · 2026-12-16 · preprint
 - [[373dc89733f85797|Haldane Lifeforms 2.0: An Integrated Offline Desktop Workstation for Reproducible Codon-Aware Phylogenetics, Molecular Construct Design, and Capillary Trace Verification]] · 2026-12-16 · preprint
-- [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-15 · preprint
 - [[a0be9169181b88e6|Structural Plausibility Without Binding Specificity: Limits of AI-Based Antibody-Antigen Structure Prediction Confidence Scores]] · 2026-12-15 · preprint
 - [[8fa9ea113388fe2e|Structural and compositional organization of the conserved tardigrade dark proteome]] · 2026-12-15 · preprint
 - [[82e900146ce4080b|Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.]] · 2026-12-15 · journal
@@ -82,6 +86,7 @@ Protein design · 技术
 - [[28e455bb2239f902|StructGRPO: Structure-Feedback Reinforcement Learning for Fixed-Backbone Protein Sequence Design.]] · 2026-12-03 · journal
 - [[01e97265798a5dd9|Distinct geometries, comparable interfaces: binding modes and thermodynamic implications in conventional and single domain antibodies]] · 2026-12-03 · preprint
 - [[e9156a1a148429a5|High-throughput antibody screening with high-quality factor nanophotonics and bioprinting.]] · 2026-12-02 · journal
+- [[db0d27db9396c652|Toward Bounded Recursive Self-Improvement in Protein Design]] · 2026-12-02 · preprint
 - [[d4355bb3ce07e464|Topological characterization of combinatorial fitness landscapes using merge trees]] · 2026-12-02 · preprint
 - [[4343feb8b976afe9|Computer-Aided Engineering of the Interaction of a Thermostable Cohesin-Dockerin Pair on the Bacterial Cell Surface]] · 2026-12-02 · preprint
 - [[31dff6a111c4ac90|A general framework for modelling realistic protein evolution in time.]] · 2026-12-02 · journal
@@ -92,6 +97,7 @@ Protein design · 技术
 - [[92078bc53a66b1fa|Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions.]] · 2026-12-01 · journal
 - [[8c6cd43897d2bfab|NLA proteins: master regulators that integrate nutrient homeostasis, stress adaptation, and plant development.]] · 2026-12-01 · journal
 - [[77fbb5f72e686921|NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties]] · 2026-12-01 · preprint
+- [[6a37506eb8765395|Exploration of De Novo Protein Properties and Identification of Similar Natural Proteins.]] · 2026-12-01 · journal
 - [[59e1a291d07c70a1|Chemical Biology in the Age of Artificial Intelligence: From Ligand Discovery to Virtual Cells.]] · 2026-12-01 · journal
 - [[4c7d3956322c9b8e|Module-guided Method for Ranking of Candidate Pathway Genes in Mycobacterium tuberculosis]] · 2026-12-01 · preprint
 - [[4460c3d81a13a89c|从“能结合”走向免疫风险评估：AI蛋白设计多一道门槛]] · 2026-12-01 · preprint
@@ -108,6 +114,7 @@ Protein design · 技术
 - [[2fe0d76eb68800ad|GNMCADS: Sampling For Conformation Diversity With Gaussian Network Model Guided Condition Annealed Diffusion Sampler]] · 2026-11-29 · preprint
 - [[1eeb64ccdc3b0ded|Rapid Validation of AI-designed Drugs via 384-channel Parallel Kinetic Analysis in an Autonomous Laboratory]] · 2026-11-29 · preprint
 - [[dafdc12f9b35bc25|Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?]] · 2026-11-28 · preprint
+- [[cf85c228b01b52da|PACK*: Probably Approximately Correct Partition Function Estimation for Ensemble-Based Protein Design]] · 2026-11-28 · journal
 - [[c21d899fd2815d76|DASTevolve: Evolving executable protein-design programs with large language models]] · 2026-11-28 · preprint
 - [[89ab71a601ef33db|Structural plasticity and chemical modulation of the human de novo protein NCYM regulate its interaction with glycogen synthase kinase-3 beta.]] · 2026-11-28 · journal
 - [[540e58b5cb406eee|Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine.]] · 2026-11-28 · journal

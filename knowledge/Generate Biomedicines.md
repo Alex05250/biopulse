@@ -10,11 +10,11 @@ Generate Biomedicines · 公司与实验室
 
 ## 相关情报 / 36 条
 
+- [[f410e75c4e30d4a7|Senior Patent Counsel]] · 2026-12-22 · job
 - [[a887770595727988|Associate Director, Program Management Late Stage Development]] · 2026-12-21 · job
 - [[7fba64a0e7440585|Associate Director, Preclinical Lead Multiplexed In Vivo CAR-T]] · 2026-12-21 · job
 - [[c6ed4845626d90f3|Scientist I, Synthetic Biology]] · 2026-12-18 · job
 - [[0ad061321d63837f|Scientist I, Synthetic Biology]] · 2026-12-18 · job
-- [[f410e75c4e30d4a7|Senior Patent Counsel]] · 2026-12-15 · job
 - [[ec76b329f3d1b8b0|Senior Automation Engineer (Sr. Engineer II)]] · 2026-12-15 · job
 - [[d007bec8792070df|Director/ Senior Director, Research Engineering]] · 2026-12-15 · job
 - [[af40409fd7c0d630|Vice President, Head of Immunology and Inflammation Development]] · 2026-12-15 · job

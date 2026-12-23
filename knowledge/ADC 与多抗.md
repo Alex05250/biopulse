@@ -8,8 +8,10 @@ ADCs & multispecifics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[GLP-1]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[Neuralink]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 51 条
+## 相关情报 / 53 条
 
+- [[f76d6811dd9eadfc|STAT+: AbbVie licenses obesity drug from Chinese company]] · 2026-12-22 · news
+- [[3b4804670112a898|Single-arm Study of IgPro20 in Adults With Secondary Immune Deficiencies Due to Hematologic Malignancies Treated With B-cell Targeting Chimeric Antigen Receptor T-cell and T-cell Redirecting Therapies]] · 2026-12-22 · trial
 - [[b13ca92f8b7dc239|Systematic dependency mapping identifies novel gene dependencies and clinically tractable targets in small cell lung cancer]] · 2026-12-18 · preprint
 - [[9abaf5667527c9bb|Fully Human Bispecific Anti-CD20, Anti-CD19 CAR T Cells for Patients With Relapsed and/or Refractory B Cell Malignancies]] · 2026-12-15 · trial
 - [[79285961bf946c17|Principal Scientist, Target Binding]] · 2026-12-15 · job
@@ -21,10 +23,10 @@ ADCs & multispecifics · 技术
 - [[825a8eca8ccd6a56|Fragmentation of a bispecific antibody: mechanistic investigation and mitigation strategies for industrial formulation development.]] · 2026-12-04 · journal
 - [[2b77a5b9fb62b637|Bispecific Antibody-Based Holding/Bridging Therapy Before CAR-T in Indolent B-Cell Lymphomas]] · 2026-12-04 · trial
 - [[9b6668a2b81d5f06|Targeting MCAM and Exploiting NBS1 Loss for Effective ADC Therapy in Melanoma.]] · 2026-12-03 · journal
-- [[3b4804670112a898|Single-arm Study of IgPro20 in Adults With Secondary Immune Deficiencies Due to Hematologic Malignancies Treated With B-cell Targeting Chimeric Antigen Receptor T-cell and T-cell Redirecting Therapies]] · 2026-12-03 · trial
 - [[1cfa47b59af441a1|Lilly, Biolojic Design Launch Up-to-$1B+ Multi-Specific Antibody Collaboration]] · 2026-12-02 · news
 - [[a9c63c6db1d620b6|Drug-Antidote Strategy Could Expand Antibiotic Discovery by Making Toxic Drugs Safer]] · 2026-12-01 · news
 - [[7a7e413c5acbcd16|Dynamic Cell Factories for Feedback Regulated Expression of Therapeutic Proteins.]] · 2026-12-01 · journal
+- [[6eedf324b9a61444|Anti-HER2 CAR NK Cells Show Superior Cytotoxicity Compared with Trastuzumab-Activated NK Cells in HER2-Low Breast Cancer.]] · 2026-12-01 · journal
 - [[e2ae19eef772d990|Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art]] · 2026-11-30 · news
 - [[9805e85cacdb4b17|Bispecific Antibody-Based Holding/Bridging Therapy Before CAR-T in Aggressive B-Cell Lymphomas]] · 2026-11-30 · trial
 - [[24a829313709d4b6|Universal STAR-T Cell Injection in Autoimmune Kidney Diseases]] · 2026-11-30 · trial
