@@ -8,33 +8,42 @@ Neuralink · 公司与实验室
 
 [[脑机接口]] [[ADC 与多抗]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 101 条
+## 相关情报 / 102 条
 
+- [[ebb8561e42a5cf17|Mechanical Engineer, Surgery & Robotics]] · 2026-12-24 · job
+- [[eb849a3372cc5bbc|Facilities Mechanical Specialist]] · 2026-12-24 · job
+- [[e2f8e7861b6803f3|Study Director]] · 2026-12-24 · job
+- [[df08fc920e7c1b54|Veterinary Technician]] · 2026-12-24 · job
+- [[bd8934cdd34a7fe9|Manufacturing Technician, Surgery Consumables]] · 2026-12-24 · job
+- [[b21cd47dec17cb62|Mechanical Engineer, Pathfinding]] · 2026-12-24 · job
+- [[902057c97d31f974|Associate General Counsel, Product]] · 2026-12-24 · job
+- [[60444c7bd5372638|Software Engineer Intern, Robotics]] · 2026-12-24 · job
+- [[50cf0eef0bad4837|Software Engineer, Medical Imaging]] · 2026-12-24 · job
+- [[47c48dfa57eeaaf0|Electrical Engineer, Robotics]] · 2026-12-24 · job
+- [[3838cee76e8213e2|Facilities Maintenance Specialist]] · 2026-12-24 · job
+- [[1d429e8b377ad44e|Quality Engineering Technician]] · 2026-12-24 · job
+- [[19916cd9092d3662|Electrical Engineer, Implant Embedded Systems]] · 2026-12-24 · job
+- [[14bf4bf9d1becb70|Mechanical Engineering Intern, Robotics and Surgery Engineering]] · 2026-12-24 · job
+- [[107455a29581e750|Quality Assurance Specialist]] · 2026-12-24 · job
+- [[006a412f7debc501|Facilities Technician]] · 2026-12-24 · job
+- [[22e81dc5b82850f3|CNC Machinist]] · 2026-12-23 · job
 - [[ecddcc6f080d5bab|Embedded Software Engineer, Implant Embedded Systems]] · 2026-12-22 · job
 - [[e2f8f92bf8fad513|Field Engineer]] · 2026-12-22 · job
 - [[54130b811c29c3a2|Safety and Effectiveness of the Neuralink N1 Brain-Computer Interface for Neural Control of External Devices]] · 2026-12-22 · trial
 - [[b6832fab6881290f|Machine Learning Engineer]] · 2026-12-21 · job
-- [[bd8934cdd34a7fe9|Manufacturing Technician, Surgery Consumables]] · 2026-12-19 · job
 - [[8281452b6be7076f|Mechanical Engineer, Robotics (ARA)]] · 2026-12-17 · job
 - [[697ddacb8da4f4eb|IT Systems Administrator]] · 2026-12-17 · job
 - [[68993d996f962ab0|Physical Design and Verification Engineer]] · 2026-12-15 · job
-- [[107455a29581e750|Quality Assurance Specialist]] · 2026-12-15 · job
-- [[1d429e8b377ad44e|Quality Engineering Technician]] · 2026-12-14 · job
 - [[7670905e41a2bf87|Manufacturing Process Engineer]] · 2026-12-11 · job
 - [[5192a5691e4d9069|Software Engineer, Infrastructure]] · 2026-12-11 · job
 - [[4d83caf74edb9378|BCI Field Engineer]] · 2026-12-11 · job
 - [[b36cf08022187b6b|Participant Recruitment Specialist]] · 2026-12-10 · job
-- [[902057c97d31f974|Associate General Counsel, Product]] · 2026-12-10 · job
 - [[50dcc46a48f25c79|Environmental Health and Safety Specialist]] · 2026-12-10 · job
 - [[aea132dec336f224|Microfabrication Technician]] · 2026-12-09 · job
 - [[b3702bcb7b90c309|Software Engineer, Hippocampus]] · 2026-12-08 · job
-- [[006a412f7debc501|Facilities Technician]] · 2026-12-07 · job
 - [[fe2a6946658e18be|Quality Engineer, Software Design Controls]] · 2026-12-04 · job
 - [[f75363ce902eadea|Robotics Engineer]] · 2026-12-04 · job
-- [[ebb8561e42a5cf17|Mechanical Engineer, Surgery & Robotics]] · 2026-12-04 · job
 - [[e577c8c3d9f13684|Project Manager, Construction Management]] · 2026-12-04 · job
-- [[e2f8e7861b6803f3|Study Director]] · 2026-12-04 · job
-- [[df08fc920e7c1b54|Veterinary Technician]] · 2026-12-04 · job
 - [[d9e06f164ec36818|Software Engineer - HIL]] · 2026-12-04 · job
 - [[d715c2aacef36a1f|Analog IC Layout Engineer]] · 2026-12-04 · job
 - [[d2968c13e28d114e|Mechanical Design Engineer]] · 2026-12-04 · job
@@ -53,14 +62,10 @@ Neuralink · 公司与实验室
 - [[6d892e5ed9d5a447|Manufacturing Material Coordinator]] · 2026-12-04 · job
 - [[6a5ba7cd1d2305ad|Facilities Technician]] · 2026-12-04 · job
 - [[59b35d33fc54a53c|Neuroengineer, Next Gen]] · 2026-12-04 · job
-- [[50cf0eef0bad4837|Software Engineer, Medical Imaging]] · 2026-12-04 · job
-- [[47c48dfa57eeaaf0|Electrical Engineer, Robotics]] · 2026-12-04 · job
 - [[383551c234ca73b5|Mechanical Engineer, Implant]] · 2026-12-04 · job
 - [[2f3f2151f30cd520|Microfabrication Engineer (R&D)]] · 2026-12-04 · job
 - [[26d370c2582ff175|Security Engineer]] · 2026-12-04 · job
-- [[22e81dc5b82850f3|CNC Machinist]] · 2026-12-04 · job
 - [[1ac84888ca6d6f6d|IT Security & Identity Engineer]] · 2026-12-04 · job
-- [[19916cd9092d3662|Electrical Engineer, Implant Embedded Systems]] · 2026-12-04 · job
 - [[150d8df9e32334e2|Equipment Engineer]] · 2026-12-04 · job
 - [[120c03fa5de77902|Digital Verification Engineer]] · 2026-12-04 · job
 - [[0f66d785a968f22b|Designer]] · 2026-12-04 · job
@@ -70,10 +75,8 @@ Neuralink · 公司与实验室
 - [[a241a0bdf8920c51|Electrical Engineer Intern, Implant Embedded Systems]] · 2026-12-03 · job
 - [[7b0e54ccefca80b8|Process Engineer]] · 2026-12-03 · job
 - [[666f5641cf9b25b3|Recruiting Coordinator (Part-Time)]] · 2026-12-03 · job
-- [[eb849a3372cc5bbc|Facilities Mechanical Specialist]] · 2026-12-02 · job
 - [[b82fed6d5743a8b9|Facilities Technician]] · 2026-12-02 · job
 - [[aa3311e9bf50c9cf|Manufacturing Technician]] · 2026-12-02 · job
-- [[3838cee76e8213e2|Facilities Maintenance Specialist]] · 2026-12-02 · job
 - [[a2e73ab164c7ee5e|Head of Manufacturing]] · 2026-12-01 · job
 - [[43fafbbb7e83644b|Technical Project Lead, Silicon Engineering]] · 2026-12-01 · job
 - [[7d58596e7712b22a|Software Engineer Intern, Implant]] · 2026-11-30 · job
@@ -100,7 +103,6 @@ Neuralink · 公司与实验室
 - [[65cf2cef13a5662a|Firmware Engineer Intern, Robotics and Surgery Engineering]] · 2026-11-05 · job
 - [[65bace99a1b58eaf|Neuroengineer Intern]] · 2026-11-05 · job
 - [[632379b9ffc2b04e|Neurosurgeon Resident]] · 2026-11-05 · job
-- [[60444c7bd5372638|Software Engineer Intern, Robotics]] · 2026-11-05 · job
 - [[552303a8ddbefabf|Pathology Specialist, Anatomic Pathology]] · 2026-11-05 · job
 - [[5022f0c3a034901e|Software Engineer Intern, Infrastructure]] · 2026-11-05 · job
 - [[4e0fb69ae56c10e6|Digital IC Design Engineer]] · 2026-11-05 · job
@@ -108,6 +110,5 @@ Neuralink · 公司与实验室
 - [[3bad541d3696434b|Manufacturing Intern, Surgery & Robot Hardware]] · 2026-11-05 · job
 - [[334c6a3688a75462|Software Engineer Intern, Internal Apps]] · 2026-11-05 · job
 - [[196443f2cbb03d58|Embedded Software Engineer Intern, Implant Embedded Systems]] · 2026-11-05 · job
-- [[14bf4bf9d1becb70|Mechanical Engineering Intern, Robotics and Surgery Engineering]] · 2026-11-05 · job
 - [[119ab2bd6658c9ed|Software Engineer - Simulation]] · 2026-11-05 · job
 - [[01d972d946e4ba94|Software Engineer, Pathology and Digital Imaging]] · 2026-11-05 · job

@@ -8,8 +8,10 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 217 条
+## 相关情报 / 219 条
 
+- [[75c74522f81c1f59|An in vivo hepatic extracellular vesicle biofactory enables self-assembled hepatocyte nuclear factor 4α mRNA delivery to promote liver-kidney repair.]] · 2026-12-22 · journal
+- [[6c0cfc89faf7872d|PYK2 and FAK exhibit distinct roles in regulating epithelial-mesenchymal tumor cell states in high-grade serous ovarian cancer.]] · 2026-12-22 · journal
 - [[dabb850f2f9ff93a|A Study of STX-1150 in Participants With Elevated Low-Density Lipoprotein Cholesterol (LDL-C)]] · 2026-12-21 · trial
 - [[7fba64a0e7440585|Associate Director, Preclinical Lead Multiplexed In Vivo CAR-T]] · 2026-12-21 · job
 - [[0cd7c11a48c6c885|Elevated MCTP1 associated with differential therapeutic response in hepatocellular carcinoma mediated by EMT-metabolism crosstalk.]] · 2026-12-21 · journal

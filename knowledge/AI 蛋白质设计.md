@@ -8,9 +8,10 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 255 条
+## 相关情报 / 257 条
 
 - [[91f43079d740740d|Undergrad Researcher Engineers Proteins to Study Lung Carcinoma]] · 2026-12-22 · news
+- [[451cd9a8f2f23133|Exploring (+)JQ1 binding and differential effects on full-length BET family proteins.]] · 2026-12-22 · journal
 - [[c95a11920b2fde09|Ligand-Mimetic De Novo Protein Binders Recapitulate Native Immune Receptor Recognition and Signaling.]] · 2026-12-21 · journal
 - [[a08f481e0825c835|Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA.]] · 2026-12-21 · journal
 - [[368d025240afcd6c|De novo designed protein induces p53-mediated anticancer activity]] · 2026-12-20 · preprint
@@ -94,6 +95,7 @@ Protein design · 技术
 - [[ee8927986d3d1091|Abstract Supplement: Basic Science and Pathogenesis.]] · 2026-12-01 · journal
 - [[e8245c6b4f9b9b3f|uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries.]] · 2026-12-01 · journal
 - [[ab5a33eba419c8be|CRISPR-Cas Precision: Principles, Engineering, Applications, and AI-Assisted Design.]] · 2026-12-01 · journal
+- [[a184666ef535f70c|NeuroDecoder$:$ A New Framework for Image Decoding and Reconstruction of EEG Signals.]] · 2026-12-01 · journal
 - [[92078bc53a66b1fa|Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions.]] · 2026-12-01 · journal
 - [[8c6cd43897d2bfab|NLA proteins: master regulators that integrate nutrient homeostasis, stress adaptation, and plant development.]] · 2026-12-01 · journal
 - [[77fbb5f72e686921|NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties]] · 2026-12-01 · preprint

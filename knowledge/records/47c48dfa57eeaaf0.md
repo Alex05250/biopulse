@@ -1,6 +1,6 @@
 # Electrical Engineer, Robotics
 
-- 原站日期：2026-12-04（job_updated）
+- 原站日期：2026-12-24（job_updated）
 - 类型：job
 - 首次收录：2026-11-14T21:53:05+08:00
 - 来源：[Neuralink · 官方招聘](https://boards.greenhouse.io/neuralink/jobs/7813024003?gh_jid=7813024003)

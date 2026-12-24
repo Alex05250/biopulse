@@ -45124,5 +45124,627 @@
         "after": "NO_LONGER_LISTED"
       }
     }
+  },
+  {
+    "item_id": "d80127e762322713",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a44e22a39b429fd5",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "79af2809f21c3f78",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7d60d432ec30747b",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d4a9aee61fac04c5",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a4e5c9dd2cf01dce",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "caee1875475a4515",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "66f7cbf1ac6490c2",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1e13e131a0783c3f",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5aa0cd162cf6af8a",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "13705455e472998d",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "116821185700f41c",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "eecc53f593155991",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c0bf14263eaf235c",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6c0cfc89faf7872d",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ba15935c762542a4",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9288a1feb61cb9e4",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "27fa5902b9f91747",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0753dc2dfda415f2",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-21",
+        "after": "2026-12-18"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 2。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "2",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "f5fe2f7875ddbd68",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "d6a79c38debd107b",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "title": {
+        "before": "ICECAP: A capture-based CRISPR diagnostic platform that decouples target recognition from nuclease activity",
+        "after": "ICECAP: A capture–based CRISPR diagnostic platform that decouples target recognition from nuclease activity"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "f0b965bb93963ecb",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "88e77c186c0acf8e",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "title": {
+        "before": "An Anther-Specific Sugar Transporter SlSTP9 Is Modulated by SlDof12 to Regulate Anther Elongation and Reproductive Success in Tomato.",
+        "after": "An anther-specific sugar transporter SlSTP9 is modulated by SlDof12 to regulate anther elongation and reproductive success in tomato."
+      },
+      "date": {
+        "before": "2026-11-05",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "1ae8bb5031f28493",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bca8dd6f4515a0a6",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-17",
+        "after": "2026-11-19"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "2",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "451cd9a8f2f23133",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "eb350dad88c44a17",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "a094b04173e2ace7",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5dae9e7cace718fb",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b997b909ffbd37f6",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "75c74522f81c1f59",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5c8df0c793ba4872",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ba4e43374f6a4380",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "40b514c7bd443bdc",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "9c1631667add96d3",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "8bf397cae93a91ce",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "5c1be8de68126a8b",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "f54dfb46ea5b7530",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "075c91fb868b2c72",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a184666ef535f70c",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e609b6309b8bf935",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6b073d39b30dccf9",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "97e5b4c75e51b1b6",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0f85959ffcbe1c61",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "53ace3572d75a479",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-02",
+        "after": "2026-12-23"
+      }
+    }
+  },
+  {
+    "item_id": "5ea109e28cbc929e",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "902057c97d31f974",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-10",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "22e81dc5b82850f3",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-04",
+        "after": "2026-12-23"
+      },
+      "summary": {
+        "before": "Neuralink · South San Francisco, California, United States。技能关键词：详见原始 JD。公开报价 $48.08— $72.12，周期请看原文。",
+        "after": "Neuralink · Austin, Texas, United States; South San Francisco, California, United States。技能关键词：详见原始 JD。公开报价 $48.08— $72.12，周期请看原文。"
+      },
+      "location": {
+        "before": "South San Francisco, California, United States",
+        "after": "Austin, Texas, United States; South San Francisco, California, United States"
+      }
+    }
+  },
+  {
+    "item_id": "19916cd9092d3662",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-04",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "47c48dfa57eeaaf0",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-04",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "3838cee76e8213e2",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-02",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "eb849a3372cc5bbc",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-02",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "006a412f7debc501",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-07",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "bd8934cdd34a7fe9",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-19",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "14bf4bf9d1becb70",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-05",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "b21cd47dec17cb62",
+    "type": "new",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ebb8561e42a5cf17",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-04",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "107455a29581e750",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-15",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "1d429e8b377ad44e",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-14",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "60444c7bd5372638",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-05",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "50cf0eef0bad4837",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-04",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "e2f8e7861b6803f3",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-04",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "df08fc920e7c1b54",
+    "type": "updated",
+    "at": "2026-12-24T14:12:43+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-04",
+        "after": "2026-12-24"
+      }
+    }
   }
 ]
