@@ -2,7 +2,7 @@
   {
     "source_id": "epmc-nbt",
     "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
+    "checked_at": "2026-12-25T14:10:04+08:00",
     "count": 32,
     "coverage": {
       "available": 32,
@@ -10,161 +10,163 @@
       "retained": 32,
       "pages": 1,
       "sampled": false,
-      "window_start": "2026-11-19",
-      "window_end": "2026-12-24",
+      "window_start": "2026-11-20",
+      "window_end": "2026-12-25",
       "note": "滚动35天分页，预算上限1000条；本次取到32/32条，日期有效记录32条。仅覆盖该检索，不等于全领域或无遗漏。"
     },
     "error": "",
-    "last_success": "2026-12-24T14:12:43+08:00"
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "nmeth",
-    "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
-    "count": 8,
+    "state": "error",
+    "checked_at": "2026-12-25T14:10:04+08:00",
+    "count": 0,
+    "error": "HTTP Error 503: Backend is unhealthy",
     "coverage": {
-      "available": 8,
-      "sampled": true,
-      "note": "只索引 RSS 提供的近期条目，不抓取付费正文。"
+      "note": "本次失败，保留已有数据。"
     },
-    "error": "",
     "last_success": "2026-12-24T14:12:43+08:00"
   },
   {
     "source_id": "epmc-core",
     "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
-    "count": 16,
+    "checked_at": "2026-12-25T14:10:04+08:00",
+    "count": 14,
     "coverage": {
-      "available": 16,
-      "fetched": 16,
-      "retained": 16,
+      "available": 14,
+      "fetched": 14,
+      "retained": 14,
       "pages": 1,
       "sampled": false,
-      "window_start": "2026-11-19",
-      "window_end": "2026-12-24",
-      "note": "滚动35天分页，预算上限1000条；本次取到16/16条，日期有效记录16条。仅覆盖该检索，不等于全领域或无遗漏。"
+      "window_start": "2026-11-20",
+      "window_end": "2026-12-25",
+      "note": "滚动35天分页，预算上限1000条；本次取到14/14条，日期有效记录14条。仅覆盖该检索，不等于全领域或无遗漏。"
     },
     "error": "",
-    "last_success": "2026-12-24T14:12:43+08:00"
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "epmc-editing",
     "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
-    "count": 898,
+    "checked_at": "2026-12-25T14:10:04+08:00",
+    "count": 883,
     "coverage": {
-      "available": 898,
-      "fetched": 898,
-      "retained": 898,
+      "available": 883,
+      "fetched": 883,
+      "retained": 883,
       "pages": 9,
       "sampled": false,
-      "window_start": "2026-11-19",
-      "window_end": "2026-12-24",
-      "note": "滚动35天分页，预算上限1000条；本次取到898/898条，日期有效记录898条。仅覆盖该检索，不等于全领域或无遗漏。"
+      "window_start": "2026-11-20",
+      "window_end": "2026-12-25",
+      "note": "滚动35天分页，预算上限1000条；本次取到883/883条，日期有效记录883条。仅覆盖该检索，不等于全领域或无遗漏。"
     },
     "error": "",
-    "last_success": "2026-12-24T14:12:43+08:00"
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "epmc-protein",
     "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
-    "count": 75,
+    "checked_at": "2026-12-25T14:10:04+08:00",
+    "count": 74,
     "coverage": {
-      "available": 75,
-      "fetched": 75,
-      "retained": 75,
+      "available": 74,
+      "fetched": 74,
+      "retained": 74,
       "pages": 1,
       "sampled": false,
-      "window_start": "2026-11-19",
-      "window_end": "2026-12-24",
-      "note": "滚动35天分页，预算上限1000条；本次取到75/75条，日期有效记录75条。仅覆盖该检索，不等于全领域或无遗漏。"
+      "window_start": "2026-11-20",
+      "window_end": "2026-12-25",
+      "note": "滚动35天分页，预算上限1000条；本次取到74/74条，日期有效记录74条。仅覆盖该检索，不等于全领域或无遗漏。"
     },
     "error": "",
-    "last_success": "2026-12-24T14:12:43+08:00"
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "epmc-synbio",
     "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
-    "count": 214,
+    "checked_at": "2026-12-25T14:10:04+08:00",
+    "count": 226,
     "coverage": {
-      "available": 214,
-      "fetched": 214,
-      "retained": 214,
+      "available": 226,
+      "fetched": 226,
+      "retained": 226,
       "pages": 3,
       "sampled": false,
-      "window_start": "2026-11-19",
-      "window_end": "2026-12-24",
-      "note": "滚动35天分页，预算上限1000条；本次取到214/214条，日期有效记录214条。仅覆盖该检索，不等于全领域或无遗漏。"
+      "window_start": "2026-11-20",
+      "window_end": "2026-12-25",
+      "note": "滚动35天分页，预算上限1000条；本次取到226/226条，日期有效记录226条。仅覆盖该检索，不等于全领域或无遗漏。"
     },
     "error": "",
-    "last_success": "2026-12-24T14:12:43+08:00"
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "epmc-bci",
     "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
-    "count": 58,
+    "checked_at": "2026-12-25T14:10:04+08:00",
+    "count": 60,
     "coverage": {
-      "available": 58,
-      "fetched": 58,
-      "retained": 58,
+      "available": 60,
+      "fetched": 60,
+      "retained": 60,
       "pages": 1,
       "sampled": false,
-      "window_start": "2026-11-19",
-      "window_end": "2026-12-24",
-      "note": "滚动35天分页，预算上限1000条；本次取到58/58条，日期有效记录58条。仅覆盖该检索，不等于全领域或无遗漏。"
+      "window_start": "2026-11-20",
+      "window_end": "2026-12-25",
+      "note": "滚动35天分页，预算上限1000条；本次取到60/60条，日期有效记录60条。仅覆盖该检索，不等于全领域或无遗漏。"
     },
     "error": "",
-    "last_success": "2026-12-24T14:12:43+08:00"
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "biorxiv-synthetic_biology",
-    "state": "error",
-    "checked_at": "2026-12-24T14:12:43+08:00",
-    "count": 0,
-    "error": "HTTP Error 500: Internal Server Error",
+    "state": "ok",
+    "checked_at": "2026-12-25T14:10:04+08:00",
+    "count": 16,
     "coverage": {
-      "note": "本次失败，保留已有数据。"
+      "available": 17,
+      "sampled": false,
+      "note": "近 7 天指定分类，最多 90 个版本；同 DOI 保留最新版本。"
     },
-    "last_success": "2026-12-23T14:06:44+08:00"
+    "error": "",
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "biorxiv-bioinformatics",
-    "state": "error",
-    "checked_at": "2026-12-24T14:12:43+08:00",
-    "count": 0,
-    "error": "HTTP Error 500: Internal Server Error",
+    "state": "ok",
+    "checked_at": "2026-12-25T14:10:04+08:00",
+    "count": 87,
     "coverage": {
-      "note": "本次失败，保留已有数据。"
+      "available": 186,
+      "sampled": true,
+      "note": "近 7 天指定分类，最多 90 个版本；同 DOI 保留最新版本。"
     },
-    "last_success": "2026-12-23T14:06:44+08:00"
+    "error": "",
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "trials",
     "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
+    "checked_at": "2026-12-25T14:10:04+08:00",
     "count": 798,
     "coverage": {
-      "available": 377,
-      "fetched": 377,
+      "available": 366,
+      "fetched": 366,
       "pages": 4,
       "sampled": false,
-      "tracked_ids": 421,
-      "tracked_checked": 421,
+      "tracked_ids": 432,
+      "tracked_checked": 432,
       "tracked_errors": [],
       "partial": false,
-      "note": "近35天关键词分页，取到377/377条；额外按NCT逐批复查旧记录421条。登记变化不是审批或疗效结论。"
+      "note": "近35天关键词分页，取到366/366条；额外按NCT逐批复查旧记录432条。登记变化不是审批或疗效结论。"
     },
     "error": "",
-    "last_success": "2026-12-24T14:12:43+08:00"
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "gen",
     "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
+    "checked_at": "2026-12-25T14:10:04+08:00",
     "count": 10,
     "coverage": {
       "available": 10,
@@ -172,12 +174,12 @@
       "note": "只索引 RSS 提供的近期条目，不抓取付费正文。"
     },
     "error": "",
-    "last_success": "2026-12-24T14:12:43+08:00"
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "stat",
     "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
+    "checked_at": "2026-12-25T14:10:04+08:00",
     "count": 20,
     "coverage": {
       "available": 20,
@@ -185,12 +187,12 @@
       "note": "只索引 RSS 提供的近期条目，不抓取付费正文。"
     },
     "error": "",
-    "last_success": "2026-12-24T14:12:43+08:00"
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "fierce",
     "state": "error",
-    "checked_at": "2026-12-24T14:12:43+08:00",
+    "checked_at": "2026-12-25T14:10:04+08:00",
     "count": 0,
     "error": "HTTP Error 403: Forbidden",
     "coverage": {
@@ -201,7 +203,7 @@
   {
     "source_id": "fda",
     "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
+    "checked_at": "2026-12-25T14:10:04+08:00",
     "count": 20,
     "coverage": {
       "available": 20,
@@ -209,12 +211,12 @@
       "note": "只索引 RSS 提供的近期条目，不抓取付费正文。"
     },
     "error": "",
-    "last_success": "2026-12-24T14:12:43+08:00"
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "jobs-generatebiomedicines",
     "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
+    "checked_at": "2026-12-25T14:10:04+08:00",
     "count": 14,
     "coverage": {
       "available": 14,
@@ -222,12 +224,12 @@
       "note": "官方职位列表样本；失去 listing 仅标记不再列出，不断言取消招聘。"
     },
     "error": "",
-    "last_success": "2026-12-24T14:12:43+08:00"
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "jobs-neuralink",
     "state": "ok",
-    "checked_at": "2026-12-24T14:12:43+08:00",
+    "checked_at": "2026-12-25T14:10:04+08:00",
     "count": 78,
     "coverage": {
       "available": 78,
@@ -235,7 +237,7 @@
       "note": "官方职位列表样本；失去 listing 仅标记不再列出，不断言取消招聘。"
     },
     "error": "",
-    "last_success": "2026-12-24T14:12:43+08:00"
+    "last_success": "2026-12-25T14:10:04+08:00"
   },
   {
     "source_id": "sustech-zhangxm",

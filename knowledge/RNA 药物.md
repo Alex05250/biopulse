@@ -8,11 +8,14 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 219 条
+## 相关情报 / 223 条
 
+- [[0ea0251d26ce57b5|A scoping review of engineered carbon nanodots for therapeutic RNA delivery in cancer.]] · 2026-12-24 · journal
+- [[1bc3601434bb6aa4|A genome-mined and engineered promoter-5'UTR toolkit enables programmable metabolic regulation for multi-product biosynthesis in Bacillus amyloliquefaciens.]] · 2026-12-23 · journal
 - [[75c74522f81c1f59|An in vivo hepatic extracellular vesicle biofactory enables self-assembled hepatocyte nuclear factor 4α mRNA delivery to promote liver-kidney repair.]] · 2026-12-22 · journal
 - [[6c0cfc89faf7872d|PYK2 and FAK exhibit distinct roles in regulating epithelial-mesenchymal tumor cell states in high-grade serous ovarian cancer.]] · 2026-12-22 · journal
 - [[dabb850f2f9ff93a|A Study of STX-1150 in Participants With Elevated Low-Density Lipoprotein Cholesterol (LDL-C)]] · 2026-12-21 · trial
+- [[92106f30fe7ea3a7|Closed-end gene prediction generates antisense shadow candidates in the human gut microbiome protein catalog]] · 2026-12-21 · preprint
 - [[7fba64a0e7440585|Associate Director, Preclinical Lead Multiplexed In Vivo CAR-T]] · 2026-12-21 · job
 - [[0cd7c11a48c6c885|Elevated MCTP1 associated with differential therapeutic response in hepatocellular carcinoma mediated by EMT-metabolism crosstalk.]] · 2026-12-21 · journal
 - [[efd822925293c3bd|CRISPR editing efficiency in RHO-associated retinitis pigmentosa depends on dual-AAV architecture and retinal degeneration]] · 2026-12-19 · preprint
@@ -82,6 +85,7 @@ RNA therapeutics · 技术
 - [[2f698796289f04a0|Targeting CLK1 by CRISPR tools and pharmacological inhibition modulates the innate immune response and dengue virus replication.]] · 2026-12-01 · journal
 - [[1fffd57c26be8f5a|HybriTE: Unifying RNA Secondary Structure and Biochemical Priors for Translation Efficiency Prediction via Graph Neural Networks]] · 2026-12-01 · preprint
 - [[12be76f502d1ba04|Rapid and Ultrasensitive CRISPR-SERS Biosensing of Circulating Tumor Cell mRNAs for Molecular Metastatic Risk Assessment.]] · 2026-12-01 · journal
+- [[117a677f0c3f7688|In Utero Gene Therapy: Biological Rationale, Delivery Technologies, Genome Editing, and Prospects for Clinical Translation.]] · 2026-12-01 · journal
 - [[db5a96cc2d0e13e2|Heat shock protein 70 knockdown suppresses bovine viral diarrhea virus replication in bovine turbinate cells.]] · 2026-11-30 · journal
 - [[b3dee4685907efe6|STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs]] · 2026-11-30 · news
 - [[aec33d40d038aadb|Multi-Omics Cancer Detection and Classification using Machine Learning]] · 2026-11-30 · preprint

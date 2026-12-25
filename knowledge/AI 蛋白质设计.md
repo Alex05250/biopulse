@@ -8,16 +8,21 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 257 条
+## 相关情报 / 261 条
 
+- [[69a3fd013e1f5cf1|Anhydrobiosis: dry-state engineering for modern biotechnology.]] · 2026-12-23 · journal
 - [[91f43079d740740d|Undergrad Researcher Engineers Proteins to Study Lung Carcinoma]] · 2026-12-22 · news
 - [[451cd9a8f2f23133|Exploring (+)JQ1 binding and differential effects on full-length BET family proteins.]] · 2026-12-22 · journal
 - [[c95a11920b2fde09|Ligand-Mimetic De Novo Protein Binders Recapitulate Native Immune Receptor Recognition and Signaling.]] · 2026-12-21 · journal
+- [[ad5272e96423e5ce|From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins]] · 2026-12-21 · preprint
 - [[a08f481e0825c835|Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA.]] · 2026-12-21 · journal
+- [[335bf11bf997bb7c|Accelerating open-source biomolecular models with Claude]] · 2026-12-21 · preprint
 - [[368d025240afcd6c|De novo designed protein induces p53-mediated anticancer activity]] · 2026-12-20 · preprint
 - [[7766d97153684763|De novo designed protein binders for programmable control of biomolecular condensates]] · 2026-12-19 · preprint
 - [[a7bf48b7fab0e618|IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling]] · 2026-12-18 · preprint
 - [[867635219c7e616e|Partitioning of ATR activation platforms governs ATR inhibitor response]] · 2026-12-18 · preprint
+- [[42521b373e47a791|Molecular modeling of Proteinase-Activated Receptor 1 in complex with Thrombin Receptor Activator Peptide 6]] · 2026-12-18 · preprint
+- [[07d362e2a16870c7|TmBench: Assessing protein language models for predicting protein thermal stability]] · 2026-12-18 · preprint
 - [[eb350dad88c44a17|The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.]] · 2026-12-17 · preprint
 - [[cf8cda25d47e7db5|EMAP-SSN: An Embedding- and Multiple-Alignment-Integrated Sequence Similarity Network Platform for Interactive Exploration of Protein Sequence Space]] · 2026-12-17 · preprint
 - [[c8a01c86676e1cae|Overcoming systematic data biases enables accurate prediction of enzyme k cat fold changes for computational protein design.]] · 2026-12-17 · journal
@@ -103,7 +108,6 @@ Protein design · 技术
 - [[59e1a291d07c70a1|Chemical Biology in the Age of Artificial Intelligence: From Ligand Discovery to Virtual Cells.]] · 2026-12-01 · journal
 - [[4c7d3956322c9b8e|Module-guided Method for Ranking of Candidate Pathway Genes in Mycobacterium tuberculosis]] · 2026-12-01 · preprint
 - [[4460c3d81a13a89c|从“能结合”走向免疫风险评估：AI蛋白设计多一道门槛]] · 2026-12-01 · preprint
-- [[335bf11bf997bb7c|Accelerating open-source biomolecular models with Claude]] · 2026-12-01 · preprint
 - [[2ee59d39e1c249d0|Cerebra: A computationally efficient framework for accurate protein structure prediction.]] · 2026-12-01 · journal
 - [[2c5343c072c26dd3|CROWN: Curated Repository of Well-Resolved Noncovalent Interactions.]] · 2026-12-01 · journal
 - [[23d5e420816f897e|Abstract Supplement: Drug Development.]] · 2026-12-01 · journal
