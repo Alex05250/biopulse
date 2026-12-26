@@ -8,14 +8,20 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 261 条
+## 相关情报 / 268 条
 
+- [[349dc653d29b759f|Zero-shot de novo design of a metalloenzyme.]] · 2026-12-24 · journal
 - [[69a3fd013e1f5cf1|Anhydrobiosis: dry-state engineering for modern biotechnology.]] · 2026-12-23 · journal
+- [[e078dc7d8988271a|Protein Language Models: Learning From Evolution, Designing Beyond It]] · 2026-12-22 · preprint
+- [[9d3e6e893f8b84ca|Density-guided AlphaFold3 uncovers unmodelled conformations in β2-microglobulin]] · 2026-12-22 · preprint
 - [[91f43079d740740d|Undergrad Researcher Engineers Proteins to Study Lung Carcinoma]] · 2026-12-22 · news
 - [[451cd9a8f2f23133|Exploring (+)JQ1 binding and differential effects on full-length BET family proteins.]] · 2026-12-22 · journal
+- [[41f35979c36d80db|A structural atlas of catalytic-site organisation across the human papain fold]] · 2026-12-22 · preprint
 - [[c95a11920b2fde09|Ligand-Mimetic De Novo Protein Binders Recapitulate Native Immune Receptor Recognition and Signaling.]] · 2026-12-21 · journal
 - [[ad5272e96423e5ce|From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins]] · 2026-12-21 · preprint
 - [[a08f481e0825c835|Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA.]] · 2026-12-21 · journal
+- [[6797a34ceb481922|In silico selection of enzymatic targets and chimeric protein design for gliotoxin inactivation.]] · 2026-12-21 · journal
+- [[42fb5d0532c2d949|ppigFinder: an integrated desktop application for bacterial genome annotation and AlphaFold 3 based protein protein interaction screening]] · 2026-12-21 · preprint
 - [[335bf11bf997bb7c|Accelerating open-source biomolecular models with Claude]] · 2026-12-21 · preprint
 - [[368d025240afcd6c|De novo designed protein induces p53-mediated anticancer activity]] · 2026-12-20 · preprint
 - [[7766d97153684763|De novo designed protein binders for programmable control of biomolecular condensates]] · 2026-12-19 · preprint
@@ -34,12 +40,12 @@ Protein design · 技术
 - [[aa9442bcd0e529bb|Computational design of a zero-radius proximity labelling enzyme.]] · 2026-12-16 · journal
 - [[8d3ee9ffed086fd3|De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation]] · 2026-12-16 · preprint
 - [[373dc89733f85797|Haldane Lifeforms 2.0: An Integrated Offline Desktop Workstation for Reproducible Codon-Aware Phylogenetics, Molecular Construct Design, and Capillary Trace Verification]] · 2026-12-16 · preprint
+- [[27692a40da5997be|Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design.]] · 2026-12-16 · journal
 - [[a0be9169181b88e6|Structural Plausibility Without Binding Specificity: Limits of AI-Based Antibody-Antigen Structure Prediction Confidence Scores]] · 2026-12-15 · preprint
 - [[8fa9ea113388fe2e|Structural and compositional organization of the conserved tardigrade dark proteome]] · 2026-12-15 · preprint
 - [[82e900146ce4080b|Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.]] · 2026-12-15 · journal
 - [[79285961bf946c17|Principal Scientist, Target Binding]] · 2026-12-15 · job
 - [[78e05871a7938690|From Novel Animal Models to Artificial Intelligence: Convergent Pathways Shaping Modern Immunology]] · 2026-12-15 · preprint
-- [[27692a40da5997be|Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design.]] · 2026-12-15 · journal
 - [[22adc3f299a8da11|Senior Scientist I, Computational Protein Design]] · 2026-12-15 · job
 - [[0bc977d57f42c60e|Sub-Angstrom Global and Partial Cryo-EM Fitting and Proteome-Scale Search via FlashVESPER]] · 2026-12-15 · preprint
 - [[bd3c9cc79881fba3|Interpretable determinants of protein thermostability in protein design and foundation models]] · 2026-12-14 · preprint
@@ -99,6 +105,8 @@ Protein design · 技术
 - [[f64de6fa6dfad4f5|CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model]] · 2026-12-01 · preprint
 - [[ee8927986d3d1091|Abstract Supplement: Basic Science and Pathogenesis.]] · 2026-12-01 · journal
 - [[e8245c6b4f9b9b3f|uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries.]] · 2026-12-01 · journal
+- [[c47168f5504a2944|[Development of an efficient gene insertion tool for Bacillus subtilis based on CRISPR-associated transposase systems].]] · 2026-12-01 · journal
+- [[ba8840717108e59d|[Technological evolution and translational applications of prime editing].]] · 2026-12-01 · journal
 - [[ab5a33eba419c8be|CRISPR-Cas Precision: Principles, Engineering, Applications, and AI-Assisted Design.]] · 2026-12-01 · journal
 - [[a184666ef535f70c|NeuroDecoder$:$ A New Framework for Image Decoding and Reconstruction of EEG Signals.]] · 2026-12-01 · journal
 - [[92078bc53a66b1fa|Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions.]] · 2026-12-01 · journal
@@ -111,11 +119,11 @@ Protein design · 技术
 - [[2ee59d39e1c249d0|Cerebra: A computationally efficient framework for accurate protein structure prediction.]] · 2026-12-01 · journal
 - [[2c5343c072c26dd3|CROWN: Curated Repository of Well-Resolved Noncovalent Interactions.]] · 2026-12-01 · journal
 - [[23d5e420816f897e|Abstract Supplement: Drug Development.]] · 2026-12-01 · journal
+- [[09b1c2f39ad99652|[CRISPR/Cas9-mediated saturation mutagenesis at site 591 of Vps34 improves high-temperature fermentation of Saccharomyces cerevisiae ].]] · 2026-12-01 · journal
 - [[d158ef85f9246c90|Programmable control of BMP signaling with de novo receptor-specific modules]] · 2026-11-30 · preprint
 - [[c5a2be73eb6c73b0|LLM-Guided Search for Interpretable Filter Rules over Protein Design Signals]] · 2026-11-30 · preprint
 - [[ad8045825d1f824a|Alpha-Mod: Structure Prediction of Chemically Modified Peptides Using Machine Learning Force Fields]] · 2026-11-30 · preprint
 - [[a13788c1b36e10fa|PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.]] · 2026-11-30 · journal
-- [[42fb5d0532c2d949|ppigFinder: an integrated desktop application for bacterial genome annotation and AlphaFold 3 based protein protein interaction screening]] · 2026-11-30 · preprint
 - [[241a110d5fb8b492|AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding.]] · 2026-11-30 · journal
 - [[2fe0d76eb68800ad|GNMCADS: Sampling For Conformation Diversity With Gaussian Network Model Guided Condition Annealed Diffusion Sampler]] · 2026-11-29 · preprint
 - [[1eeb64ccdc3b0ded|Rapid Validation of AI-designed Drugs via 384-channel Parallel Kinetic Analysis in an Autonomous Laboratory]] · 2026-11-29 · preprint
@@ -152,7 +160,6 @@ Protein design · 技术
 - [[d25b7ab4280cbd5a|A structural grammar of truncation across the human homodimer landscape]] · 2026-11-22 · preprint
 - [[b241786abade5e21|Augmenting the CATH database: a synthetic protein database for training biophysical-aware inverse folding models.]] · 2026-11-20 · journal
 - [[3fb12e39e77cbb49|Proteome-scale inference of transcription factor binding motifs from predicted protein-DNA structures]] · 2026-11-19 · preprint
-- [[349dc653d29b759f|Zero-shot de novo design of a metalloenzyme.]] · 2026-11-19 · journal
 - [[2e1495fd368b8c20|AlphaInterp: Revealing how AlphaFold 3 processes structure, confidence, and evolutionary information.]] · 2026-11-19 · journal
 - [[1cab1a168aa18e08|Analysis of Protein Kinase Interactions in Leishmania mexicana Using CRISPR-Cas9 and Two-Component miniTurbo Proximity Labelling.]] · 2026-11-19 · journal
 - [[deccf6bd59d5da29|Structural placement outpaces catalytic-state prediction in AlphaFold3 models of CRISPR-Cas13a]] · 2026-11-18 · journal

@@ -46834,5 +46834,746 @@
     "type": "new",
     "at": "2026-12-25T14:10:04+08:00",
     "fields": {}
+  },
+  {
+    "item_id": "349dc653d29b759f",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-19",
+        "after": "2026-12-24"
+      }
+    }
+  },
+  {
+    "item_id": "3040f27a9d2c854d",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1ca57f89b2ccd405",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "999949a5b6a0c3ac",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5edc040c6dc1676c",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b3ed1c9c0a3b7d0f",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6ba3493c41a01e81",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a5125fef33a1e5c4",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a2359e3aa25399fe",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "eefb800f5f8b9a71",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "summary": {
+        "before": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": null,
+        "after": "1"
+      },
+      "published_doi": {
+        "before": null,
+        "after": ""
+      }
+    }
+  },
+  {
+    "item_id": "1fdd371ad9a13a69",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "title": {
+        "before": "A straightforward and programmable in vitro reconstitution system for a type III-B CRISPR-Cas effector.",
+        "after": "A Straightforward and Programmable In Vitro Reconstitution System for a Type III-B CRISPR-Cas Effector."
+      }
+    }
+  },
+  {
+    "item_id": "9a8d787f0ff68ecd",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d3aadef1b7024c07",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "afcff2bfffd20d2f",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "150c2daf9bfcfbf6",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "777bec23e15ebf4e",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "37a5137098f340ae",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e3d391f9bf19b875",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d9473524030701e7",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "429c864297d3885d",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e67dbc04143843df",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6b26441fd8a3ce82",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "79c369866b55b8e3",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6c023f52430ee7b1",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c47168f5504a2944",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d78805a83d1ac8bc",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e05e415e60abde56",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "09b1c2f39ad99652",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "29e8736a329f6bfd",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f3821a3f9bff8118",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2be239626008aa78",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "22be148a0c889e27",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ba8840717108e59d",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2a92a83b3ce25308",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d32dfdf6845a020d",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "40a659a3fc27169e",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-03",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "474024742c583e9c",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-25",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "018b13ca8d90fcfd",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-19",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "6797a34ceb481922",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a7bf48b7fab0e618",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "27692a40da5997be",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-15",
+        "after": "2026-12-16"
+      }
+    }
+  },
+  {
+    "item_id": "c45d67d410bcaa14",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "71fe760bf2639c58",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1970ed2e6f762253",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9c1631667add96d3",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "8bf397cae93a91ce",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "afde5a2ef368f66e",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9daa4015b5ce420b",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-10",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "e64f5e65dff0a774",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-07",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "8f9ebf4192afe471",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "552d1e69b30c1fd0",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7e68c83ca241ec39",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "596d0129ade08c80",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1a6d7e96623e7034",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d3eb236aa6bf6ee0",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5316b505fac828f8",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "88419244a0a6bb35",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c3f9350c49a2f18e",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4408815b3276d6ee",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cef5a0160c853cc9",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9c2adeba903520fa",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b9fa4b5ff571aaea",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "fbac0b171a1835b8",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-18",
+        "after": "2026-12-21"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "e3daabc97dac37d2",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0e4594b1327cc434",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d8ba918bd76990d7",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c63e4f388c1319b9",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-03",
+        "after": "2026-12-21"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "077b908b4bedd8f8",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "be5d056c19076bf9",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b46fc6cc6b91f530",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e2b65419e4e54c70",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5af7e62c250ea7b9",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "076cbf21b851663f",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-23",
+        "after": "2026-12-21"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "cc1c991ed5598d65",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0ce7333ad1c91d6a",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "8cb5e7aa85d96392",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5dcd3c0f42be1462",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5f8d991ee64df809",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "title": {
+        "before": "Benchmarking scale, reference-population, and smoothness-frontier sensitivity in spatial cell-type colocalization",
+        "after": "Benchmarking spatial cell-type colocalization under heterogeneous tissue composition"
+      },
+      "date": {
+        "before": "2026-12-09",
+        "after": "2026-12-22"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "2",
+        "after": "3"
+      }
+    }
+  },
+  {
+    "item_id": "42fb5d0532c2d949",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-30",
+        "after": "2026-12-21"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "2",
+        "after": "3"
+      }
+    }
+  },
+  {
+    "item_id": "41f35979c36d80db",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "305ae5ceb6a3f2ad",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-09",
+        "after": "2026-12-22"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "229788008a8d8073",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9d3e6e893f8b84ca",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e078dc7d8988271a",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "437bc5113ce1f8ee",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-03",
+        "after": "2026-12-22"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "eea45049b3a6b989",
+    "type": "updated",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {
+      "title": {
+        "before": "Measured responses outperform an in-context single-cell foundation model in primary human cells",
+        "after": "Donor-pair contrasts reveal missing individual signal in predicted T-cell responses"
+      },
+      "date": {
+        "before": "2026-12-07",
+        "after": "2026-12-22"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "1",
+        "after": "2"
+      }
+    }
+  },
+  {
+    "item_id": "45666aee3930b01f",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d8da687861aa915d",
+    "type": "new",
+    "at": "2026-12-26T13:59:22+08:00",
+    "fields": {}
   }
 ]
