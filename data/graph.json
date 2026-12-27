@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:59:22+08:00",
+  "generated_at": "2026-12-27T13:51:30+08:00",
   "semantics": "mention-only; not causal, partnership or maturity evidence",
   "nodes": [
     {
@@ -16,7 +16,7 @@
         "先导编辑"
       ],
       "note": "关注编辑精度、递送方式、脱靶及长期随访。体外结果不能直接外推到临床。",
-      "count": 2237
+      "count": 2245
     },
     {
       "id": "protein",
@@ -85,7 +85,7 @@
         "生物制造"
       ],
       "note": "从实验室产率追到中试、规模化成本和供需，不把产能规划等同于实际产量。",
-      "count": 685
+      "count": 688
     },
     {
       "id": "delivery",
@@ -101,7 +101,7 @@
         "脂质纳米"
       ],
       "note": "关注组织靶向、免疫原性、剂量与可制造性；递送成功并不等于临床获益。",
-      "count": 99
+      "count": 100
     },
     {
       "id": "rna",
@@ -117,7 +117,7 @@
         "小核酸"
       ],
       "note": "追踪序列设计、递送与安全性，并区分疫苗和治疗性应用。",
-      "count": 224
+      "count": 225
     },
     {
       "id": "adc",
@@ -228,7 +228,7 @@
         "审评"
       ],
       "note": "区分征求意见稿、正式文件与实施日期；指导原则发布不意味着任何具体产品已获批。",
-      "count": 905
+      "count": 906
     },
     {
       "id": "career",
@@ -251,7 +251,47 @@
   "edges": [
     {
       "source": "editing",
+      "target": "ea67a5536178a033",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "editing",
+      "target": "e2c2e014ca2f420b",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "c554a03a36efdbbe",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "editing",
+      "target": "b527642a98f506a2",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "editing",
+      "target": "a0abcfd07817a26a",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "1b1f18f24a564ed9",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "editing",
+      "target": "f75bf82815927bbb",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "editing",
       "target": "999949a5b6a0c3ac",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "synbio",
+      "target": "93096c888c50eb0f",
       "relation": "mentioned_in"
     },
     {
@@ -555,6 +595,11 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "editing",
+      "target": "1da590b30925838c",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "bci",
       "target": "1d429e8b377ad44e",
       "relation": "mentioned_in"
@@ -667,6 +712,11 @@
     {
       "source": "editing",
       "target": "e2b3d18165c77adf",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "editing",
+      "target": "dffb4c42969043f5",
       "relation": "mentioned_in"
     },
     {
@@ -1085,6 +1135,16 @@
       "relation": "mentioned_in"
     },
     {
+      "source": "delivery",
+      "target": "7a28613f63206a4e",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "rna",
+      "target": "7a28613f63206a4e",
+      "relation": "mentioned_in"
+    },
+    {
       "source": "bci",
       "target": "76e11507c1fdbdb5",
       "relation": "mentioned_in"
@@ -1222,6 +1282,11 @@
     {
       "source": "cgt",
       "target": "3b4804670112a898",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "regulation",
+      "target": "31af94ff0c7f63ec",
       "relation": "mentioned_in"
     },
     {
@@ -11177,6 +11242,11 @@
     {
       "source": "editing",
       "target": "2be239626008aa78",
+      "relation": "mentioned_in"
+    },
+    {
+      "source": "editing",
+      "target": "2b1b7b3e4b90df79",
       "relation": "mentioned_in"
     },
     {
