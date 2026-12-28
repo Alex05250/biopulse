@@ -8,8 +8,9 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 268 条
+## 相关情报 / 269 条
 
+- [[21841356757941d1|De Novo Design of a Protein Fold for Small-Molecule Binding through Aromatic π Stacking.]] · 2026-12-28 · journal
 - [[349dc653d29b759f|Zero-shot de novo design of a metalloenzyme.]] · 2026-12-24 · journal
 - [[69a3fd013e1f5cf1|Anhydrobiosis: dry-state engineering for modern biotechnology.]] · 2026-12-23 · journal
 - [[e078dc7d8988271a|Protein Language Models: Learning From Evolution, Designing Beyond It]] · 2026-12-22 · preprint

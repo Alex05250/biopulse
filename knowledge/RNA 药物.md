@@ -8,8 +8,9 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 225 条
+## 相关情报 / 226 条
 
+- [[8eb76669b4dadbb8|Uba52 is required for embryonic development and maintenance of ribosome abundance in zebrafish.]] · 2026-12-26 · journal
 - [[1ca57f89b2ccd405|Bioluminescent imaging of base editing activity in vivo using a splice-restoration reporter]] · 2026-12-25 · preprint
 - [[0ea0251d26ce57b5|A scoping review of engineered carbon nanodots for therapeutic RNA delivery in cancer.]] · 2026-12-24 · journal
 - [[1bc3601434bb6aa4|A genome-mined and engineered promoter-5'UTR toolkit enables programmable metabolic regulation for multi-product biosynthesis in Bacillus amyloliquefaciens.]] · 2026-12-23 · journal

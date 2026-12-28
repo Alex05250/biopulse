@@ -1,4 +1,4 @@
-# Gut Microbiota Remodelling and Healthy Ageing: Mechanistic Evolution from Dysbiosis to Precision Intervention and Synergistic Strategies Combining Chinese and Western Medicine.
+# Gut microbiota remodelling and healthy ageing: Mechanistic evolution from dysbiosis to precision intervention and synergistic strategies combining Chinese and Western medicine.
 
 - 原站日期：2026-12-24（published）
 - 类型：journal
