@@ -8,12 +8,15 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 226 条
+## 相关情报 / 230 条
 
+- [[18ac110643aad652|KYSA-6: A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell Therapy, in Patients With Generalized Myasthenia Gravis]] · 2026-12-28 · trial
 - [[8eb76669b4dadbb8|Uba52 is required for embryonic development and maintenance of ribosome abundance in zebrafish.]] · 2026-12-26 · journal
 - [[1ca57f89b2ccd405|Bioluminescent imaging of base editing activity in vivo using a splice-restoration reporter]] · 2026-12-25 · preprint
+- [[16b172c507577563|Mapping spatial gradients in spatial transcriptomics data with score matching]] · 2026-12-24 · preprint
 - [[0ea0251d26ce57b5|A scoping review of engineered carbon nanodots for therapeutic RNA delivery in cancer.]] · 2026-12-24 · journal
 - [[1bc3601434bb6aa4|A genome-mined and engineered promoter-5'UTR toolkit enables programmable metabolic regulation for multi-product biosynthesis in Bacillus amyloliquefaciens.]] · 2026-12-23 · journal
+- [[b55fd38e5d4a43d5|Identifying sequence signatures predictive of mRNA display enrichment timing]] · 2026-12-22 · preprint
 - [[7a28613f63206a4e|An in-silico pipeline for miRNA therapeutic identification, ranking and functional assessment in solid tumour cancers]] · 2026-12-22 · preprint
 - [[75c74522f81c1f59|An in vivo hepatic extracellular vesicle biofactory enables self-assembled hepatocyte nuclear factor 4α mRNA delivery to promote liver-kidney repair.]] · 2026-12-22 · journal
 - [[6c0cfc89faf7872d|PYK2 and FAK exhibit distinct roles in regulating epithelial-mesenchymal tumor cell states in high-grade serous ovarian cancer.]] · 2026-12-22 · journal
@@ -38,6 +41,7 @@ RNA therapeutics · 技术
 - [[67c8675de40def7a|ANKRD17 mediates widespread nascent polypeptide–dependent mRNA decay (NPMD)]] · 2026-12-15 · preprint
 - [[61f5cb51bfaf02d3|Distribution-Constrained Optimization for Reliable ML-Guided 5'UTR Sequence Design]] · 2026-12-14 · preprint
 - [[4fee5d83949d76eb|Overcoming CRISPR Delivery Barriers in Lung Cancer: A Review]] · 2026-12-14 · preprint
+- [[0ffde2eb11c96888|Decentralized testing for human papillomavirus and triage markers: current platforms, implementation challenges, and future directions.]] · 2026-12-14 · journal
 - [[0c63d1142db5756a|Context-dependent correlation reversals in transcriptomic network inference across bulk and single-cell data]] · 2026-12-14 · preprint
 - [[dd41d970047d80b5|Current insights into lipid nanocarriers in the management of hematological cancers.]] · 2026-12-12 · journal
 - [[9fc9f8d5af4893c8|Hereditary Angioedema: Epidemiology, Risk Factors, Classification, Molecular Pathogenesis, Therapeutic Progress, and Future Perspective.]] · 2026-12-12 · journal

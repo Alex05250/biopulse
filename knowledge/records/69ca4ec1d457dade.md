@@ -1,6 +1,6 @@
 # Long Term Follow-up Study of AAVAnc80-hOTOF Gene Therapy
 
-- 原站日期：2026-11-04（registry_updated）
+- 原站日期：2026-12-28（registry_updated）
 - 类型：trial
 - 首次收录：2026-11-15T13:26:01+08:00
 - 来源：[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06696456)

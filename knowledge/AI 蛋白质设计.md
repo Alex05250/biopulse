@@ -8,27 +8,32 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 269 条
+## 相关情报 / 274 条
 
 - [[21841356757941d1|De Novo Design of a Protein Fold for Small-Molecule Binding through Aromatic π Stacking.]] · 2026-12-28 · journal
+- [[afd1ff09b7375b03|Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform]] · 2026-12-26 · preprint
+- [[6d2e8ba4130ecbf4|US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs]] · 2026-12-25 · preprint
+- [[3bae8c04d55776b5|Improved global accuracy in RNA structure prediction with Nucleo]] · 2026-12-25 · preprint
+- [[4c8020f610eeb66c|Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families]] · 2026-12-24 · preprint
 - [[349dc653d29b759f|Zero-shot de novo design of a metalloenzyme.]] · 2026-12-24 · journal
+- [[ec99011374288aee|Universal proteome-scale protein structure alignment with ICARUS2]] · 2026-12-23 · preprint
 - [[69a3fd013e1f5cf1|Anhydrobiosis: dry-state engineering for modern biotechnology.]] · 2026-12-23 · journal
+- [[42521b373e47a791|Molecular modeling of Proteinase-Activated Receptor 1 in complex with Thrombin Receptor Activator Peptide 6]] · 2026-12-23 · preprint
 - [[e078dc7d8988271a|Protein Language Models: Learning From Evolution, Designing Beyond It]] · 2026-12-22 · preprint
 - [[9d3e6e893f8b84ca|Density-guided AlphaFold3 uncovers unmodelled conformations in β2-microglobulin]] · 2026-12-22 · preprint
 - [[91f43079d740740d|Undergrad Researcher Engineers Proteins to Study Lung Carcinoma]] · 2026-12-22 · news
 - [[451cd9a8f2f23133|Exploring (+)JQ1 binding and differential effects on full-length BET family proteins.]] · 2026-12-22 · journal
 - [[41f35979c36d80db|A structural atlas of catalytic-site organisation across the human papain fold]] · 2026-12-22 · preprint
+- [[202fb7489c55e69c|Additive baselines furnish no evidence for epistasis learning by MULTI-evolve]] · 2026-12-22 · preprint
 - [[c95a11920b2fde09|Ligand-Mimetic De Novo Protein Binders Recapitulate Native Immune Receptor Recognition and Signaling.]] · 2026-12-21 · journal
 - [[ad5272e96423e5ce|From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins]] · 2026-12-21 · preprint
 - [[a08f481e0825c835|Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA.]] · 2026-12-21 · journal
 - [[6797a34ceb481922|In silico selection of enzymatic targets and chimeric protein design for gliotoxin inactivation.]] · 2026-12-21 · journal
 - [[42fb5d0532c2d949|ppigFinder: an integrated desktop application for bacterial genome annotation and AlphaFold 3 based protein protein interaction screening]] · 2026-12-21 · preprint
-- [[335bf11bf997bb7c|Accelerating open-source biomolecular models with Claude]] · 2026-12-21 · preprint
 - [[368d025240afcd6c|De novo designed protein induces p53-mediated anticancer activity]] · 2026-12-20 · preprint
 - [[7766d97153684763|De novo designed protein binders for programmable control of biomolecular condensates]] · 2026-12-19 · preprint
 - [[a7bf48b7fab0e618|IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling]] · 2026-12-18 · preprint
 - [[867635219c7e616e|Partitioning of ATR activation platforms governs ATR inhibitor response]] · 2026-12-18 · preprint
-- [[42521b373e47a791|Molecular modeling of Proteinase-Activated Receptor 1 in complex with Thrombin Receptor Activator Peptide 6]] · 2026-12-18 · preprint
 - [[07d362e2a16870c7|TmBench: Assessing protein language models for predicting protein thermal stability]] · 2026-12-18 · preprint
 - [[eb350dad88c44a17|The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.]] · 2026-12-17 · preprint
 - [[cf8cda25d47e7db5|EMAP-SSN: An Embedding- and Multiple-Alignment-Integrated Sequence Similarity Network Platform for Interactive Exploration of Protein Sequence Space]] · 2026-12-17 · preprint
@@ -79,7 +84,6 @@ Protein design · 技术
 - [[5dc5338b2c3b3558|The BORCopathies are distinguished by early-onset neurodegeneration, cerebral hypomyelination, and pontine hypoplasia]] · 2026-12-08 · preprint
 - [[580acadefba1ac71|Autonomous de novo protein binder design with Claude]] · 2026-12-08 · preprint
 - [[57a26ba4961c31c6|Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing.]] · 2026-12-08 · journal
-- [[3bae8c04d55776b5|Improved global accuracy in RNA structure prediction with Nucleo]] · 2026-12-08 · preprint
 - [[1ae38da5f7f0b19b|From genome mining to generative design in reverse vaccinology.]] · 2026-12-08 · journal
 - [[03dafd1bfc1fc21b|De novo design of protein binders against scorpion toxins with Claude]] · 2026-12-08 · preprint
 - [[014ef9e9f126c9cf|GenomeSafeBench: Membership-Inference Auditing of Synthetic Single-Cell Expression Data]] · 2026-12-08 · preprint
@@ -117,6 +121,7 @@ Protein design · 技术
 - [[59e1a291d07c70a1|Chemical Biology in the Age of Artificial Intelligence: From Ligand Discovery to Virtual Cells.]] · 2026-12-01 · journal
 - [[4c7d3956322c9b8e|Module-guided Method for Ranking of Candidate Pathway Genes in Mycobacterium tuberculosis]] · 2026-12-01 · preprint
 - [[4460c3d81a13a89c|从“能结合”走向免疫风险评估：AI蛋白设计多一道门槛]] · 2026-12-01 · preprint
+- [[335bf11bf997bb7c|Accelerating open-source biomolecular models with Claude]] · 2026-12-01 · preprint
 - [[2ee59d39e1c249d0|Cerebra: A computationally efficient framework for accurate protein structure prediction.]] · 2026-12-01 · journal
 - [[2c5343c072c26dd3|CROWN: Curated Repository of Well-Resolved Noncovalent Interactions.]] · 2026-12-01 · journal
 - [[23d5e420816f897e|Abstract Supplement: Drug Development.]] · 2026-12-01 · journal
