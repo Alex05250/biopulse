@@ -49324,5 +49324,635 @@
     "type": "new",
     "at": "2026-12-29T15:14:49+08:00",
     "fields": {}
+  },
+  {
+    "item_id": "b724f2052c5ca914",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "39e825393f5bda42",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "464a8c1aa28e860d",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "530ce9a86dffb52e",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c279cf5320f31b7e",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2291e262b1748ffa",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f2d98d3868e86f5f",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "414a970b0fa8f132",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "aa077ac7a11f67fb",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a46b80475cf74698",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e4a1fd2d01b0fdd9",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "80b5eab7d88ff916",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3a8773f2ee5994c9",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "08506198d0dea9e5",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-11",
+        "after": "2026-12-28"
+      }
+    }
+  },
+  {
+    "item_id": "ac60c49fa758c381",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-01",
+        "after": "2026-12-28"
+      }
+    }
+  },
+  {
+    "item_id": "0de875dfdb36f68b",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b041adb05181115c",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "15469e5ce89605e3",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a0037d00eb9febb4",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c0a699ba3af60e89",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "360aa770160dc65f",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c206668ebb61ae10",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e62cb7d6e27b6539",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e8b032cd6384c03e",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "84240feae7687192",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "182e551ccc38873b",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "08d15e2b3adb0eb0",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "98d3a115e995c64d",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d439b6cbfe89f21b",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9efd3a762605cae1",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3724ae524fd9b02a",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-17",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "05be861c97bcb6b1",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-14",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "920d8d4ebf4e5770",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-13",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "4e02c531e498d143",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "title": {
+        "before": "Base editing rescues neurological, visual, and diabetic phenotypes in cellular and mouse models of Wolfram syndrome",
+        "after": "Base editing rescues neural and diabetic phenotypes in preclinical models of Wolfram syndrome"
+      }
+    }
+  },
+  {
+    "item_id": "82e900146ce4080b",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-15",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "404fa0af2a74e685",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9cf0939715920322",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2dac2b75bdc532df",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "93b2dff8972ad2ff",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "93311df7fa7db7e6",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e86f2b3d76e698de",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "title": {
+        "before": "A Cross-Modal Attention and KL-Aligned EEG-fNIRS Fusion Framework for Fine Joint Motor Imagery Decoding.",
+        "after": "A cross-modal attention and KL-aligned EEG-fNIRS fusion framework for fine joint motor imagery decoding."
+      },
+      "date": {
+        "before": "2026-12-15",
+        "after": "2026-12-29"
+      }
+    }
+  },
+  {
+    "item_id": "38ee48e511011717",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "64ff0c6570f691c0",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "89cb3dd2cf43c2c2",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f42672fdaeebb77b",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f1416ded8f09ed95",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "57e8e9e7c4b0a5c6",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b926edf295b923f2",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2e43dda970745e65",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "566091f1f08437dd",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3f4b26034de9b2e0",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7c4de0a4aa9f9e1c",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "16bf02d8e0f11594",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ee4ecd5d5afda13d",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d56c3bed245bcd0c",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f6f0de721a0acdf1",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "77dedcfe82ce7758",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4b13978292c75967",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "fc590431ca1e85e4",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0e6f6a3a38fc591a",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "c71a66425858be72",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cddbfd8bb8f06b30",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "52df58874ad7300c",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cf4a6471520d4bb4",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b8db9cd7ed92f4ed",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "92b87fedb1de6d13",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3fac9e337157f8c0",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "6103dcdd321e8f4a",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "dcb31fab10d4da8a",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bd81a3860f6d8420",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ad19b01ae5a3af2a",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "00135db16d543b22",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9e68799b6fd02b98",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e51220ee9f7a3698",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7fcd21d26bfd3548",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "cfb4a64ae3566a3b",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "aa58b83180e4c9bb",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "2ee32ff009d8fe8d",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "32b5524c30aa2972",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3218c8026386da4d",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b984fe8a247e097b",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a85f7298f06822e5",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "baf74f67f33c2f37",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ead2f9a20aa96d3d",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d974aa649c849f0c",
+    "type": "new",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "183d15491c08b4fc",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-28",
+        "after": "2026-12-29"
+      }
+    }
+  },
+  {
+    "item_id": "f423bec40c66ff69",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-18",
+        "after": "2026-12-29"
+      }
+    }
+  },
+  {
+    "item_id": "c6ee83657775d5d1",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-28",
+        "after": "2026-12-29"
+      }
+    }
+  },
+  {
+    "item_id": "e219bb86ab914278",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-11-30",
+        "after": "2026-12-29"
+      },
+      "enrollment": {
+        "before": {
+          "count": 100,
+          "type": "ESTIMATED"
+        },
+        "after": {
+          "count": 60,
+          "type": "ESTIMATED"
+        }
+      }
+    }
+  },
+  {
+    "item_id": "b36cf08022187b6b",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "status": {
+        "before": "LISTED",
+        "after": "NO_LONGER_LISTED"
+      }
+    }
+  },
+  {
+    "item_id": "8955cdc5deeb013a",
+    "type": "updated",
+    "at": "2026-12-30T14:37:19+08:00",
+    "fields": {
+      "status": {
+        "before": "LISTED",
+        "after": "NO_LONGER_LISTED"
+      }
+    }
   }
 ]

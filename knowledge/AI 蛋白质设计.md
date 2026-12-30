@@ -8,8 +8,9 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 274 条
+## 相关情报 / 275 条
 
+- [[9e68799b6fd02b98|Design of controllable protein function with SwitchCraft]] · 2026-12-28 · preprint
 - [[21841356757941d1|De Novo Design of a Protein Fold for Small-Molecule Binding through Aromatic π Stacking.]] · 2026-12-28 · journal
 - [[afd1ff09b7375b03|Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform]] · 2026-12-26 · preprint
 - [[6d2e8ba4130ecbf4|US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs]] · 2026-12-25 · preprint
@@ -49,7 +50,6 @@ Protein design · 技术
 - [[27692a40da5997be|Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design.]] · 2026-12-16 · journal
 - [[a0be9169181b88e6|Structural Plausibility Without Binding Specificity: Limits of AI-Based Antibody-Antigen Structure Prediction Confidence Scores]] · 2026-12-15 · preprint
 - [[8fa9ea113388fe2e|Structural and compositional organization of the conserved tardigrade dark proteome]] · 2026-12-15 · preprint
-- [[82e900146ce4080b|Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.]] · 2026-12-15 · journal
 - [[79285961bf946c17|Principal Scientist, Target Binding]] · 2026-12-15 · job
 - [[78e05871a7938690|From Novel Animal Models to Artificial Intelligence: Convergent Pathways Shaping Modern Immunology]] · 2026-12-15 · preprint
 - [[22adc3f299a8da11|Senior Scientist I, Computational Protein Design]] · 2026-12-15 · job
@@ -116,6 +116,7 @@ Protein design · 技术
 - [[a184666ef535f70c|NeuroDecoder$:$ A New Framework for Image Decoding and Reconstruction of EEG Signals.]] · 2026-12-01 · journal
 - [[92078bc53a66b1fa|Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions.]] · 2026-12-01 · journal
 - [[8c6cd43897d2bfab|NLA proteins: master regulators that integrate nutrient homeostasis, stress adaptation, and plant development.]] · 2026-12-01 · journal
+- [[82e900146ce4080b|Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.]] · 2026-12-01 · journal
 - [[77fbb5f72e686921|NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties]] · 2026-12-01 · preprint
 - [[6a37506eb8765395|Exploration of De Novo Protein Properties and Identification of Similar Natural Proteins.]] · 2026-12-01 · journal
 - [[59e1a291d07c70a1|Chemical Biology in the Age of Artificial Intelligence: From Ligand Discovery to Virtual Cells.]] · 2026-12-01 · journal

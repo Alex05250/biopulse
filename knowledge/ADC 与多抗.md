@@ -8,8 +8,9 @@ ADCs & multispecifics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[GLP-1]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[Neuralink]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 55 条
+## 相关情报 / 56 条
 
+- [[d974aa649c849f0c|A Hypoxia-Inducible CAR-T Cell Targeting AXL and CD73 for Advanced Gastric Cancer]] · 2026-12-29 · trial
 - [[d2a05beb17fab779|CMV-specific HIV-CAR T Cells as Immunotherapy for HIV/AIDS]] · 2026-12-28 · trial
 - [[a348acd7686d8a2f|Virus-specific T Cells to Augment Bispecific Therapy in Lymphoma (VITAL)]] · 2026-12-28 · trial
 - [[f76d6811dd9eadfc|STAT+: AbbVie licenses obesity drug from Chinese company]] · 2026-12-22 · news

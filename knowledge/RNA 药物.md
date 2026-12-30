@@ -8,8 +8,9 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 230 条
+## 相关情报 / 231 条
 
+- [[9cf0939715920322|Ribozymes as orthogonal tools for synthetic operon processing in plastids.]] · 2026-12-28 · journal
 - [[18ac110643aad652|KYSA-6: A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell Therapy, in Patients With Generalized Myasthenia Gravis]] · 2026-12-28 · trial
 - [[8eb76669b4dadbb8|Uba52 is required for embryonic development and maintenance of ribosome abundance in zebrafish.]] · 2026-12-26 · journal
 - [[1ca57f89b2ccd405|Bioluminescent imaging of base editing activity in vivo using a splice-restoration reporter]] · 2026-12-25 · preprint
