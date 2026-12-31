@@ -8,16 +8,23 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 231 条
+## 相关情报 / 238 条
 
+- [[9e8fe4e4ad828168|Selective protein persistence underlies short-term heritable memory of interferon-γ stimulation]] · 2026-12-30 · preprint
+- [[876f841b24dcf207|A Comprehensive Biophysical-Machine Learning Framework for Understanding Antisense Oligonucleotide Activity for its Efficient Rational Design]] · 2026-12-30 · preprint
+- [[b55fd38e5d4a43d5|Identifying sequence signatures predictive of mRNA display enrichment timing]] · 2026-12-29 · preprint
+- [[a357ebb08c6eba4b|UTR-CoMap: context-aware joint modeling of translation and stability for rational mRNA design]] · 2026-12-29 · preprint
+- [[1a975de77e0f244a|Characterization of R loops and long-range chromatin loops at the FXN locus in an induced pluripotent stem cell model of Friedreich's Ataxia]] · 2026-12-29 · preprint
 - [[9cf0939715920322|Ribozymes as orthogonal tools for synthetic operon processing in plastids.]] · 2026-12-28 · journal
+- [[81c75a64d64055b3|mRNA-encoded 4-1BBL enhances the magnitude and breadth of CD8 T cell responses to a multiepitope cancer vaccine]] · 2026-12-28 · preprint
 - [[18ac110643aad652|KYSA-6: A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell Therapy, in Patients With Generalized Myasthenia Gravis]] · 2026-12-28 · trial
 - [[8eb76669b4dadbb8|Uba52 is required for embryonic development and maintenance of ribosome abundance in zebrafish.]] · 2026-12-26 · journal
 - [[1ca57f89b2ccd405|Bioluminescent imaging of base editing activity in vivo using a splice-restoration reporter]] · 2026-12-25 · preprint
 - [[16b172c507577563|Mapping spatial gradients in spatial transcriptomics data with score matching]] · 2026-12-24 · preprint
 - [[0ea0251d26ce57b5|A scoping review of engineered carbon nanodots for therapeutic RNA delivery in cancer.]] · 2026-12-24 · journal
 - [[1bc3601434bb6aa4|A genome-mined and engineered promoter-5'UTR toolkit enables programmable metabolic regulation for multi-product biosynthesis in Bacillus amyloliquefaciens.]] · 2026-12-23 · journal
-- [[b55fd38e5d4a43d5|Identifying sequence signatures predictive of mRNA display enrichment timing]] · 2026-12-22 · preprint
+- [[147b6f8d6f10eaea|An in vivo Sleeping Beauty transposon screen in ACI rats links NFIA and NFIB to estrogen-driven mammary tumorigenesis]] · 2026-12-23 · preprint
+- [[beeea230805ed3b1|NAT10-stabilized SNRPA sustains lenvatinib resistance through ALKBH5-dependent PPDPF isoform switching in hepatocellular carcinoma.]] · 2026-12-22 · journal
 - [[7a28613f63206a4e|An in-silico pipeline for miRNA therapeutic identification, ranking and functional assessment in solid tumour cancers]] · 2026-12-22 · preprint
 - [[75c74522f81c1f59|An in vivo hepatic extracellular vesicle biofactory enables self-assembled hepatocyte nuclear factor 4α mRNA delivery to promote liver-kidney repair.]] · 2026-12-22 · journal
 - [[6c0cfc89faf7872d|PYK2 and FAK exhibit distinct roles in regulating epithelial-mesenchymal tumor cell states in high-grade serous ovarian cancer.]] · 2026-12-22 · journal

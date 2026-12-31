@@ -8,11 +8,17 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 275 条
+## 相关情报 / 284 条
 
+- [[ff2d9b6fdc6f775f|Steering protein sequence design models towards diverse programmable properties]] · 2026-12-30 · preprint
+- [[9e8fe4e4ad828168|Selective protein persistence underlies short-term heritable memory of interferon-γ stimulation]] · 2026-12-30 · preprint
+- [[c00337ef7bbb9192|De Novo Ice-Binding Protein Design with Generative Deep Learning]] · 2026-12-29 · preprint
+- [[1acc9a427a3f1bb7|A curated atlas of protein binder candidates, assay labels and predicted interfaces]] · 2026-12-29 · preprint
 - [[9e68799b6fd02b98|Design of controllable protein function with SwitchCraft]] · 2026-12-28 · preprint
+- [[81c75a64d64055b3|mRNA-encoded 4-1BBL enhances the magnitude and breadth of CD8 T cell responses to a multiepitope cancer vaccine]] · 2026-12-28 · preprint
 - [[21841356757941d1|De Novo Design of a Protein Fold for Small-Molecule Binding through Aromatic π Stacking.]] · 2026-12-28 · journal
 - [[afd1ff09b7375b03|Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform]] · 2026-12-26 · preprint
+- [[f2549a6b3b5293b3|SIMUV: A Mass Spectrometry Workflow to Detect de novo Protein Proximity Networks in Heart Tissue]] · 2026-12-25 · preprint
 - [[6d2e8ba4130ecbf4|US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs]] · 2026-12-25 · preprint
 - [[3bae8c04d55776b5|Improved global accuracy in RNA structure prediction with Nucleo]] · 2026-12-25 · preprint
 - [[4c8020f610eeb66c|Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families]] · 2026-12-24 · preprint
@@ -21,8 +27,11 @@ Protein design · 技术
 - [[69a3fd013e1f5cf1|Anhydrobiosis: dry-state engineering for modern biotechnology.]] · 2026-12-23 · journal
 - [[42521b373e47a791|Molecular modeling of Proteinase-Activated Receptor 1 in complex with Thrombin Receptor Activator Peptide 6]] · 2026-12-23 · preprint
 - [[e078dc7d8988271a|Protein Language Models: Learning From Evolution, Designing Beyond It]] · 2026-12-22 · preprint
+- [[c6f068721c650bff|De novo design of target-activated fluorogenic proteins with an expanded amino acid alphabet]] · 2026-12-22 · preprint
+- [[b65e20f7ca718cac|Mechanistic insights into inducer peptide recognition by the transmembrane histidine kinase of the Sakacin P system]] · 2026-12-22 · preprint
 - [[9d3e6e893f8b84ca|Density-guided AlphaFold3 uncovers unmodelled conformations in β2-microglobulin]] · 2026-12-22 · preprint
 - [[91f43079d740740d|Undergrad Researcher Engineers Proteins to Study Lung Carcinoma]] · 2026-12-22 · news
+- [[4879163ce602659d|From Peptide to Peptibody: Fully Proteinogenic Compstatin Analogs Enable Strategies for Fusion Protein Design]] · 2026-12-22 · preprint
 - [[451cd9a8f2f23133|Exploring (+)JQ1 binding and differential effects on full-length BET family proteins.]] · 2026-12-22 · journal
 - [[41f35979c36d80db|A structural atlas of catalytic-site organisation across the human papain fold]] · 2026-12-22 · preprint
 - [[202fb7489c55e69c|Additive baselines furnish no evidence for epistasis learning by MULTI-evolve]] · 2026-12-22 · preprint

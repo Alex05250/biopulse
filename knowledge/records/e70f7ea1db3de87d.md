@@ -1,6 +1,6 @@
 # Identification and Functional Characterization of the Sg-7 Gene Encoding a UDP-Arabinosyltransferase for Saponin Biosynthesis in Soybean.
 
-- 原站日期：2026-12-21（published）
+- 原站日期：2026-12-01（published）
 - 类型：journal
 - 首次收录：2026-12-23T14:06:44+08:00
 - 来源：[PubMed · 基因编辑](https://doi.org/10.1021/acs.jafc.6c09399)

@@ -1,4 +1,4 @@
-# Pyrenophora teres f. teres deploys the effector vRpt5 to defeat Rpt5-mediated resistance in barley
+# Pyrenophora teres f. teres deploys the effector vRpt5 to defeat Rpt5 -mediated resistance in barley
 
 - 原站日期：2026-12-21（published）
 - 类型：preprint
