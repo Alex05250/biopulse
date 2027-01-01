@@ -8,10 +8,19 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 284 条
+## 相关情报 / 292 条
 
+- [[afe9e8a7078c52c0|Integrative Genomic and Stem Cell Frameworks for Variant-to-Function Discovery in Autism Spectrum Disorder: A Narrative Review.]] · 2027-01-01 · journal
+- [[a5e364e4fba39cb3|Using the Function Prediction Server and Queryome for Functional Protein Design.]] · 2027-01-01 · journal
+- [[8db126a6bf0bd86b|Meta-Scoring Approach to Curate Synthetic RNA 3D Structures.]] · 2027-01-01 · journal
+- [[b90e7cc3960ba590|Generative protein design from diffusing Ramachandran basins with RamaSign]] · 2026-12-31 · preprint
+- [[ab243cf56fe8e760|Modular Protein Design for Filament Assembly with Tunable Conformations]] · 2026-12-31 · preprint
+- [[96839e348191ec17|A multiscale biomolecular simulation framework balancing accuracy and efficiency]] · 2026-12-31 · preprint
+- [[5b7766f629a42b0f|Structure-guided diffusion model for EEG-based visual cognition reconstruction.]] · 2026-12-31 · journal
 - [[ff2d9b6fdc6f775f|Steering protein sequence design models towards diverse programmable properties]] · 2026-12-30 · preprint
 - [[9e8fe4e4ad828168|Selective protein persistence underlies short-term heritable memory of interferon-γ stimulation]] · 2026-12-30 · preprint
+- [[6b8303445ed0c0a4|Assessing protein redesign by general-purpose language models to inform biosecurity]] · 2026-12-30 · preprint
+- [[2d936cd46cd7ffa0|Molecular basis of human UGCG-mediated glucosylceramide synthesis revealed by protein design and cryo-EM.]] · 2026-12-30 · journal
 - [[c00337ef7bbb9192|De Novo Ice-Binding Protein Design with Generative Deep Learning]] · 2026-12-29 · preprint
 - [[1acc9a427a3f1bb7|A curated atlas of protein binder candidates, assay labels and predicted interfaces]] · 2026-12-29 · preprint
 - [[9e68799b6fd02b98|Design of controllable protein function with SwitchCraft]] · 2026-12-28 · preprint
@@ -49,7 +58,6 @@ Protein design · 技术
 - [[cf8cda25d47e7db5|EMAP-SSN: An Embedding- and Multiple-Alignment-Integrated Sequence Similarity Network Platform for Interactive Exploration of Protein Sequence Space]] · 2026-12-17 · preprint
 - [[c8a01c86676e1cae|Overcoming systematic data biases enables accurate prediction of enzyme k cat fold changes for computational protein design.]] · 2026-12-17 · journal
 - [[8277f94438681478|AlphaFit: Memory-efficient AlphaFold 3 for long proteins and complexes on small GPUs]] · 2026-12-17 · preprint
-- [[5b7766f629a42b0f|Structure-guided diffusion model for EEG-based visual cognition reconstruction.]] · 2026-12-17 · journal
 - [[1713fe87c5d094d0|Rapid-curing elastomeric adhesive protein hydrogel for mechanically recoverable wet tissue adhesion.]] · 2026-12-17 · journal
 - [[b4684cc2f62470ad|Interrogating contrastive learning embeddings for structure-based virtual screening: a case study on DrugCLIP]] · 2026-12-16 · preprint
 - [[ab940603f6e6cfcf|zsasa: a Zig-based engine for high-throughput solvent accessible surface area at proteome scale]] · 2026-12-16 · preprint

@@ -8,10 +8,23 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 238 条
+## 相关情报 / 251 条
 
+- [[e06913651bf3e04b|Protocol Development for CRISPR/Cas9 Knockout of the Anti-inflammatory Protein TNIP1 in HaCaT Keratinocytes.]] · 2027-01-01 · journal
+- [[b43547f0b46da875|Quantitative Analysis of CRISPR Encoding Plasmid DNA-Nanocarrier Interactions by Gel Electrophoresis and Densitometry.]] · 2027-01-01 · journal
+- [[b0e46b72d3c4beb0|RNA-RNA Interaction Prediction in Therapeutics and Drug Discovery.]] · 2027-01-01 · journal
+- [[8c3ae1b5cefcf0bc|CRISPR/Cas9 Delivery Using Extracellular Vesicles.]] · 2027-01-01 · journal
+- [[8076efda512f03ad|Optimization and Evaluation of Prime Editing Activity in Human iPSCs.]] · 2027-01-01 · journal
+- [[7262aef32b109eeb|Electroporation for High-Efficiency Delivery of CRISPR to Hematopoietic Cells.]] · 2027-01-01 · journal
+- [[4e0409ba5427f4e3|An Electroporation-Based Protocol for Ex Vivo Base Editing: From Design to Quantitative Assessment.]] · 2027-01-01 · journal
+- [[4a3ea48a0ac09bf2|MTNR1A Promoter Demethylation Enhances Cumulus-Oocyte Redox Homeostasis and Mitigates Oxidative Stress-Induced Developmental Impairment.]] · 2027-01-01 · journal
+- [[11cb5adf19fef962|Lipid Nanoparticle-Mediated Delivery of CRISPR-Cas9 Components for Genome Editing.]] · 2027-01-01 · journal
+- [[079e4be5e6dd176d|Cas13d-Mediated Knockdown of Long Noncoding RNAs.]] · 2027-01-01 · journal
+- [[03423dbcc19d3584|Experimental Repression Targeting Long Noncoding RNAs (lncRNAs) Using an Antisense Oligonucleotide (ASO) Technology in Primary Human Epidermal Keratinocytes.]] · 2027-01-01 · journal
 - [[9e8fe4e4ad828168|Selective protein persistence underlies short-term heritable memory of interferon-γ stimulation]] · 2026-12-30 · preprint
 - [[876f841b24dcf207|A Comprehensive Biophysical-Machine Learning Framework for Understanding Antisense Oligonucleotide Activity for its Efficient Rational Design]] · 2026-12-30 · preprint
+- [[6adfe4870f86740c|Harnessing the EGFR-L858R neo-PAM for systemic CRISPR-based therapy in non-small cell lung cancer.]] · 2026-12-30 · journal
+- [[1c2d1a78bf73cd37|Programmable Genome, Epigenome and Transcriptome Engineering for Bone and Cartilage Regeneration.]] · 2026-12-30 · journal
 - [[b55fd38e5d4a43d5|Identifying sequence signatures predictive of mRNA display enrichment timing]] · 2026-12-29 · preprint
 - [[a357ebb08c6eba4b|UTR-CoMap: context-aware joint modeling of translation and stability for rational mRNA design]] · 2026-12-29 · preprint
 - [[1a975de77e0f244a|Characterization of R loops and long-range chromatin loops at the FXN locus in an induced pluripotent stem cell model of Friedreich's Ataxia]] · 2026-12-29 · preprint
