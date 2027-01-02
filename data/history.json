@@ -51659,5 +51659,274 @@
     "type": "new",
     "at": "2027-01-01T15:00:41+08:00",
     "fields": {}
+  },
+  {
+    "item_id": "b6e5b13074d672ff",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4516c2074f1dca62",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "f9de74383d6d4ffe",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "5fa787f4da75c4a7",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "e6c08389617a79cc",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a608d93aa6bfeb16",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "0edb4e767ef85c24",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7151076602739096",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4f800016abaac7d1",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "4c596e04d8a7b3cb",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3b048ddc78f3f331",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7bf5ef00646d30ac",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "7a6c9c11a55907ce",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "eafcb5cff795b4dd",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "97f005ba0b6242f2",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a2b2d61bf1dd6413",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "1da267390a7380c4",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "552d1e69b30c1fd0",
+    "type": "updated",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {
+      "summary": {
+        "before": "未经同行评议 · bioRxiv synthetic biology，版本 1。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "题录索引 · 学术文献。研究结论、实验条件与局限请阅读原文；本条尚未进行全文证据评估。"
+      },
+      "version": {
+        "before": "1",
+        "after": null
+      },
+      "published_doi": {
+        "before": "",
+        "after": null
+      }
+    }
+  },
+  {
+    "item_id": "80538423339a64f5",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a8162dcb271f3feb",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "59a8ff546e4fc634",
+    "type": "updated",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {
+      "title": {
+        "before": "The yellow-y gene orchestrates cuticular pigmentation, metabolism, and immunity in the cricket Gryllus bimaculatus.",
+        "after": "The yellow-y gene orchestrates cuticular pigmentation, metabolism, and immunity in the cricket Gryllusbimaculatus."
+      }
+    }
+  },
+  {
+    "item_id": "ec3241b7a6ee3bbb",
+    "type": "updated",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {
+      "title": {
+        "before": "A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays.",
+        "after": "A programmable proof-of-concept workflow for on-demand CRISPR-crRNA sequence-to-detection assays."
+      }
+    }
+  },
+  {
+    "item_id": "3b80ffb615c2f6ac",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "3ab1469d3fd770ba",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "9f4760612265f269",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "bdb69d1f93670ad9",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "824a16b3fbc2f872",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "ea4b583cb85e1203",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "79924f24c51e6135",
+    "type": "updated",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-21",
+        "after": "2026-12-01"
+      }
+    }
+  },
+  {
+    "item_id": "29374616713178f0",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d71a07e0bd26cf8a",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "32b5524c30aa2972",
+    "type": "updated",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {
+      "date": {
+        "before": "2026-12-28",
+        "after": "2026-12-29"
+      },
+      "summary": {
+        "before": "未经同行评议 · bioRxiv bioinformatics，版本 2。仅作研究线索，不能据此认定疗效或安全性。",
+        "after": "未经同行评议 · bioRxiv bioinformatics，版本 3。仅作研究线索，不能据此认定疗效或安全性。"
+      },
+      "version": {
+        "before": "2",
+        "after": "3"
+      }
+    }
+  },
+  {
+    "item_id": "cc68b1df69e466b5",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "b313927f956fc70e",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "a870694a6664382a",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "d43aedc61380aa33",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "fe94e41238b693c1",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
+  },
+  {
+    "item_id": "836a8ede844b4234",
+    "type": "new",
+    "at": "2027-01-02T14:31:08+08:00",
+    "fields": {}
   }
 ]

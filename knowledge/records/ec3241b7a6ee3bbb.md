@@ -1,4 +1,4 @@
-# A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays.
+# A programmable proof-of-concept workflow for on-demand CRISPR-crRNA sequence-to-detection assays.
 
 - 原站日期：2026-12-23（published）
 - 类型：journal

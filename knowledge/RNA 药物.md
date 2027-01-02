@@ -8,7 +8,7 @@ RNA therapeutics · 技术
 
 [[基因编辑]] [[AI 蛋白质设计]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[ADC 与多抗]] [[CD19]] [[体内 CAR-T]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 251 条
+## 相关情报 / 252 条
 
 - [[e06913651bf3e04b|Protocol Development for CRISPR/Cas9 Knockout of the Anti-inflammatory Protein TNIP1 in HaCaT Keratinocytes.]] · 2027-01-01 · journal
 - [[b43547f0b46da875|Quantitative Analysis of CRISPR Encoding Plasmid DNA-Nanocarrier Interactions by Gel Electrophoresis and Densitometry.]] · 2027-01-01 · journal
@@ -27,6 +27,7 @@ RNA therapeutics · 技术
 - [[1c2d1a78bf73cd37|Programmable Genome, Epigenome and Transcriptome Engineering for Bone and Cartilage Regeneration.]] · 2026-12-30 · journal
 - [[b55fd38e5d4a43d5|Identifying sequence signatures predictive of mRNA display enrichment timing]] · 2026-12-29 · preprint
 - [[a357ebb08c6eba4b|UTR-CoMap: context-aware joint modeling of translation and stability for rational mRNA design]] · 2026-12-29 · preprint
+- [[5fa787f4da75c4a7|Protein-guided RNA barcoding links transcriptomes to synaptic architecture]] · 2026-12-29 · journal
 - [[1a975de77e0f244a|Characterization of R loops and long-range chromatin loops at the FXN locus in an induced pluripotent stem cell model of Friedreich's Ataxia]] · 2026-12-29 · preprint
 - [[9cf0939715920322|Ribozymes as orthogonal tools for synthetic operon processing in plastids.]] · 2026-12-28 · journal
 - [[81c75a64d64055b3|mRNA-encoded 4-1BBL enhances the magnitude and breadth of CD8 T cell responses to a multiepitope cancer vaccine]] · 2026-12-28 · preprint

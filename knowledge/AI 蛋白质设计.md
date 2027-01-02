@@ -8,7 +8,7 @@ Protein design · 技术
 
 [[基因编辑]] [[细胞与基因治疗]] [[脑机接口]] [[合成生物学]] [[递送系统]] [[RNA 药物]] [[ADC 与多抗]] [[Generate Biomedicines]] [[监管与政策]] [[岗位与技能]]
 
-## 相关情报 / 292 条
+## 相关情报 / 293 条
 
 - [[afe9e8a7078c52c0|Integrative Genomic and Stem Cell Frameworks for Variant-to-Function Discovery in Autism Spectrum Disorder: A Narrative Review.]] · 2027-01-01 · journal
 - [[a5e364e4fba39cb3|Using the Function Prediction Server and Queryome for Functional Protein Design.]] · 2027-01-01 · journal
@@ -22,6 +22,7 @@ Protein design · 技术
 - [[6b8303445ed0c0a4|Assessing protein redesign by general-purpose language models to inform biosecurity]] · 2026-12-30 · preprint
 - [[2d936cd46cd7ffa0|Molecular basis of human UGCG-mediated glucosylceramide synthesis revealed by protein design and cryo-EM.]] · 2026-12-30 · journal
 - [[c00337ef7bbb9192|De Novo Ice-Binding Protein Design with Generative Deep Learning]] · 2026-12-29 · preprint
+- [[b313927f956fc70e|AlphaFold confidence thresholds do not transfer across versions in cross-species interaction screens]] · 2026-12-29 · preprint
 - [[1acc9a427a3f1bb7|A curated atlas of protein binder candidates, assay labels and predicted interfaces]] · 2026-12-29 · preprint
 - [[9e68799b6fd02b98|Design of controllable protein function with SwitchCraft]] · 2026-12-28 · preprint
 - [[81c75a64d64055b3|mRNA-encoded 4-1BBL enhances the magnitude and breadth of CD8 T cell responses to a multiepitope cancer vaccine]] · 2026-12-28 · preprint
